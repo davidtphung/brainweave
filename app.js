@@ -261,6 +261,7 @@ function setupBoxes() {
 
 function layerTarget(L) {
   if (L.hidden) return 0;
+  if (L.show != null) return L.show;   // Signal Lab layers are switched by their own panel
   const f = focusOn(); if (f) return L.system !== f || (opening && L.ring) ? 0 : L.placed === false && !L.ring ? 0.25 : 1;
   if (scale === 'ALL') return 1;
   if (L.flag === 'GAP') return 1;
@@ -332,7 +333,7 @@ function frame(now) {
   eye = camEye();
   const proj = perspective(FOV, W / H, Math.max(0.02, cam.d * 0.01), 4000);
   // Slide the picture so that the subject is not under the headline or the evidence panel.
-  const wide = W > 820, drawer = !$('evidence').hidden || !$('journey').hidden;
+  const wide = W > 820, drawer = !$('evidence').hidden || !$('journey').hidden || !$('signal').hidden;
   const wantX = !wide ? 0 : opening ? 0.42 : drawer ? -0.26 : 0, wantY = opening && !wide ? 0.42 : drawer && !wide ? 0.4 : opening ? 0.06 : 0.1;
   const ease = REDUCED ? 1 : pace.e2; view.x += (wantX - view.x) * ease; view.y += (wantY - view.y) * ease; view.frame += ((focusOn() ? 0 : 1) - view.frame) * pace.e;
   proj[8] -= view.x; proj[9] -= view.y;
@@ -422,7 +423,7 @@ const pointOf = (L, i) => [L.pos[i * 3], L.pos[i * 3 + 1], L.pos[i * 3 + 2]];
 function pick(mx, my) {
   let best = null, bestScore = Infinity;
   for (const L of LAYERS) {
-    if (L.alpha < 0.3) continue;
+    if (L.alpha < 0.3 || L.nopick) continue;
     const pr = L.kind === 'voxel' ? 2.2 : 1, lim = L.ring ? 16 : 11, p = L.pos;
     for (let i = 0, n = L.n; i < n; i++) {
       const x0 = p[i * 3], y0 = p[i * 3 + 1], z0 = p[i * 3 + 2];
@@ -1179,7 +1180,8 @@ $('intro-facts').textContent = `${fmtN(A.counts.stars)} points, from a whole bra
   if (fromLink) { $('intro').hidden = true; document.body.classList.remove('pre'); } else { opening = turning = true; view.x = W > 820 ? 0.42 : 0; cam.t = [0, 0, 0]; cam.d = 60; flyTo([0, 0, 0], W > 820 ? 27 : 40, { yaw: 0.7, pitch: 0.2, dur: 4200, quiet: true }); }
   await loadActivity();
   await initSound();
-  window.__atlas = { HDR, A, LAYERS, LINES, cam, setScale, flyToSystem, select, pick, project, pointOf, snd };
+  window.__atlas = { HDR, A, LAYERS, LINES, SYS, FLAG_RGB, gl, cam, setScale, flyToSystem, flyTo, visit, select, deselect, pick, project, pointOf, snd, setupLayer, wake, closeAll };
   requestAnimationFrame(frame);
+  if (!EMB('atlas')) import('./signal.js').catch(() => {});   // the single file has no Signal Lab
 }
 boot();

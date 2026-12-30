@@ -225,7 +225,7 @@ const VIEWS = {
     return [
       el('div', { className: 'tags' }, tag('MEASURED', 'Measured'), el('span', { className: 'tag' }, 'human'), el('span', { className: 'tag' }, 'one patient')),
       el('p', { className: 'sg-lead' }, `Every cell body in one sliver of human cortex: ${h.cells.n.toLocaleString('en-US')} of them, ${h.cells.neurons.toLocaleString('en-US')} neurons. Bright dots are neurons, dim ones are support cells.`),
-      el('div', { className: 'row sg-row' }, el('button', { type: 'button', className: 'cta', onclick: placeElectrode }, 'Place an electrode'), el('button', { type: 'button', className: 'text', onclick: () => { resetTissue(); X.visit('h01'); } }, 'Show all')),
+      el('div', { className: 'row sg-row' }, el('button', { type: 'button', className: 'cta', onclick: placeElectrode }, 'Place an electrode'), el('button', { type: 'button', className: 'text', onclick: () => { resetTissue(); face('h01', 0.2, 0.3); } }, 'Show all')),
       el('p', { id: 'sg-near', className: 'sg-note', ariaLive: 'polite' }),
       el('h3', {}, 'Neurons in a 100 micrometer cube'),
       el('canvas', { id: 'sg-hist', className: 'sg-canvas', role: 'img', ariaLabel: 'How many cubes hold how many neurons' }),
@@ -243,7 +243,7 @@ function setMode(m) {
   mode = m; rec.playing = false; sim.events = [];
   for (const b of panel.querySelectorAll('.seg button')) { const on = b.dataset.m === m; b.classList.toggle('on', on); b.ariaPressed = String(on); }
   $('sg-body').replaceChildren(...VIEWS[m]());
-  if (m === 'tissue') { showOnly('cells', 'synapses'); quiet('h01'); resetTissue(); X.visit('h01'); drawHistogram(); }
+  if (m === 'tissue') { showOnly('cells', 'synapses'); quiet('h01'); resetTissue(); face('h01', 0.2, 0.3); drawHistogram(); }
   else if (m === 'device') { showOnly(); quiet('hmni'); face('hmni', -1.25, 0.18); drawDevice(); }
   else { setFlag(L.electrodes, m === 'recorded' ? 'MEASURED' : 'MODELED'); showOnly('electrodes'); quiet('hmni'); face('hmni', -1.25, 0.18); if (m === 'recorded') { drawRecorded(); if (!REDUCED) togglePlay(); } else { L.electrodes.vals.fill(20); setVals(L.electrodes); drawFalloff(); } }
   loop();

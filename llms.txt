@@ -1,0 +1,34 @@
+# Brainweave
+
+> A map of what has been measured in the brain, from a whole brain to single atoms. Formerly NeuroAtlas; record ids still start with na:.
+
+Research and noncommercial use. Each record names its own source and license, and some sources forbid commercial use. Not a medical device. Species are always labeled; animal data is not evidence about people.
+
+## API
+
+Read-only JSON, no key:
+
+- [index.json](https://brainweave.davidtphung.com/api/v1/index.json): This list, the build time and the rules for reading a record
+- [search.json](https://brainweave.davidtphung.com/api/v1/search.json): Every record that can be selected on the map: [id, label, flag, scale, system]
+- [systems.json](https://brainweave.davidtphung.com/api/v1/systems.json): The brains and samples on the map, with species, real size and coordinate space
+- [coverage.json](https://brainweave.davidtphung.com/api/v1/coverage.json): The coverage grid: scale by species by kind of data, with a status for each cell
+- [gaps.json](https://brainweave.davidtphung.com/api/v1/gaps.json): What does not exist, what the authors call unknown, and where sources disagree
+- [sources.json](https://brainweave.davidtphung.com/api/v1/sources.json): Every ingested source with its license, license check and citation
+- [ontology.json](https://brainweave.davidtphung.com/api/v1/ontology.json): Object and link types with how many records hold each
+- [loom.json](https://brainweave.davidtphung.com/api/v1/loom.json): The self-improvement loop: goals, bets, record and recent log
+- [openapi.json](https://brainweave.davidtphung.com/api/v1/openapi.json): The same endpoints as an OpenAPI 3.1 document
+
+## One record
+
+To read one record, take the 32-bit FNV-1a hash of its id in UTF-8, modulo 256, as two hex digits, and fetch /data/rec/<those digits>.json. The record is under its id.
+
+## MCP server
+
+A read-only MCP server in one Python file: https://brainweave.davidtphung.com/mcp/brainweave_mcp.py
+It runs on your own machine and reads this API. Python 3.9 or later, nothing to install.
+
+## Pages
+
+- [Map](https://brainweave.davidtphung.com/)
+- [How it works](https://brainweave.davidtphung.com/how.html)
+- [Sources and licenses](https://brainweave.davidtphung.com/data/sources.html)

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Brainweave improves itself</title>
+<meta name="description" content="Loom is the feedback loop behind Brainweave. It bets on every change before making it, scores the bet, and shows the record. Also: the open API and the MCP server for AI agents.">
+<meta property="og:title" content="How Brainweave improves itself">
+<meta property="og:image" content="https://brainweave.davidtphung.com/data/og.png">
+<meta name="theme-color" content="#050507">
+<link rel="canonical" href="https://brainweave.davidtphung.com/how.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root { color-scheme: dark; --bg: #050507; --surface: #121217; --ink: #fff; --soft: #c9ccd6; --dim: #9ba0ae; --line: rgba(255,255,255,.12); --accent: #4f7cff; --gap: #ff6b7a; --good: #7fd6a0; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--soft); font: 400 17px/1.5 "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", system-ui, sans-serif; letter-spacing: -.014em; -webkit-font-smoothing: antialiased; }
+main, header, footer { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+header { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 600; text-decoration: none; } .brand img { width: 30px; height: 24px; }
+h1, h2, h3 { color: var(--ink); font-weight: 600; letter-spacing: -.028em; line-height: 1.06; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(42px, 7vw, 76px); max-width: 13ch; padding: 11vh 0 28px; }
+h2 { font-size: clamp(30px, 4.4vw, 44px); margin-bottom: 18px; } h3 { font-size: 17px; letter-spacing: -.014em; line-height: 1.35; }
+p { margin: 0; max-width: 62ch; text-wrap: pretty; } p + p { margin-top: 14px; } section { padding: 88px 0 0; }
+a { color: var(--ink); text-decoration-color: var(--dim); text-underline-offset: 3px; } a:hover { text-decoration-color: var(--ink); } :is(a, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.big { font-size: clamp(20px, 2.5vw, 26px); line-height: 1.35; letter-spacing: -.02em; max-width: 34em; }
+ol.loop { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px 56px; } .loop h3 { font-size: 26px; letter-spacing: -.024em; margin-bottom: 6px; } .loop .wager h3 { color: var(--accent); }
+.goals, .log { margin-top: 32px; } .goal { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); } .goal b { color: var(--ink); font-weight: 400; } .goal span { font-variant-numeric: tabular-nums; text-align: right; } .goal small { grid-column: 1 / 3; color: var(--dim); font-size: 14px; }
+.met { color: var(--good); } .off { color: var(--ink); } .unknown { color: var(--dim); } .lost { color: var(--gap); }
+.numbers { display: flex; flex-wrap: wrap; gap: 24px 64px; margin-top: 36px; } .numbers div { color: var(--dim); font-size: 14px; } .numbers strong { display: block; color: var(--ink); font-size: 44px; font-weight: 600; letter-spacing: -.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.log { list-style: none; padding: 0; max-height: 420px; overflow: auto; overscroll-behavior: contain; font-size: 14px; } .log li { display: grid; grid-template-columns: 150px 1fr auto; gap: 18px; padding: 8px 0; } .log time, .log code { color: var(--dim); font-variant-numeric: tabular-nums; } .log code { font: 12px var(--mono); letter-spacing: 0; }
+.code { position: relative; margin: 18px 0 0; } .code pre { margin: 0; background: var(--surface); border-radius: 14px; padding: 20px 88px 20px 22px; overflow: auto; font: 14px/1.6 var(--mono); letter-spacing: 0; color: var(--ink); } .code button { position: absolute; top: 12px; right: 12px; font: 600 13px/1 inherit; font-family: inherit; color: var(--ink); background: rgba(255,255,255,.12); border: 0; border-radius: 999px; padding: 9px 14px; cursor: pointer; } .code button:hover { background: rgba(255,255,255,.2); }
+dl { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; gap: 12px 28px; margin: 28px 0 0; } dt { color: var(--ink); font: 14px/1.6 var(--mono); letter-spacing: 0; overflow-wrap: anywhere; } dd { margin: 0; }
+h2 + p + h3, .code + h3, dl + h3 { margin-top: 44px; } h3 + .code { margin-top: 12px; }
+footer { padding: 110px 24px 60px; color: var(--dim); font-size: 14px; } footer p { max-width: 74ch; }
+@media (max-width: 700px) { ol.loop { grid-template-columns: 1fr; } .log li { grid-template-columns: 1fr; gap: 0; } .log code { display: none; } dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 14px; } section { padding-top: 68px; } h1 { padding-top: 7vh; } }
+</style>
+</head>
+<body>
+<header><a class="brand" href="./" translate="no"><img src="mark.svg" alt="" width="30" height="24">Brainweave</a><a href="./">Open the map</a></header>
+<main>
+<h1>It bets on every change it makes</h1>
+<p class="big">Loom is the feedback loop that looks after this map. Before it acts, it writes down what will improve and how sure it is. Then it checks. Actions that keep losing their bets lose the right to run.</p>
+
+<section aria-labelledby="loop">
+<h2 id="loop">The loop</h2>
+<ol class="loop">
+<li><h3>Measure</h3><p>Read the project’s own files. If something can’t be read, it is reported as missing, never guessed.</p></li>
+<li><h3>Compare</h3><p>Hold each measurement against a goal that a person set.</p></li>
+<li class="wager"><h3>Bet</h3><p>Write down the expected result and its odds before anything runs. The odds come from that action’s own record.</p></li>
+<li><h3>Act</h3><p>Run one action from a short approved list, hand one task to an AI agent, or ask a person.</p></li>
+<li><h3>Settle</h3><p>Measure again. Meeting the goal by breaking a rule counts as a loss.</p></li>
+<li><h3>Remember</h3><p>Add it all to a ledger. Each line carries the checksum of the one before, so an edit to the past shows.</p></li>
+</ol>
+</section>
+
+<section aria-labelledby="now">
+<h2 id="now">Where it stands</h2>
+<p id="when">Loading the latest snapshot…</p>
+<div class="numbers" id="numbers"></div>
+<div class="goals" id="goals"></div>
+</section>
+
+<section aria-labelledby="log">
+<h2 id="log">The log</h2>
+<ol class="log" id="lines" tabindex="0" aria-label="Recent ledger lines, newest first"></ol>
+</section>
+
+<section aria-labelledby="limits">
+<h2 id="limits">What it can’t do</h2>
+<p>It can’t change its goals, its list of actions or its own past. It can’t loosen a rule to pass a check. It can’t publish, spend money, create accounts or write to anyone but its owner. Those need a person to say yes.</p>
+<p>It is not always awake. It runs on one computer, once a week or by hand, and this page shows the last snapshot that was published.</p>
+</section>
+
+<section aria-labelledby="agents">
+<h2 id="agents">For AI agents</h2>
+<p>Everything on the map is open to read, with no key. Agents can connect through a small MCP server that runs on your own machine. It is one Python file with nothing to install.</p>
+<h3>Get the server</h3>
+<div class="code"><pre>curl -O https://brainweave.davidtphung.com/mcp/brainweave_mcp.py</pre></div>
+<h3>Add it to Claude Code</h3>
+<div class="code"><pre>claude mcp add brainweave -- python3 "$PWD/brainweave_mcp.py"</pre></div>
+<h3>Then ask something like</h3>
+<div class="code"><pre>Using brainweave, what has never been measured in a whole human brain?</pre></div>
+<dl>
+<dt>about</dt><dd>What the map holds, how fresh it is, and its rules</dd>
+<dt>search_records</dt><dd>Find regions, cells, experiments and molecules by name</dd>
+<dt>get_record</dt><dd>One record with its values, uncertainty, method, source and license</dd>
+<dt>coverage</dt><dd>What kinds of data exist, for which species, at which scale</dd>
+<dt>list_gaps</dt><dd>What does not exist, open questions, and sources that disagree</dd>
+<dt>list_sources</dt><dd>Every source with its license and citation</dd>
+<dt>loom_status</dt><dd>The goals, bets and log on this page</dd>
+</dl>
+</section>
+
+<section aria-labelledby="api">
+<h2 id="api">The API</h2>
+<p>Plain JSON files. Start with the index, or load the <a href="api/v1/openapi.json">OpenAPI description</a>.</p>
+<div class="code"><pre>curl https://brainweave.davidtphung.com/api/v1/index.json</pre></div>
+<dl id="endpoints"></dl>
+</section>
+
+<section aria-labelledby="k8s">
+<h2 id="k8s">On Kubernetes</h2>
+<p>Loom works the way a Kubernetes controller does: it keeps closing the distance between what is wanted and what is true. It can run as one, with each goal as a resource you can list with kubectl. That version is tested against a stand-in for the Kubernetes API. It has not run on a real cluster yet.</p>
+</section>
+</main>
+<footer><p>For research and noncommercial use. Brainweave is not a medical device and makes no diagnostic or mind-reading claim. Several sources forbid commercial use; see <a href="data/sources.html">sources and licenses</a>. Made by David T Phung.</p></footer>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, ...kids) => { const e = document.createElement(tag); if (cls) e.className = cls; e.append(...kids); return e; };
+const day = (t) => new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(t));
+for (const box of document.querySelectorAll('.code')) {
+  const b = el('button', '', 'Copy'); b.type = 'button'; b.setAttribute('aria-live', 'polite');
+  b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(box.querySelector('pre').textContent); b.textContent = 'Copied'; } catch { b.textContent = 'Select and copy'; } setTimeout(() => { b.textContent = 'Copy'; }, 1800); });
+  box.append(b);
+}
+try {
+  const [s, index] = await Promise.all(['loom', 'index'].map(async (n) => { const r = await fetch(`api/v1/${n}.json`); if (!r.ok) throw new Error(r.status); return r.json(); }));
+  const met = s.goals.filter((g) => g.state === 'met').length;
+  $('when').textContent = `Snapshot from ${day(s.at)}.`;
+  const number = (n, t) => el('div', '', el('strong', '', String(n)), t);
+  $('numbers').append(number(`${met} of ${s.goals.length}`, 'goals met'), number(s.bets ? `${s.won} of ${s.bets}` : '0', 'bets won'), number(s.ledger_lines, s.chain_ok ? 'ledger lines, chain intact' : 'ledger lines, CHAIN BROKEN'));
+  const who = { auto: '', agent: 'An AI agent works on this, one small piece at a time.', ask: 'A person decides this.' };
+  const state = { met: 'Met', off: 'Not yet', unknown: 'Not measured' };
+  for (const g of s.goals) $('goals').append(el('div', 'goal', el('b', '', g.says), el('span', g.state, state[g.state] + (g.state === 'off' && g.value != null ? `, now ${g.value}` : '')), ...(g.state !== 'met' && who[g.mode] ? [el('small', '', who[g.mode])] : [])));
+  for (const r of s.log) { const t = el('time', '', day(r.at)); t.dateTime = r.at; $('lines').append(el('li', r.won === false ? 'lost' : '', t, el('span', '', r.text), el('code', '', r.sha))); }
+  if (!s.log.length) $('lines').append(el('li', '', 'Nothing logged yet.'));
+  for (const [name, text] of Object.entries(index.endpoints)) { const a = el('a', '', name); a.href = `api/v1/${name}`; $('endpoints').append(el('dt', '', a), el('dd', '', text)); }
+} catch (e) { $('when').textContent = 'The snapshot could not be loaded. Reload the page to try again.'; }
+</script>
+</body>
+</html>

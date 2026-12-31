@@ -1,0 +1,332 @@
+{
+  "schema": "brainwave.vessel.sample/1",
+  "stacks": {
+    "A": {
+      "spacingUm": [
+        0.994,
+        0.994,
+        5.0
+      ],
+      "sourceSize": [
+        512,
+        512,
+        67
+      ],
+      "sourceT": 3,
+      "sourceZ": [
+        3,
+        25
+      ],
+      "sourceChannel": 1,
+      "size": [
+        512,
+        512,
+        23
+      ],
+      "spacingSource": "Latin-1 OME Pixels opening tag in an incomplete Fiji metadata excerpt. One-based crop and time from metadata/table.png. The local origin is the first pixel center. Absolute origin and orientation are unknown.",
+      "files": {
+        "LICENSE": {
+          "oid": "2a37f497b5288e4f4f0824bde6b8a8d404e08429",
+          "bytes": 1072,
+          "sha256": "63080937be190da1200cfbd4b6c0451fa3f517a361a25eb577318c8e91be6737"
+        },
+        "README.md": {
+          "oid": "ac43a248b18494cc0cb21a516849ecaad8f9ecd8",
+          "bytes": 4124,
+          "sha256": "517deac37308a015d6384fc5cf36dc27def6ec4de2ae018756efd5fb05fe5005"
+        },
+        "metadata/README.md": {
+          "oid": "05838b863a9c40a06840c79686eac1d239759265",
+          "bytes": 749,
+          "sha256": "5e1877ca576be1704ceeb627a10f83062b8b2c09e9fa5e180c02b8d6d1622584"
+        },
+        "metadata/table.png": {
+          "oid": "fded607cceef739e3a504f30fa9264d7c3d6052b",
+          "bytes": 39067,
+          "sha256": "b056ace8ea7c9d9ee81926d8e974eaeb7dd9ba8356d82064393318df1bf134a3"
+        },
+        "metadata/poon2015_mixedSize_metadata.xml.txt": {
+          "oid": "eb3ca4dfe00ffbe92f50a7bdb4481111566447e9",
+          "bytes": 50977,
+          "sha256": "9893eae0412331bb2609d579d9db7392974b2d1087f3d4895845403a4d4c83ac"
+        },
+        "denoised/poon2015_mixedSize1_BM4D_denoised.tif": {
+          "oid": "efc9b541e555a3f644c3040e7a9ea512256652fe",
+          "bytes": 6032749,
+          "sha256": "0810c75dda0d514960e5261cf2d9650ddf126e00b5e6605ed7548992373493f4"
+        },
+        "labels/poon2015_mixedSize1_manualLabel_v2.tif": {
+          "oid": "e11d93c42b730c6a8f722e3d3dc50cecaf2f2286",
+          "bytes": 203950,
+          "sha256": "b84f24d54bdfc8b494d52dc11dc1605a25ac1bf5e5fd72b0751d8bd20f7b7783"
+        }
+      },
+      "frame": "Poon 2015 mixedSize1 · local XYZ · µm",
+      "voxels": 6029312,
+      "labeled": 570772,
+      "title": "development",
+      "tests": {
+        "direct": {
+          "cut": 20,
+          "overall": {
+            "tp": 399090,
+            "fp": 214545,
+            "fn": 171682,
+            "tn": 5243995,
+            "dice": 0.6739068580310653,
+            "precision": 0.6503703341562981,
+            "recall": 0.6992108933164206
+          }
+        },
+        "smooth": {
+          "cut": 22,
+          "overall": {
+            "tp": 384802,
+            "fp": 199604,
+            "fn": 185970,
+            "tn": 5258936,
+            "dice": 0.6662211364828624,
+            "precision": 0.65844977635411,
+            "recall": 0.6741781306721423
+          }
+        },
+        "background": {
+          "cut": 15,
+          "overall": {
+            "tp": 390410,
+            "fp": 181141,
+            "fn": 180362,
+            "tn": 5277399,
+            "dice": 0.6835369680904613,
+            "precision": 0.6830711520056828,
+            "recall": 0.684003419929499
+          }
+        }
+      },
+      "initialGrid": [
+        254,
+        256,
+        7
+      ],
+      "surface": {
+        "vertices": 107477,
+        "triangles": 211999,
+        "initialTriangles": 1397866,
+        "maxClippingUm": 0.15740203857421875,
+        "p95LinkUm": 2.515031046438748,
+        "maxLinkUm": 2.8036545901360546,
+        "method": "MODELED label surface, Gaussian occupancy σ 0.87 XY and 0.32 Z voxels, linear Z interpolation within the imaged slab, 0.5 isosurface, quadric reduction and truncation to bounds. Positions quantized at 1/128 voxel per axis. Lighting and material are illustrative.",
+        "limitation": "Each vertex points to a nearest positive label by Euclidean distance in nominal local physical space. The distance measures display lookup error only. Interpolation may change topology, especially between consecutive optical sections. Use the exact planes to check fine structures."
+      }
+    },
+    "B": {
+      "spacingUm": [
+        0.994,
+        0.994,
+        5.0
+      ],
+      "sourceSize": [
+        512,
+        512,
+        71
+      ],
+      "sourceT": null,
+      "sourceZ": null,
+      "sourceChannel": 1,
+      "size": [
+        512,
+        512,
+        25
+      ],
+      "spacingSource": "Nominal from parent OME Pixels tag. Chart lists 30 planes. Intensity and label files each contain 25. Parent crop, time and registration unknown. Pair by local file order only.",
+      "chartZ": [
+        1,
+        30
+      ],
+      "chartT": 1,
+      "files": {
+        "LICENSE": {
+          "oid": "2a37f497b5288e4f4f0824bde6b8a8d404e08429",
+          "bytes": 1072,
+          "sha256": "63080937be190da1200cfbd4b6c0451fa3f517a361a25eb577318c8e91be6737"
+        },
+        "README.md": {
+          "oid": "ac43a248b18494cc0cb21a516849ecaad8f9ecd8",
+          "bytes": 4124,
+          "sha256": "517deac37308a015d6384fc5cf36dc27def6ec4de2ae018756efd5fb05fe5005"
+        },
+        "metadata/README.md": {
+          "oid": "05838b863a9c40a06840c79686eac1d239759265",
+          "bytes": 749,
+          "sha256": "5e1877ca576be1704ceeb627a10f83062b8b2c09e9fa5e180c02b8d6d1622584"
+        },
+        "metadata/table.png": {
+          "oid": "fded607cceef739e3a504f30fa9264d7c3d6052b",
+          "bytes": 39067,
+          "sha256": "b056ace8ea7c9d9ee81926d8e974eaeb7dd9ba8356d82064393318df1bf134a3"
+        },
+        "metadata/poon2015_mixedSize2_raw_metadata.xml.txt": {
+          "oid": "943799a656e7221bca6f4098fb3705d1aced32f8",
+          "bytes": 10389,
+          "sha256": "8819ca4e8a9ecea164771779b202ff14460b3ec1d7139a703a52b5ccaca50793"
+        },
+        "denoised/poon2015_mixedSize2_BM4D_denoised.tif": {
+          "oid": "ea5fe944fdfd541872fe49879a3522957666c11d",
+          "bytes": 6557325,
+          "sha256": "a97652ca3f5f8f8bad465e5097c71b4a5edb030d73ec98d61d399449fc7a1fb7"
+        },
+        "labels/poon2015_mixedSize2_labels_v1.tif": {
+          "oid": "1e202344aceeaf193c689d586439a54a34327b30",
+          "bytes": 213688,
+          "sha256": "5fd001ba7ed181d2e33dc3045bca785bc4eb7d1f70c42dbabc0a1a34d7034417"
+        }
+      },
+      "frame": "Poon 2015 mixedSize2 · local XYZ · µm",
+      "voxels": 6553600,
+      "labeled": 589893,
+      "title": "transfer",
+      "tests": {
+        "direct": {
+          "cut": 20,
+          "overall": {
+            "tp": 334490,
+            "fp": 51229,
+            "fn": 255403,
+            "tn": 5912478,
+            "dice": 0.6857029228832774,
+            "precision": 0.8671856973599952,
+            "recall": 0.5670350385578401
+          }
+        },
+        "smooth": {
+          "cut": 22,
+          "overall": {
+            "tp": 316285,
+            "fp": 44982,
+            "fn": 273608,
+            "tn": 5918725,
+            "dice": 0.6650510955044366,
+            "precision": 0.8754882123194203,
+            "recall": 0.5361735094330666
+          }
+        },
+        "background": {
+          "cut": 15,
+          "overall": {
+            "tp": 338147,
+            "fp": 37564,
+            "fn": 251746,
+            "tn": 5926143,
+            "dice": 0.7003844225997407,
+            "precision": 0.9000188975036664,
+            "recall": 0.5732344679458817
+          }
+        }
+      },
+      "initialGrid": [
+        231,
+        278,
+        4
+      ],
+      "surface": {
+        "vertices": 107072,
+        "triangles": 212000,
+        "initialTriangles": 1513536,
+        "maxClippingUm": 0.11084886640310287,
+        "p95LinkUm": 2.5244028588999714,
+        "maxLinkUm": 2.8131885539522523,
+        "method": "MODELED label surface, Gaussian occupancy σ 0.87 XY and 0.32 Z voxels, linear Z interpolation within the imaged slab, 0.5 isosurface, quadric reduction and truncation to bounds. Positions quantized at 1/128 voxel per axis. Lighting and material are illustrative.",
+        "limitation": "Each vertex points to a nearest positive label by Euclidean distance in nominal local physical space. The distance measures display lookup error only. Interpolation may change topology, especially between consecutive optical sections. Use the exact planes to check fine structures."
+      }
+    }
+  },
+  "files": {
+    "A-planes.bin": {
+      "bytes": 1942358,
+      "sha256": "4daf59b0b4a368f34103dc1f632d89c3a74682545fcae4da0fb409b35dfb4b91",
+      "decodedBytes": 6782976,
+      "decodedSha256": "32286d7118a381820cfd4913d0ef65f4d408471033dde82dd618ccbfcfd53af6"
+    },
+    "A-smooth.bin": {
+      "bytes": 1549044,
+      "sha256": "335f7b18a668852bf73034fd2dfea5315ec4c76cc1b0969bbca95ff3a265e7c8",
+      "decodedBytes": 6029312,
+      "decodedSha256": "76aa9259d3d6c97e40411186c2d56ddbec65b1efb8015354a18e3d24d22aa2c4"
+    },
+    "A-background.bin": {
+      "bytes": 1706588,
+      "sha256": "34e745768ab7b7edff6ac69a3bd6779b7976d507cf477a110dd1433d7450efc3",
+      "decodedBytes": 6029312,
+      "decodedSha256": "9600f1bafe5d1a9f8c37aae8a8f6239447e6bbaf6b2e96aa6dd2fda658505901"
+    },
+    "A-surface.bin": {
+      "bytes": 2235030,
+      "sha256": "a329fe7956fec949554ab14185eb6ab0ad48bb7b0a8a30c1a35eaf8fda5fb7b2",
+      "decodedBytes": 4048684,
+      "decodedSha256": "ea3df44340672a8647be7252f6e36b712378ee96f917bdc6ae4368007c1d10a7"
+    },
+    "B-planes.bin": {
+      "bytes": 1911388,
+      "sha256": "c5339febc89538a133cc1f338d96a53564c43b49aee84339f727afb60ecb1bbf",
+      "decodedBytes": 7372800,
+      "decodedSha256": "4184a58e8aae3eca950251702914f0d3ec039b208d4c27859009b6fb17d17cad"
+    },
+    "B-smooth.bin": {
+      "bytes": 1550229,
+      "sha256": "a72aa90124b31d998f2966d77c5b81aed27f722f2a510db574491d7b28ef6019",
+      "decodedBytes": 6553600,
+      "decodedSha256": "f91467fed34b010ef17a01f37233e3295ae1e662366ab0e347c0acc6f83371f6"
+    },
+    "B-background.bin": {
+      "bytes": 1679632,
+      "sha256": "57a49e59c0b3f33adada6378ec2a496d5300709e401852809d4da35d312bcaec",
+      "decodedBytes": 6553600,
+      "decodedSha256": "c55f26286649fafb7ffeebf9592705f28651180c678153ee985bc5c9adcce56e"
+    },
+    "B-surface.bin": {
+      "bytes": 2228559,
+      "sha256": "a390679829fbdae3b9d821b8aa1a73db86697ce85382837813a55728d2e06e47",
+      "decodedBytes": 4043024,
+      "decodedSha256": "b3ee932896541c60a371e9136141075fa23d69456f2074f2bd7081c9837bf796"
+    },
+    "LICENSE.txt": {
+      "bytes": 1072,
+      "sha256": "63080937be190da1200cfbd4b6c0451fa3f517a361a25eb577318c8e91be6737"
+    }
+  },
+  "date": "2026-12-31",
+  "source": "petteriTeikari/vesselNN_dataset",
+  "version": "7f965723457ab9f0b3c5d0d041d8eac0a8905430",
+  "credit": "Petteri Teikari, Marc Santos, Charissa Poon and Kullervo Hynynen (2016). Deep Learning Convolutional Networks for Multiphoton Microscopy Vasculature Segmentation. Sunnybrook Research Institute, Toronto.",
+  "study": "https://arxiv.org/abs/1606.02382",
+  "license": "MIT",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "13.0.0",
+    "vtk": "9.3.1"
+  },
+  "species": "Mouse",
+  "samples": "Two released stacks. The crop chart identifies mouse 2 and mouse 1. Cohort and independence not verified.",
+  "scope": "Different image stacks, one per view. No world coordinates, no registration to the human reference, no measured vessel subtype, perfusion or velocity.",
+  "evidence": {
+    "image": "MEASURED · BM4D-denoised fluorescence, published 8-bit pixel codes. No absolute intensity calibration.",
+    "mask": "MODELED · Segmentation supplied with the dataset. The README describes manual labels. No per-voxel confidence or grader agreement was supplied.",
+    "algorithm": "PREDICTED · Experimental screening method. No modification of scans or labels.",
+    "surface": "MODELED · Smoothed occupancy in the local grid, assisted by display lighting."
+  },
+  "selection": {
+    "development": "A",
+    "evaluation": "B",
+    "selected": "background",
+    "policy": {
+      "differences": {
+        "dice": 0.014681499716463264,
+        "precision": 0.03283320014367119,
+        "recall": 0.006199429388041633
+      },
+      "passGate": false
+    },
+    "default": "direct"
+  }
+}

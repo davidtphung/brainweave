@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"
+    />
+    <script src="../secure.js"></script>
+    <title>Brainwave · Human H01 contact map</title>
+    <meta
+      name="description"
+      content="Explore the H01 proofread_104 table from one human temporal cortex specimen. Follow predicted contact annotations to twelve local segmentation masks and inspect disagreements."
+    />
+    <link rel="icon" href="../../brainwave-tab.svg" />
+    <link rel="stylesheet" href="../micro/style.css" />
+    <link rel="stylesheet" href="contacts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <a href="../../"
+          ><img alt="" src="../../brainwave-tab.svg" /><span>Brainwave</span></a
+        ><span class="divider"></span><a href="../#v=1&view=h01">Cortex</a>
+      </div>
+      <nav class="tabs" id="views" aria-label="Contact view">
+        <button data-key="map" aria-pressed="true">Sample</button>
+        <button data-key="cell">Cell</button>
+        <button data-key="mask">Crop</button>
+      </nav>
+      <div class="right">
+        <button
+          id="undo"
+          aria-label="Undo last view"
+          title="Undo last view"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 4-6 6 6 6M3 10h11a6 6 0 0 1 0 12" />
+          </svg>
+        </button>
+        <button id="share" aria-label="Copy view link" title="Copy view link">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m8 6 4-4 4 4M12 2v13M7 9H4v12h16V9h-3" />
+          </svg>
+        </button>
+        <button id="sources">Evidence</button>
+      </div>
+    </header>
+    <div role="status" id="notice">Reading H01 locations…</div>
+    <main id="viewer" aria-busy="true">
+      <section id="stage" aria-label="Human H01 contact locations">
+        <canvas
+          id="scene"
+          tabindex="0"
+          aria-label="3D view. Select a location to inspect it. Drag or use arrows to rotate. Shift-drag to pan. Pinch or use plus and minus to zoom."
+        ></canvas>
+        <canvas
+          id="flat"
+          hidden
+          aria-label="Flat XY projection of the same locations. Use the row and cell controls to browse."
+        ></canvas>
+        <div id="marks" hidden>
+          <div id="preTag" class="mark pre" hidden></div>
+          <div id="postTag" class="mark post" hidden></div>
+          <div id="reticle" class="mark selected" hidden></div>
+        </div>
+        <div id="headline">
+          <p class="eyebrow">Human · One patient · H01</p>
+          <h1 id="title">Contact map</h1>
+          <p id="subtitle">Temporal cortex · One tissue fragment</p>
+        </div>
+        <div
+          id="activeSide"
+          role="group"
+          aria-label="Side of the named cell"
+          class="tabs"
+        >
+          <button data-key="both">Both</button>
+          <button data-key="pre"><i class="pre"></i>Pre</button>
+          <button data-key="post"><i class="post"></i>Post</button>
+        </div>
+        <div id="surfaceControls" hidden>
+          <button id="cut" title="Hide the positive side of the selected slice">
+            Cut
+          </button>
+          <button id="pins" title="Show predicted endpoint markers">
+            Pins
+          </button>
+          <label
+            >Light
+            <input
+              type="range"
+              min="-1.5"
+              max="1.5"
+              step=".05"
+              value="0"
+              id="lampSide"
+          /></label>
+        </div>
+        <div id="bottom">
+          <div id="readout">
+            <div id="ruler"><i></i><span></span></div>
+            <p id="guidance">Select a dot to inspect it.</p>
+          </div>
+          <div id="tools">
+            <button
+              id="context"
+              title="Keep other cells faintly visible"
+              hidden
+            >
+              Context
+            </button>
+            <button id="focus" title="Focus on selection (F)">Focus</button>
+            <button id="spin">Orbit</button><button id="top">XY</button
+            ><button id="home">Reset</button>
+            <button id="out" aria-label="Zoom out">−</button
+            ><button id="in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+        <div id="warn" hidden></div>
+      </section>
+      <aside aria-label="H01 record" id="record">
+        <div id="mapFields">
+          <div class="eyebrow">Locations · Predicted</div>
+          <h2 id="sideTitle">104 named cells</h2>
+          <p id="intro">
+            Each dot marks the endpoint on the cell named in a source row. A dot
+            alone cannot identify its partner.
+          </p>
+          <div class="split" id="rowCounts">
+            <button id="choosePre">
+              <span><i class="pre"></i>Presynaptic</span><b id="preCount"></b>
+            </button>
+            <button id="choosePost">
+              <span><i class="post"></i>Postsynaptic</span
+              ><b id="postCount"></b>
+            </button>
+          </div>
+          <label class="row" for="cells"
+            >Cell ID<select id="cells"></select
+          ></label>
+          <form id="lookup">
+            <input
+              id="query"
+              aria-label="Find a row number or cell ID"
+              placeholder="Row number or cell ID"
+              inputmode="numeric"
+              autocomplete="off"
+              maxlength="12"
+            />
+            <button type="submit">Find</button>
+          </form>
+          <div id="lookupError" role="status" hidden></div>
+          <div id="starter">
+            <h3>Try a route</h3>
+            <button id="branch">
+              <b>Inside a dendrite</b
+              ><span>One predicted contact and its cell mask</span>
+            </button>
+            <button id="gap">
+              <b>Where labels disagree</b
+              ><span>Inspect an endpoint outside its mask</span>
+            </button>
+            <button id="collision">
+              <b>Same center, different rows</b
+              ><span>Why positions alone cannot link cells</span>
+            </button>
+          </div>
+        </div>
+        <div id="maskFields" hidden>
+          <label class="row" for="masks"
+            >Local mask<select id="masks"></select
+          ></label>
+          <div class="flex sectionlabel">
+            <b>Mask · Modeled</b>
+            <div
+              class="tabs"
+              id="axes"
+              role="group"
+              aria-label="Section orientation"
+            >
+              <button data-key="xy">XY</button><button data-key="xz">XZ</button
+              ><button data-key="yz">YZ</button>
+            </div>
+          </div>
+          <div id="tile">
+            <canvas
+              id="section"
+              tabindex="0"
+              aria-label="Supplied binary mask. Click or use arrows to move. Page Up and Page Down change section."
+            ></canvas>
+            <div class="mark selected" id="dot"></div>
+            <div class="mark pre" id="prePixel" hidden></div>
+            <div class="mark post" id="postPixel" hidden></div>
+            <div id="stepbar">1 µm</div>
+          </div>
+          <div id="steps">
+            <button id="prev" aria-label="Previous section">‹</button
+            ><input
+              type="range"
+              id="plane"
+              min="1"
+              max="111"
+              step="1"
+              aria-label="Mask section"
+            /><button id="next" aria-label="Next section">›</button>
+          </div>
+          <div class="flex" id="indices">
+            <span id="planeLabel"></span><span id="xyz"></span>
+          </div>
+          <div id="pixelText"></div>
+          <div class="flex endpoints">
+            <button id="toPre"><i class="pre"></i>Pre</button>
+            <button id="toPost"><i class="post"></i>Post</button>
+            <button id="toNearest">Nearest label</button>
+          </div>
+          <p id="agree"></p>
+          <label class="row" for="nearby"
+            >Local rows<select id="nearby"></select
+          ></label>
+        </div>
+        <div id="rowDetails" hidden>
+          <div class="flex">
+            <h3 id="rowHeading"></h3>
+            <button id="clear">Clear</button>
+          </div>
+          <div id="pager" class="flex">
+            <button id="back">← Previous</button
+            ><button id="forward">Next row →</button>
+          </div>
+          <p id="rowInfo"></p>
+          <table id="coordinates">
+            <thead>
+              <tr>
+                <th>Voxel</th>
+                <th>X</th>
+                <th>Y</th>
+                <th>Z</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p id="pairNote"></p>
+          <p id="repeat"></p>
+          <button id="same" hidden>Inspect the other row →</button>
+          <div class="flex endpoints" id="routes">
+            <button id="mapLink">Sample</button
+            ><button id="cellLink">Cell</button
+            ><button id="cropLink">Local mask</button>
+          </div>
+        </div>
+        <div class="boundary">
+          <strong id="frameTitle">One local sample</strong>
+          <p id="frameNote"></p>
+        </div>
+        <button id="learn">Source, limits &amp; methods <span>↗</span></button>
+      </aside>
+    </main>
+    <dialog id="proof" aria-labelledby="heading">
+      <div class="panelhead">
+        <h2 id="heading">H01 · Evidence</h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="prose"></div>
+    </dialog>
+    <dialog id="other" aria-labelledby="exTit">
+      <h2 id="exTit">Switch location</h2>
+      <p id="explanation"></p>
+      <div class="flex">
+        <button id="stay">Stay here</button
+        ><button id="example">Open example →</button>
+      </div>
+    </dialog>
+    <dialog id="failure" aria-labelledby="problem">
+      <h2 id="problem">This view is unavailable</h2>
+      <p id="why"></p>
+      <div class="flex">
+        <button id="retry">Retry</button><button id="goBack">Show sample</button
+        ><a href="../#v=1&view=h01">Cortex</a>
+      </div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

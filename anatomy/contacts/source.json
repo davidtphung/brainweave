@@ -1,0 +1,151 @@
+{
+  "schema": "brainwave.h01.location.source/1",
+  "dataset": "H01 · proofread_104",
+  "version": "20210601",
+  "species": "human",
+  "sample": "One temporal cortex fragment from one patient",
+  "scale": "L4–L5",
+  "confidence": "Verified secondary copy. Original publisher checksum unavailable. No type, pairing or accuracy inference.",
+  "publisher": "Lichtman Laboratory, Harvard University and Connectomics at Google",
+  "article": "https://doi.org/10.1126/science.adk4858",
+  "data": "https://h01-release.storage.googleapis.com/data.html",
+  "segmentation": "https://storage.googleapis.com/h01-release/data/20210601/proofread_104",
+  "originalTable": "https://storage.googleapis.com/h01-release/data/20210601/proofread_104/synapse_locations.csv",
+  "retrieved": "2026-12-31",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "secondary": "InquilineKea/spine-neck-tortuosity",
+  "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+  "snapshot": "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2",
+  "licenseEvidence": [
+    "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2/provenance/PROVENANCE.md",
+    "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/fetch_meta.json"
+  ],
+  "spacingNm": [
+    8,
+    8,
+    33
+  ],
+  "files": {
+    "provenance/PROVENANCE.md": {
+      "bytes": 9719,
+      "sha256": "b9a972683949ae6e2a6814c7c5876f44c88cdb7d825af9fa6062a297ecaa9d13",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/provenance/PROVENANCE.md"
+    },
+    "SHA256SUMS": {
+      "bytes": 294655,
+      "sha256": "a5d620b52d26bdc5a9e19b7ae8651300ae713a2e765305761e085f34ee8f8ef2",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/SHA256SUMS"
+    },
+    "h01_data/fetch_meta.json": {
+      "bytes": 1522,
+      "sha256": "b8b16b85f93d45f561006acaee13a27ce9192078f11156edb699eae945abbff3",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/fetch_meta.json"
+    },
+    "h01_data/CUTOUTS.sha256": {
+      "bytes": 148070,
+      "sha256": "142a5c5fcf92aeaef67f6c388e4b08fdbf76d2b6519fdf5b07d90e1a2daa6a97",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/CUTOUTS.sha256"
+    },
+    "h01_data/synapse_locations.csv": {
+      "bytes": 18917333,
+      "sha256": "640ccb12c75b930f96373c7273bbf9688aa111b97b425ee22d8ef6db19f496be",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/synapse_locations.csv"
+    },
+    "h01_data/candidates.csv": {
+      "bytes": 278194,
+      "sha256": "8c1e9d68d2217ea90a95b2860db34c21cc90ae137408e2710c0b9e8c45fe3468",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/candidates.csv"
+    },
+    "h01_data/cutouts/4711567524_01121.npz": {
+      "bytes": 135630,
+      "sha256": "52b752aae10394cc5c59a042e6eec9777c86180f97676c19bd196ccf32989ef7",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/4711567524_01121.npz"
+    },
+    "h01_data/cutouts/1930502394_02960.npz": {
+      "bytes": 146253,
+      "sha256": "373890b20dc253c13fc77b258abd0f98e0a201f412964dd8190a962ce8b4b190",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/1930502394_02960.npz"
+    },
+    "h01_data/cutouts/620880207_05515.npz": {
+      "bytes": 131987,
+      "sha256": "7c86a5fdbabffc2d7232fa7080b84b26f3afafd01ca51be7f32a9bd14722d384",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/620880207_05515.npz"
+    },
+    "h01_data/cutouts/1874244336_05335.npz": {
+      "bytes": 123931,
+      "sha256": "b0dc9c17ee75e8e816fa6b3a3bdf261bfb76b4fb61d7c808c9f6be58614f5af6",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/1874244336_05335.npz"
+    },
+    "h01_data/cutouts/1900905433_00024.npz": {
+      "bytes": 67771,
+      "sha256": "0dfc8bc4e6b83328f25ce47a9b4a44f8ca41e9fea20fe47d904c8c648810c236",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/1900905433_00024.npz"
+    },
+    "h01_data/cutouts/2889815798_00042.npz": {
+      "bytes": 66847,
+      "sha256": "64cf056bf9fb6d6c12f940e59e29e13d1a6a2017ebb8775ff225ff62ba4737fd",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/2889815798_00042.npz"
+    },
+    "h01_data/cutouts/3329117097_00122.npz": {
+      "bytes": 29585,
+      "sha256": "062cf3b7740fdce5586f71bbf98e3e5b885808f263ab077f07ecc1b55c2f0470",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/3329117097_00122.npz"
+    },
+    "h01_data/cutouts/3955003482_00083.npz": {
+      "bytes": 63082,
+      "sha256": "26ebd22293bafce4ca12a84a7b20beabd3b53653ac9b40d9c354ca2ab52eadd7",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/3955003482_00083.npz"
+    },
+    "h01_data/cutouts/4873639924_00029.npz": {
+      "bytes": 59026,
+      "sha256": "b13758a3f69d805bb708047fadcadbef6bb32af02097a336e86dc4a0a80a3fcf",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/4873639924_00029.npz"
+    },
+    "h01_data/cutouts/5061320552_00467.npz": {
+      "bytes": 55692,
+      "sha256": "1b68f7450a42fbc7ada504266ec5ba6c801583f61559492a41fb81caedfa2684",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/5061320552_00467.npz"
+    },
+    "h01_data/cutouts/5352961465_00010.npz": {
+      "bytes": 20968,
+      "sha256": "86f61577f2a8f6f62a1e1b6f0950933fa002086815dc7ea3500f1d2017d4749e",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/5352961465_00010.npz"
+    },
+    "h01_data/cutouts/5832764277_00031.npz": {
+      "bytes": 52938,
+      "sha256": "397f9e5d673cbe3b0fbd849283fa9fa2150c7874e9e581e3245586119dd59796",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/5832764277_00031.npz"
+    }
+  },
+  "originalCrops": [
+    "4711567524_01121",
+    "1930502394_02960",
+    "620880207_05515",
+    "1874244336_05335"
+  ],
+  "additionalCrops": [
+    "1900905433_00024",
+    "2889815798_00042",
+    "3329117097_00122",
+    "3955003482_00083",
+    "4873639924_00029",
+    "5061320552_00467",
+    "5352961465_00010",
+    "5832764277_00031"
+  ],
+  "excluded": {
+    "README.md": {
+      "bytes": 14974,
+      "sha256": "de7d09899ecbd790402c756f2215df8c442ebeeb4d6b0407c1b69b58492ca70d",
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/README.md",
+      "expected": "ec9a9059e04dfe53941f98e1769e7eb335730de219dfa630c4c397faed79239f",
+      "reason": "The README at the pinned commit differs from the upstream SHA256SUMS entry. Excluded from ingestion, attribution checks and scientific claims. The separate provenance notice, table, crop digests and metadata must match."
+    }
+  },
+  "samplingReference": {
+    "url": "https://github.com/InquilineKea/spine-neck-tortuosity/blob/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_fetch.py#L63-L73",
+    "sha256": "2fd0227a9d0695fbcacf848cefdb901cbf52d92a8041fa7342dec783c5caaa49",
+    "role": "Read-only origin of candidate suffix, a zero-based post-row ordinal within each named cell. No upstream code executed."
+  }
+}

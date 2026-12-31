@@ -37,7 +37,8 @@ def transfer(cohort):
 
 def probe():
     out=dict(run=os.environ['GITHUB_RUN_ID'],revision=os.environ['GITHUB_SHA'],records=[],errors=[],routes={})
-    paths=['/','/signal.html','/monitor/','/physics/']
+    paths=['/','/signal.html','/monitor/','/physics/', '/anatomy/', '/lattice/',
+           '/anatomy/micro/', '/anatomy/contacts/']
     out['routeCount']=len(paths)
     if os.getenv('MODEL_TESTS'):
         out['modelChecks']={'passed':int(os.environ['MODEL_TESTS']),

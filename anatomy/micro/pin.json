@@ -1,0 +1,54 @@
+{
+  "repository": "petteriTeikari/vesselNN_dataset",
+  "revision": "7f965723457ab9f0b3c5d0d041d8eac0a8905430",
+  "terms": "MIT",
+  "files": {
+    "LICENSE": {
+      "oid": "2a37f497b5288e4f4f0824bde6b8a8d404e08429",
+      "bytes": 1072,
+      "sha256": "63080937be190da1200cfbd4b6c0451fa3f517a361a25eb577318c8e91be6737"
+    },
+    "README.md": {
+      "oid": "ac43a248b18494cc0cb21a516849ecaad8f9ecd8",
+      "bytes": 4124,
+      "sha256": "517deac37308a015d6384fc5cf36dc27def6ec4de2ae018756efd5fb05fe5005"
+    },
+    "denoised/poon2015_mixedSize1_BM4D_denoised.tif": {
+      "oid": "efc9b541e555a3f644c3040e7a9ea512256652fe",
+      "bytes": 6032749
+    },
+    "denoised/poon2015_mixedSize2_BM4D_denoised.tif": {
+      "oid": "ea5fe944fdfd541872fe49879a3522957666c11d",
+      "bytes": 6557325
+    },
+    "labels/poon2015_mixedSize1_manualLabel_v2.tif": {
+      "oid": "e11d93c42b730c6a8f722e3d3dc50cecaf2f2286",
+      "bytes": 203950
+    },
+    "labels/poon2015_mixedSize2_labels_v1.tif": {
+      "oid": "1e202344aceeaf193c689d586439a54a34327b30",
+      "bytes": 213688
+    },
+    "metadata/README.md": {
+      "oid": "05838b863a9c40a06840c79686eac1d239759265",
+      "bytes": 749,
+      "sha256": "5e1877ca576be1704ceeb627a10f83062b8b2c09e9fa5e180c02b8d6d1622584"
+    },
+    "metadata/poon2015_mixedSize2_raw_metadata.xml.txt": {
+      "oid": "943799a656e7221bca6f4098fb3705d1aced32f8",
+      "bytes": 10389
+    },
+    "metadata/poon2015_mixedSize_metadata.xml.txt": {
+      "oid": "eb3ca4dfe00ffbe92f50a7bdb4481111566447e9",
+      "bytes": 50977
+    },
+    "metadata/table.png": {
+      "oid": "fded607cceef739e3a504f30fa9264d7c3d6052b",
+      "bytes": 39067,
+      "sha256": "b056ace8ea7c9d9ee81926d8e974eaeb7dd9ba8356d82064393318df1bf134a3"
+    }
+  },
+  "label": "Poon 2015 mixed-size",
+  "credit": "Petteri Teikari, Marc Santos, Charissa Poon and Kullervo Hynynen (2016). Deep Learning Convolutional Networks for Multiphoton Microscopy Vasculature Segmentation. Sunnybrook Research Institute, Toronto.",
+  "study": "https://arxiv.org/abs/1606.02382"
+}

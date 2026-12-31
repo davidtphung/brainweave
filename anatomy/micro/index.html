@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"
+    />
+    <script src="../secure.js"></script>
+    <title>Brainwave · Mouse microvessels</title>
+    <meta
+      name="description"
+      content="Trace the surface of a mouse microvessel to its fluorescence image. Compare published labels and three simple predictions in two multiphoton microscopy stacks."
+    />
+    <link rel="icon" href="../../brainwave-tab.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <a href="../../"
+          ><img alt="" src="../../brainwave-tab.svg" /><span>Brainwave</span></a
+        ><span class="divider"></span
+        ><a href="../#v=1&view=anatomy&show=arteries,veins&ghost=1">Anatomy</a>
+      </div>
+      <nav aria-label="Image stack" class="tabs" id="stack">
+        <button data-value="A" title="Development · 23 sections">
+          Stack A
+        </button>
+        <button data-value="B" title="Transfer · 25 sections">Stack B</button>
+      </nav>
+      <div class="right">
+        <button
+          id="undo"
+          title="Undo last change (Ctrl or Command Z)"
+          aria-label="Undo last change"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 4-6 6 6 6M3 10h11a6 6 0 0 1 0 12" />
+          </svg>
+        </button>
+        <button
+          id="share"
+          title="Copy link to this view"
+          aria-label="Copy view link"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m8 6 4-4 4 4M12 2v13M7 9H4v12h16V9h-3" />
+          </svg>
+        </button>
+        <button id="sources">Evidence</button>
+      </div>
+    </header>
+    <div id="notice" role="status">Loading the microscope images…</div>
+    <main id="viewer" aria-busy="true">
+      <section id="stage" aria-label="3D inspection">
+        <canvas
+          id="scene"
+          tabindex="0"
+          aria-label="Mouse vessel surface. Drag or use the arrows to rotate. Shift-drag to pan. Scroll or use plus and minus to zoom. Select a vessel to inspect its published label."
+        ></canvas>
+        <div id="headline">
+          <p class="eyebrow">
+            Mouse <span>·</span> One stack <span>·</span>
+            <span id="mode">Modeled</span>
+          </p>
+          <h1>Microvessels</h1>
+          <p id="subtitle">Multiphoton microscopy</p>
+        </div>
+        <div id="fallback" hidden>
+          <h2>Microscope view</h2>
+          <p id="reason"></p>
+          <button id="jump">View the sections ↓</button>
+          <button id="again">Retry 3D</button>
+        </div>
+        <div id="lightbar">
+          <div class="tabs" id="crop" aria-label="3D cut" role="group">
+            <button data-value="whole">Full</button>
+            <button
+              data-value="cut"
+              title="Hide the sections in front of the chosen plane"
+            >
+              Cut
+            </button>
+            <button
+              data-value="slab"
+              title="One 5 µm slab around the chosen plane"
+            >
+              Slab
+            </button>
+          </div>
+          <button
+            id="appearance"
+            aria-label="Surface and lighting"
+            title="Surface and lighting"
+            aria-controls="lamp"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5" />
+              <path
+                d="M12 1v2.6M12 20.4V23M1 12h2.6M20.4 12H23M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+              />
+            </svg>
+          </button>
+          <div id="lamp" hidden>
+            <label
+              >Surface<select id="tint">
+                <option value="tissue">Vessel model</option>
+                <option value="signal">Signal tint</option>
+                <option value="projection">Optical projection</option>
+                <option value="errors">Missed labels</option>
+              </select></label
+            >
+            <label
+              >Side light<input
+                type="range"
+                min="-1.5"
+                max="1.5"
+                step=".05"
+                id="light"
+            /></label>
+            <small
+              >Light and shading are illustrative. Surface colors use nearby
+              labeled voxels.</small
+            >
+          </div>
+        </div>
+        <div id="bottom">
+          <div id="readout">
+            <div id="ruler"><i></i><span></span></div>
+            <p id="guidance">Select a vessel to open its section.</p>
+          </div>
+          <div id="tools">
+            <button id="project" title="Toggle 3D maximum-intensity projection">
+              Signal
+            </button>
+            <button
+              id="focus"
+              title="Focus on the marked voxel (F)"
+              aria-label="Focus on voxel"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="7.5" />
+                <circle cx="12" cy="12" r="1" />
+                <path d="M1 12h5m12 0h5M12 1v5m0 12v5" />
+              </svg>
+            </button>
+            <button id="spin">Orbit</button><button id="top">Top</button
+            ><button id="home" title="Reset camera (R)">Reset</button>
+            <button id="out" aria-label="Zoom out">−</button
+            ><button id="in" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+      </section>
+      <aside id="inspection" aria-label="Optical sections">
+        <div class="panelhead">
+          <label for="plane">Section <output id="depth"></output></label
+          ><button
+            id="pop"
+            aria-label="Enlarge section"
+            title="Enlarge section"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" />
+            </svg>
+          </button>
+        </div>
+        <div id="imagebox">
+          <div id="pixels">
+            <canvas
+              id="image"
+              width="512"
+              height="512"
+              tabindex="0"
+              aria-label="Mouse fluorescence. Select an image point or use arrows to move the cursor and Page Up or Down for sections."
+            ></canvas>
+            <div id="cross"></div>
+            <div id="microscale">100 µm</div>
+          </div>
+        </div>
+        <div id="steps">
+          <button id="prev" aria-label="Previous section">‹</button>
+          <input id="plane" type="range" step="1" min="1" value="1" max="23" />
+          <button id="next" aria-label="Next section">›</button>
+        </div>
+        <div id="factors"><span id="grid"></span><span id="signal"></span></div>
+        <nav class="tabs" aria-label="Image overlay" id="channel">
+          <button data-value="image">Image</button>
+          <button data-value="label">Labels</button>
+          <button data-value="errors">Errors</button>
+        </nav>
+        <div class="details" id="inspect">
+          <div id="interpret"></div>
+          <p id="point"></p>
+          <label class="row" for="gain"
+            >Brightness<input
+              type="range"
+              id="gain"
+              min=".5"
+              max="4"
+              step=".05" /><output id="readGain"></output
+          ></label>
+          <p id="imaging">MEASURED · Processed fluorescence</p>
+        </div>
+        <div class="details" id="predict" hidden>
+          <div class="legend">
+            <span class="miss">Miss</span><span class="extra">Extra</span
+            ><span class="match">Match</span>
+          </div>
+          <div id="hit" role="status"></div>
+          <div id="examples">
+            <button id="miss">Next miss →</button
+            ><button id="extra">Next extra →</button>
+          </div>
+          <label class="row"
+            >Method
+            <select id="method">
+              <option value="direct">Intensity</option>
+              <option value="smooth">Smooth</option>
+              <option value="background">Local background</option>
+            </select></label
+          >
+          <label class="row"
+            >Cutoff<input
+              type="range"
+              min="1"
+              max="255"
+              step="1"
+              id="cut" /><output id="readCut"></output
+          ></label>
+          <div class="flex">
+            <span id="status"></span><button id="locked">Reset cutoff</button>
+          </div>
+          <table id="scores">
+            <thead>
+              <tr>
+                <th>Prediction</th>
+                <th>Dice</th>
+                <th>Precision</th>
+                <th>Recall</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <details>
+            <summary>Voxel counts and limits</summary>
+            <div id="counts"></div>
+            <p>
+              Voxels within a stack are correlated. The surface shows misses on
+              the original shape. Check the section to see exact errors
+              including extra predictions.
+            </p>
+          </details>
+          <p id="decision"></p>
+        </div>
+        <p id="warning"></p>
+        <button id="learn">Study, methods &amp; limits <span>↗</span></button>
+      </aside>
+    </main>
+    <dialog id="proof" aria-labelledby="study">
+      <div class="panelhead">
+        <h2 id="study">Evidence</h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="prose"></div>
+    </dialog>
+    <dialog id="failure" aria-labelledby="problem">
+      <h2 id="problem">The data could not be verified</h2>
+      <p id="why"></p>
+      <div class="flex">
+        <button id="retry">Retry</button><button id="other">Switch stack</button
+        ><a href="../">Back to anatomy</a>
+      </div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

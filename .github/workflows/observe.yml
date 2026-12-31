@@ -20,5 +20,7 @@ jobs:
           done
           curl -fsS https://physionet.org/content/eegmmidb/1.0.0/ > license
           grep -i 'attribution' license | head | while read line; do echo "::notice::$line"; done
-          curl -fsS https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf -o sample
+          curl -LfSs https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf -o sample
           echo "::notice::$(sha256sum sample)"
+          test -s sample
+          echo "::notice::$(head -c 256 sample|tail -c72)"

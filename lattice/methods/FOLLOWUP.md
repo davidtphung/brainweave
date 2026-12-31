@@ -1,6 +1,6 @@
 # Brainwave · second checks · 31 December 2026 UTC
 
-The primary analysis in [PLAN.md](PLAN.md) remains unchanged. Its results are in [meg.json](data/meg.json) and [graz.json](data/graz.json). The first attempt to read the phantom stopped at an orientation normalization check. The largest departure from unit length was 0.00009647. We recorded it, checked determinants and orthogonality, preserved the stored vectors and used a norm tolerance of 0.0002 before fitting. No sensor readings were scored before that repair.
+The primary analysis in [PLAN.md](PLAN.md) remains unchanged. Its results are in [meg.json](../data/meg.json) and [graz.json](../data/graz.json). The first attempt to read the phantom stopped at an orientation normalization check. The largest departure from unit length was 0.00009647. We recorded it, checked determinants and orthogonality, preserved the stored vectors and used a norm tolerance of 0.0002 before fitting. No sensor readings were scored before that repair.
 
 ## EEG review queue experiment
 

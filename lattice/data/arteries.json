@@ -1,0 +1,1933 @@
+{
+  "schema": "brainwave.artery-evaluation/1",
+  "checked": "2026-12-31",
+  "source": {
+    "title": "Brain Artery Segmentation for Structural MRI",
+    "by": "Sabrowsky-Hirsch, AlShenoudy, Thumfart, Giretzlehner and Scharinger, MIDL 2024",
+    "paper": "https://openreview.net/forum?id=KXmiNZYuBR",
+    "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/midl2024/README.md",
+    "revision": "ceccce53fe159e66f571d951d492126c2d527b7e",
+    "license": "Apache-2.0",
+    "licenseScope": "RISC Software repository materials only. Underlying IXI and TubeTK scans excluded.",
+    "acquisition": "Public GitHub Contents API. Repository license and method checked before tables. Only derived summaries released.",
+    "files": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/LICENSE",
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/README.md",
+        "bytes": 2530,
+        "sha256": "ab64fc1e8ac4eafd58f54210849ebf1c4d530c7d54e943d6009e7b2be7abc19c"
+      },
+      {
+        "path": "midl2024/README.md",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/midl2024/README.md",
+        "bytes": 8364,
+        "sha256": "79b8d5647864e37946614dd44fba30984d885e44f3139be54b069f99e47905e0"
+      },
+      {
+        "path": "midl2024/resource/val_dsc_full.csv",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/midl2024/resource/val_dsc_full.csv",
+        "bytes": 111450,
+        "sha256": "4e489db777017ea944e4c14e69dc398ec7529bf435115e4fe000215a33690a9b"
+      },
+      {
+        "path": "midl2024/resource/val_dsc_cow.csv",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/midl2024/resource/val_dsc_cow.csv",
+        "bytes": 111443,
+        "sha256": "c65fa296c2351b1ed3a9063e36481f6cff6fa75cf4797c8aa53728672419f78d"
+      },
+      {
+        "path": "midl2024/resource/MNI_eval_roi.nrrd",
+        "url": "https://github.com/risc-mi/cerebral-artery-segmentation/blob/ceccce53fe159e66f571d951d492126c2d527b7e/midl2024/resource/MNI_eval_roi.nrrd",
+        "bytes": 126927,
+        "sha256": "94bcc63b02ea0385e5e395d1871d2b49363c8f6a50d4c5bdc472b940db4aedaa"
+      }
+    ]
+  },
+  "plan": "b04a6eb82433d4c2500d1767160d0812b5c25a81",
+  "species": "Homo sapiens",
+  "flag": "PREDICTED",
+  "method": "Reanalysis of published validation Dice against transferred angiographic predictions. No new inference.",
+  "unit": "Scan and sequence. Several scans may share a filename stem. Unique participant and fold counts cannot be verified from these tables.",
+  "quality": "High confidence in arithmetic under the stated grouping. Absolute anatomical validity and independence unknown.",
+  "comparison": "Region minus whole image for the same prediction and reference. Each bound is a percentile of paired resamples, conditional on the released rows.",
+  "bootstrap": {
+    "unit": "Filename stem before final sequence suffix",
+    "rng": "PCG64",
+    "seed": 143,
+    "repeats": 2000,
+    "quantile": [
+      0.025,
+      0.975
+    ],
+    "method": "linear",
+    "scope": "Sample stems in the selected set, keeping every sequence for a sampled stem. Reset RNG per set."
+  },
+  "structural": [
+    "PD",
+    "T2",
+    "T1",
+    "MPR",
+    "FL"
+  ],
+  "sequences": [
+    "PD",
+    "T2",
+    "T1",
+    "MPR",
+    "FL",
+    "MRA"
+  ],
+  "published": {
+    "structural": 0.66,
+    "PD": 0.7,
+    "folds": 5
+  },
+  "results": {
+    "PD": {
+      "pairs": 569,
+      "groups": 569,
+      "byScan": {
+        "whole": {
+          "mean": 0.5745861819226713,
+          "range95": [
+            0.5697337457332601,
+            0.5794617613900707
+          ]
+        },
+        "region": {
+          "mean": 0.7002695578927933,
+          "range95": [
+            0.6949293949648497,
+            0.7051746661340944
+          ]
+        },
+        "difference": {
+          "mean": 0.12568337597012202,
+          "range95": [
+            0.12182722519771574,
+            0.12947924113216164
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.096016392,
+        0.12531683100000002,
+        0.15382953700000002
+      ],
+      "higher": 566,
+      "equal": 0,
+      "lower": 3,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 569,
+        "Normal": 0
+      }
+    },
+    "T2": {
+      "pairs": 666,
+      "groups": 666,
+      "byScan": {
+        "whole": {
+          "mean": 0.5276150371081081,
+          "range95": [
+            0.52278495508491,
+            0.5322981627268014
+          ]
+        },
+        "region": {
+          "mean": 0.6690570905090089,
+          "range95": [
+            0.6636853381815312,
+            0.674484104835246
+          ]
+        },
+        "difference": {
+          "mean": 0.14144205340090077,
+          "range95": [
+            0.1381175914795798,
+            0.14458145429039138
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.11483270500000002,
+        0.1416997385,
+        0.16928816700000004
+      ],
+      "higher": 664,
+      "equal": 0,
+      "lower": 2,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 569,
+        "Normal": 97
+      }
+    },
+    "T1": {
+      "pairs": 569,
+      "groups": 569,
+      "byScan": {
+        "whole": {
+          "mean": 0.4922870022126537,
+          "range95": [
+            0.48777965581142335,
+            0.496632060124253
+          ]
+        },
+        "region": {
+          "mean": 0.6440076205694197,
+          "range95": [
+            0.6389099050443318,
+            0.6489400800572925
+          ]
+        },
+        "difference": {
+          "mean": 0.15172061835676603,
+          "range95": [
+            0.14822381186489386,
+            0.15517568458418282
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.124289604,
+        0.15338853100000005,
+        0.18146271800000002
+      ],
+      "higher": 567,
+      "equal": 0,
+      "lower": 2,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 569,
+        "Normal": 0
+      }
+    },
+    "MPR": {
+      "pairs": 64,
+      "groups": 64,
+      "byScan": {
+        "whole": {
+          "mean": 0.4582844078124999,
+          "range95": [
+            0.4432879752566405,
+            0.4720363077621094
+          ]
+        },
+        "region": {
+          "mean": 0.6094608200468749,
+          "range95": [
+            0.5910111795878903,
+            0.6258729249613282
+          ]
+        },
+        "difference": {
+          "mean": 0.15117641223437495,
+          "range95": [
+            0.13760266265195323,
+            0.1636516471015628
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.12239696100000004,
+        0.15784338600000003,
+        0.17363729149999996
+      ],
+      "higher": 63,
+      "equal": 0,
+      "lower": 1,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 0,
+        "Normal": 64
+      }
+    },
+    "FL": {
+      "pairs": 89,
+      "groups": 89,
+      "byScan": {
+        "whole": {
+          "mean": 0.39913238975280896,
+          "range95": [
+            0.38945071071292126,
+            0.4087551446837078
+          ]
+        },
+        "region": {
+          "mean": 0.5820594936404495,
+          "range95": [
+            0.5703288265929773,
+            0.593878607770225
+          ]
+        },
+        "difference": {
+          "mean": 0.18292710388764055,
+          "range95": [
+            0.17415353346966272,
+            0.1913751355266857
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.15311435100000004,
+        0.19193270399999995,
+        0.21391954800000001
+      ],
+      "higher": 89,
+      "equal": 0,
+      "lower": 0,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 0,
+        "Normal": 89
+      }
+    },
+    "MRA": {
+      "pairs": 669,
+      "groups": 669,
+      "byScan": {
+        "whole": {
+          "mean": 0.9107336146113614,
+          "range95": [
+            0.9063072781124442,
+            0.9147973601144239
+          ]
+        },
+        "region": {
+          "mean": 0.9352022275351277,
+          "range95": [
+            0.9318202046101278,
+            0.9383482009701056
+          ]
+        },
+        "difference": {
+          "mean": 0.024468612923766342,
+          "range95": [
+            0.02298352910691335,
+            0.026036068802803337
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.011838243999999998,
+        0.019153157000000087,
+        0.03280641200000001
+      ],
+      "higher": 655,
+      "equal": 0,
+      "lower": 14,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 570,
+        "Normal": 99
+      }
+    },
+    "structural": {
+      "pairs": 1957,
+      "groups": 669,
+      "byScan": {
+        "whole": {
+          "mean": 0.5228898524655083,
+          "range95": [
+            0.5184873710309111,
+            0.5268241909327473
+          ]
+        },
+        "region": {
+          "mean": 0.6649435484113434,
+          "range95": [
+            0.6599661752850249,
+            0.6694904615778862
+          ]
+        },
+        "difference": {
+          "mean": 0.14205369594583506,
+          "range95": [
+            0.13914280329639256,
+            0.14473567175825183
+          ]
+        }
+      },
+      "bySequence": {
+        "whole": {
+          "mean": 0.4903810037617483,
+          "range95": [
+            0.4856277521923182,
+            0.49508433274552616
+          ]
+        },
+        "region": {
+          "mean": 0.6409709165317092,
+          "range95": [
+            0.634475461913025,
+            0.6468478515380365
+          ]
+        },
+        "difference": {
+          "mean": 0.15058991276996092,
+          "range95": [
+            0.14625988620492836,
+            0.1549450287635291
+          ]
+        }
+      },
+      "deltaQuartiles": [
+        0.113382078,
+        0.142704559,
+        0.172437285
+      ],
+      "higher": 1949,
+      "equal": 0,
+      "lower": 8,
+      "zeros": [
+        0,
+        0
+      ],
+      "bySource": {
+        "IXI": 1707,
+        "Normal": 250
+      }
+    }
+  },
+  "audit": {
+    "pairs": 2626,
+    "groups": 669,
+    "duplicates": 0,
+    "missing": 0,
+    "unmatched": 0,
+    "sqliteMeanTolerance": 1e-12,
+    "schema": [
+      "index",
+      "id",
+      "label",
+      "metric",
+      "value"
+    ],
+    "join": [
+      "id",
+      "label"
+    ],
+    "metric": "dsc"
+  },
+  "frame": {
+    "flag": "MODELED",
+    "template": {
+      "accessed": "2026-12-28",
+      "credit": "© 2018 Allen Institute. Modified components of Cell Locator. MNI MRI © Louis Collins, McGill University.",
+      "license": "BSD-3-Clause Cell Locator distribution with separate McGill MNI terms",
+      "sha256": "18a1df16db3b2c22aa00f1f06a67954940b88d526af0b27cd9402839f79788ce",
+      "version": "0.3.0-2022-07-25",
+      "url": "https://github.com/BICCN/cell-locator/releases/tag/0.3.0-2022-07-25",
+      "layers": {
+        "T1": {
+          "bytes": 31417303,
+          "decodedSha256": "d5d5ba301e5082177e8f713abcde6eaadb43d7130c7bde82584942b730a31c27",
+          "flag": "MODELED",
+          "method": "Scaled T1 intensity. Clip to [0,100], multiply by 2.55 and round in binary64 to nearest with ties to even.",
+          "origin": [
+            -98,
+            -134,
+            -72
+          ],
+          "pitch": 0.5,
+          "sha256": "face7a89ade93fa9c51c90a45362f604e68441c7d8d2870066cdfcaccf138437",
+          "size": [
+            394,
+            466,
+            378
+          ],
+          "source": "cell",
+          "type": "|u1"
+        },
+        "labels": {
+          "bytes": 1744993,
+          "decodedSha256": "47d07e0c4dba6a73c9e97ef1ec322713727f2af6daad3a4423ae8caa0147adc5",
+          "flag": "MODELED",
+          "method": "Cell Locator uint32 human masks recoded losslessly to uint8.",
+          "origin": [
+            -98,
+            -134,
+            -72
+          ],
+          "pitch": 0.5,
+          "sha256": "7b66aa2b24a85a7657250e7a16dfd98f4103f65c224fe07d1f35001eae8958bb",
+          "size": [
+            394,
+            466,
+            378
+          ],
+          "source": "cell",
+          "type": "|u1"
+        }
+      },
+      "manifestSHA256": "189872561747f5c932e3876abf53cac0f6bf6a18ea7b116b100e58db094e142d",
+      "n": 152,
+      "unit": "MRI template contributors",
+      "frame": "MNI152NLin2009bSym"
+    },
+    "review": "c241ea0814eaa3d55736b637077ed07d90f3fbcb",
+    "purpose": "Scoring area and anatomical context. No vascular prediction is shown.",
+    "alignment": "Matching template affine. Maximum grid discrepancy 0 mm. Unknown registration error in individual MR images.",
+    "shape": [
+      394,
+      466,
+      378
+    ],
+    "nativeToRasMm": [
+      [
+        0.5,
+        0.0,
+        0.0,
+        -98.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0,
+        -134.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        -72.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "positive": 1630889,
+    "volumeMm3": 203861.125,
+    "unassigned": 604500,
+    "extent": [
+      [
+        112,
+        187,
+        35
+      ],
+      [
+        284,
+        338,
+        143
+      ]
+    ],
+    "regions": [
+      {
+        "code": 1,
+        "name": "olfactory bulb",
+        "id": "DHBA:10307",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 2,
+        "name": "anterior olfactory nucleus",
+        "id": "DHBA:10308",
+        "voxels": 2446,
+        "inside": [
+          176,
+          287,
+          104
+        ]
+      },
+      {
+        "code": 3,
+        "name": "piriform cortex",
+        "id": "DHBA:10311",
+        "voxels": 3176,
+        "inside": [
+          162,
+          273,
+          101
+        ]
+      },
+      {
+        "code": 4,
+        "name": "frontal agranular insular cortex (area FI)",
+        "id": "DHBA:10329",
+        "voxels": 592,
+        "inside": [
+          144,
+          279,
+          113
+        ]
+      },
+      {
+        "code": 5,
+        "name": "temporal agranular insular cortex (area TI)",
+        "id": "DHBA:10330",
+        "voxels": 3426,
+        "inside": [
+          150,
+          277,
+          99
+        ]
+      },
+      {
+        "code": 6,
+        "name": "head of caudate",
+        "id": "DHBA:10335",
+        "voxels": 11815,
+        "inside": [
+          206,
+          298,
+          138
+        ]
+      },
+      {
+        "code": 7,
+        "name": "body of caudate",
+        "id": "DHBA:10336",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 8,
+        "name": "tail of caudate",
+        "id": "DHBA:10337",
+        "voxels": 552,
+        "inside": [
+          257,
+          220,
+          127
+        ]
+      },
+      {
+        "code": 9,
+        "name": "putamen",
+        "id": "DHBA:10338",
+        "voxels": 17942,
+        "inside": [
+          168,
+          288,
+          128
+        ]
+      },
+      {
+        "code": 10,
+        "name": "nucleus accumbens",
+        "id": "DHBA:10339",
+        "voxels": 10414,
+        "inside": [
+          188,
+          285,
+          127
+        ]
+      },
+      {
+        "code": 11,
+        "name": "external segment of globus pallidus",
+        "id": "DHBA:10343",
+        "voxels": 1309,
+        "inside": [
+          176,
+          275,
+          135
+        ]
+      },
+      {
+        "code": 12,
+        "name": "internal segment of globus pallidus",
+        "id": "DHBA:10344",
+        "voxels": 1184,
+        "inside": [
+          175,
+          268,
+          132
+        ]
+      },
+      {
+        "code": 13,
+        "name": "claustrum",
+        "id": "DHBA:10346",
+        "voxels": 6498,
+        "inside": [
+          239,
+          293,
+          113
+        ]
+      },
+      {
+        "code": 14,
+        "name": "basal forebrain",
+        "id": "DHBA:10349",
+        "voxels": 12851,
+        "inside": [
+          194,
+          276,
+          124
+        ]
+      },
+      {
+        "code": 15,
+        "name": "septal nuclei",
+        "id": "DHBA:10350",
+        "voxels": 149,
+        "inside": [
+          195,
+          280,
+          139
+        ]
+      },
+      {
+        "code": 16,
+        "name": "amygdaloid complex",
+        "id": "DHBA:10361",
+        "voxels": 7508,
+        "inside": [
+          172,
+          254,
+          108
+        ]
+      },
+      {
+        "code": 17,
+        "name": "anterior amygdaloid area",
+        "id": "DHBA:10362",
+        "voxels": 1850,
+        "inside": [
+          158,
+          260,
+          116
+        ]
+      },
+      {
+        "code": 18,
+        "name": "central nuclear group",
+        "id": "DHBA:10363",
+        "voxels": 1190,
+        "inside": [
+          152,
+          256,
+          118
+        ]
+      },
+      {
+        "code": 19,
+        "name": "lateral nucleus",
+        "id": "DHBA:10367",
+        "voxels": 9200,
+        "inside": [
+          156,
+          263,
+          91
+        ]
+      },
+      {
+        "code": 20,
+        "name": "basolateral nucleus (basal nucleus)",
+        "id": "DHBA:10368",
+        "voxels": 7676,
+        "inside": [
+          165,
+          257,
+          102
+        ]
+      },
+      {
+        "code": 21,
+        "name": "basomedial nucleus (accessory basal nucleus)",
+        "id": "DHBA:10369",
+        "voxels": 2368,
+        "inside": [
+          161,
+          257,
+          108
+        ]
+      },
+      {
+        "code": 22,
+        "name": "anterior cortical nucleus",
+        "id": "DHBA:10374",
+        "voxels": 3072,
+        "inside": [
+          170,
+          258,
+          107
+        ]
+      },
+      {
+        "code": 23,
+        "name": "posterior cortical nucleus",
+        "id": "DHBA:10375",
+        "voxels": 1160,
+        "inside": [
+          169,
+          254,
+          110
+        ]
+      },
+      {
+        "code": 24,
+        "name": "medial nucleus",
+        "id": "DHBA:10376",
+        "voxels": 844,
+        "inside": [
+          160,
+          257,
+          116
+        ]
+      },
+      {
+        "code": 25,
+        "name": "amygdalohippocampal area",
+        "id": "DHBA:10377",
+        "voxels": 962,
+        "inside": [
+          172,
+          256,
+          106
+        ]
+      },
+      {
+        "code": 26,
+        "name": "bed nucleus of stria terminalis",
+        "id": "DHBA:10384",
+        "voxels": 1929,
+        "inside": [
+          191,
+          271,
+          134
+        ]
+      },
+      {
+        "code": 27,
+        "name": "thalamus",
+        "id": "DHBA:10390",
+        "voxels": 58,
+        "inside": [
+          171,
+          219,
+          129
+        ]
+      },
+      {
+        "code": 28,
+        "name": "anterior nuclear complex of thalamus",
+        "id": "DHBA:10392",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 29,
+        "name": "lateral dorsal nucleus of thalamus",
+        "id": "DHBA:10396",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 30,
+        "name": "mediodorsal nucleus of thalamus",
+        "id": "DHBA:10398",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 31,
+        "name": "reuniens nucleus (medioventral nucleus) of thalamus",
+        "id": "DHBA:10403",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 32,
+        "name": "lateral posterior nucleus of thalamus",
+        "id": "DHBA:10408",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 33,
+        "name": "pulvinar of thalamus",
+        "id": "DHBA:10409",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 34,
+        "name": "ventral anterior nucleus of thalamus",
+        "id": "DHBA:10417",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 35,
+        "name": "ventral lateral nucleus of thalamus",
+        "id": "DHBA:10420",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 36,
+        "name": "ventral posterior lateral nucleus",
+        "id": "DHBA:10424",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 37,
+        "name": "ventral posterior medial nucleus",
+        "id": "DHBA:10425",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 38,
+        "name": "dorsal lateral geniculate nucleus",
+        "id": "DHBA:10430",
+        "voxels": 859,
+        "inside": [
+          234,
+          221,
+          129
+        ]
+      },
+      {
+        "code": 39,
+        "name": "medial geniculate nuclei",
+        "id": "DHBA:10434",
+        "voxels": 176,
+        "inside": [
+          167,
+          215,
+          128
+        ]
+      },
+      {
+        "code": 40,
+        "name": "centromedian nucleus of thalamus",
+        "id": "DHBA:10449",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 41,
+        "name": "parafascicular nucleus of thalamus",
+        "id": "DHBA:10450",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 42,
+        "name": "habenular nuclei",
+        "id": "DHBA:10452",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 43,
+        "name": "pineal body",
+        "id": "DHBA:10460",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 44,
+        "name": "zona incerta",
+        "id": "DHBA:10463",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 45,
+        "name": "subthalamic nucleus",
+        "id": "DHBA:10466",
+        "voxels": 2143,
+        "inside": [
+          185,
+          247,
+          126
+        ]
+      },
+      {
+        "code": 46,
+        "name": "hypothalamus",
+        "id": "DHBA:10467",
+        "voxels": 661,
+        "inside": [
+          196,
+          244,
+          123
+        ]
+      },
+      {
+        "code": 47,
+        "name": "preoptic region of HTH",
+        "id": "DHBA:10468",
+        "voxels": 2442,
+        "inside": [
+          194,
+          272,
+          119
+        ]
+      },
+      {
+        "code": 48,
+        "name": "supraoptic region of HTH",
+        "id": "DHBA:10473",
+        "voxels": 3295,
+        "inside": [
+          194,
+          267,
+          122
+        ]
+      },
+      {
+        "code": 49,
+        "name": "tuberal region of HTH",
+        "id": "DHBA:10483",
+        "voxels": 7201,
+        "inside": [
+          194,
+          262,
+          119
+        ]
+      },
+      {
+        "code": 50,
+        "name": "mammillary region of HTH",
+        "id": "DHBA:10495",
+        "voxels": 5279,
+        "inside": [
+          196,
+          252,
+          120
+        ]
+      },
+      {
+        "code": 51,
+        "name": "white matter of forebrain",
+        "id": "DHBA:10557",
+        "voxels": 241456,
+        "inside": [
+          206,
+          274,
+          116
+        ]
+      },
+      {
+        "code": 52,
+        "name": "anterior commissure",
+        "id": "DHBA:10559",
+        "voxels": 3763,
+        "inside": [
+          196,
+          273,
+          131
+        ]
+      },
+      {
+        "code": 53,
+        "name": "corpus callosum",
+        "id": "DHBA:10561",
+        "voxels": 7149,
+        "inside": [
+          196,
+          315,
+          137
+        ]
+      },
+      {
+        "code": 54,
+        "name": "fornix",
+        "id": "DHBA:10576",
+        "voxels": 388,
+        "inside": [
+          190,
+          262,
+          124
+        ]
+      },
+      {
+        "code": 55,
+        "name": "mammillothalamic tract",
+        "id": "DHBA:10586",
+        "voxels": 172,
+        "inside": [
+          193,
+          248,
+          126
+        ]
+      },
+      {
+        "code": 56,
+        "name": "optic tract",
+        "id": "DHBA:10589",
+        "voxels": 3614,
+        "inside": [
+          185,
+          267,
+          111
+        ]
+      },
+      {
+        "code": 57,
+        "name": "anterior horn of lateral ventricle",
+        "id": "DHBA:10597",
+        "voxels": 500,
+        "inside": [
+          191,
+          293,
+          143
+        ]
+      },
+      {
+        "code": 58,
+        "name": "body of lateral ventricle",
+        "id": "DHBA:10598",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 59,
+        "name": "posterior horn of lateral ventricle",
+        "id": "DHBA:10599",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 60,
+        "name": "inferior horn of lateral ventricle",
+        "id": "DHBA:10600",
+        "voxels": 12851,
+        "inside": [
+          231,
+          248,
+          108
+        ]
+      },
+      {
+        "code": 61,
+        "name": "third ventricle",
+        "id": "DHBA:10602",
+        "voxels": 2024,
+        "inside": [
+          196,
+          265,
+          122
+        ]
+      },
+      {
+        "code": 62,
+        "name": "cerebellar vermis",
+        "id": "DHBA:10658",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 63,
+        "name": "cerebellar deep nuclei",
+        "id": "DHBA:10660",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 64,
+        "name": "white matter of hindbrain",
+        "id": "DHBA:10668",
+        "voxels": 245,
+        "inside": [
+          180,
+          188,
+          96
+        ]
+      },
+      {
+        "code": 65,
+        "name": "olfactory tract",
+        "id": "DHBA:12073",
+        "voxels": 769,
+        "inside": [
+          213,
+          308,
+          90
+        ]
+      },
+      {
+        "code": 66,
+        "name": "precentral gyrus",
+        "id": "DHBA:12114",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 67,
+        "name": "superior frontal gyrus",
+        "id": "DHBA:12115",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 68,
+        "name": "middle frontal gyrus",
+        "id": "DHBA:12116",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 69,
+        "name": "inferior frontal gyrus, triangular part",
+        "id": "DHBA:12118",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 70,
+        "name": "inferior frontal gyrus, opercular part",
+        "id": "DHBA:12119",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 71,
+        "name": "gyrus rectus (straight gyrus)",
+        "id": "DHBA:12121",
+        "voxels": 32230,
+        "inside": [
+          198,
+          310,
+          100
+        ]
+      },
+      {
+        "code": 72,
+        "name": "medial orbital gyrus",
+        "id": "DHBA:12122",
+        "voxels": 36184,
+        "inside": [
+          215,
+          310,
+          95
+        ]
+      },
+      {
+        "code": 73,
+        "name": "anterior intermediate orbital gyrus",
+        "id": "DHBA:12123",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 74,
+        "name": "posterior intermediate orbital gyrus",
+        "id": "DHBA:12124",
+        "voxels": 33713,
+        "inside": [
+          236,
+          304,
+          106
+        ]
+      },
+      {
+        "code": 75,
+        "name": "lateral orbital gyrus",
+        "id": "DHBA:12125",
+        "voxels": 14,
+        "inside": [
+          254,
+          316,
+          122
+        ]
+      },
+      {
+        "code": 76,
+        "name": "paracentral lobule, rostral part",
+        "id": "DHBA:12126",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 77,
+        "name": "frontal operculum",
+        "id": "DHBA:12127",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 78,
+        "name": "postcentral gyrus",
+        "id": "DHBA:12132",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 79,
+        "name": "supraparietal lobule",
+        "id": "DHBA:12133",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 80,
+        "name": "supramarginal gyrus",
+        "id": "DHBA:12135",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 81,
+        "name": "angular gyrus",
+        "id": "DHBA:12136",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 82,
+        "name": "precuneus",
+        "id": "DHBA:12137",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 83,
+        "name": "paracentral lobule, caudal part",
+        "id": "DHBA:12138",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 84,
+        "name": "superior temporal gyrus",
+        "id": "DHBA:12140",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 85,
+        "name": "middle temporal gyrus",
+        "id": "DHBA:12141",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 86,
+        "name": "inferior temporal gyrus",
+        "id": "DHBA:12142",
+        "voxels": 574,
+        "inside": [
+          279,
+          237,
+          98
+        ]
+      },
+      {
+        "code": 87,
+        "name": "occipitotemporal (fusiform) gyrus, temporal part",
+        "id": "DHBA:12143",
+        "voxels": 10174,
+        "inside": [
+          241,
+          192,
+          105
+        ]
+      },
+      {
+        "code": 88,
+        "name": "transverse temporal gyrus (Heschl's gyrus)",
+        "id": "DHBA:12144",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 89,
+        "name": "planum temporale",
+        "id": "DHBA:12145",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 90,
+        "name": "temporal pole",
+        "id": "DHBA:12146",
+        "voxels": 26810,
+        "inside": [
+          238,
+          296,
+          71
+        ]
+      },
+      {
+        "code": 91,
+        "name": "planum polare",
+        "id": "DHBA:12147",
+        "voxels": 6428,
+        "inside": [
+          264,
+          277,
+          100
+        ]
+      },
+      {
+        "code": 92,
+        "name": "occipital pole",
+        "id": "DHBA:12149",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 93,
+        "name": "cuneus",
+        "id": "DHBA:12150",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 94,
+        "name": "lingual gyrus",
+        "id": "DHBA:12151",
+        "voxels": 503,
+        "inside": [
+          172,
+          197,
+          122
+        ]
+      },
+      {
+        "code": 95,
+        "name": "occipitotemporal (fusiform) gyrus, occipital part",
+        "id": "DHBA:12152",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 96,
+        "name": "inferior occipital gyrus",
+        "id": "DHBA:12153",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 97,
+        "name": "superior occipital gyrus",
+        "id": "DHBA:12154",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 98,
+        "name": "cingulate gyrus, rostral (anterior) part",
+        "id": "DHBA:12157",
+        "voxels": 13061,
+        "inside": [
+          197,
+          321,
+          124
+        ]
+      },
+      {
+        "code": 99,
+        "name": "cingulate gyrus, caudal (posterior) part",
+        "id": "DHBA:12158",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 100,
+        "name": "cingulo-parahippocampal isthmus",
+        "id": "DHBA:12159",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 101,
+        "name": "subcallosal gyrus (parolfactory gyrus)",
+        "id": "DHBA:12160",
+        "voxels": 13136,
+        "inside": [
+          195,
+          294,
+          123
+        ]
+      },
+      {
+        "code": 102,
+        "name": "anterior parahippocampal gyrus",
+        "id": "DHBA:12163",
+        "voxels": 44472,
+        "inside": [
+          165,
+          252,
+          90
+        ]
+      },
+      {
+        "code": 103,
+        "name": "posterior parahippocampal gyrus",
+        "id": "DHBA:12164",
+        "voxels": 22600,
+        "inside": [
+          168,
+          201,
+          119
+        ]
+      },
+      {
+        "code": 104,
+        "name": "ambiens gyrus",
+        "id": "DHBA:12166",
+        "voxels": 4078,
+        "inside": [
+          175,
+          256,
+          98
+        ]
+      },
+      {
+        "code": 105,
+        "name": "head of hippocampus",
+        "id": "DHBA:12171",
+        "voxels": 29864,
+        "inside": [
+          173,
+          250,
+          104
+        ]
+      },
+      {
+        "code": 106,
+        "name": "body of hippocampus",
+        "id": "DHBA:12173",
+        "voxels": 16636,
+        "inside": [
+          231,
+          214,
+          115
+        ]
+      },
+      {
+        "code": 107,
+        "name": "tail of hippocampus",
+        "id": "DHBA:12174",
+        "voxels": 987,
+        "inside": [
+          167,
+          201,
+          125
+        ]
+      },
+      {
+        "code": 108,
+        "name": "long insular gyri",
+        "id": "DHBA:12177",
+        "voxels": 3037,
+        "inside": [
+          266,
+          276,
+          107
+        ]
+      },
+      {
+        "code": 109,
+        "name": "short insular gyri",
+        "id": "DHBA:12178",
+        "voxels": 19938,
+        "inside": [
+          245,
+          296,
+          109
+        ]
+      },
+      {
+        "code": 110,
+        "name": "limen insula",
+        "id": "DHBA:12179",
+        "voxels": 1270,
+        "inside": [
+          134,
+          281,
+          107
+        ]
+      },
+      {
+        "code": 111,
+        "name": "pretectal region",
+        "id": "DHBA:12181",
+        "voxels": 158,
+        "inside": [
+          175,
+          212,
+          128
+        ]
+      },
+      {
+        "code": 112,
+        "name": "midbrain tegmentum",
+        "id": "DHBA:12195",
+        "voxels": 33188,
+        "inside": [
+          196,
+          221,
+          118
+        ]
+      },
+      {
+        "code": 113,
+        "name": "red nucleus",
+        "id": "DHBA:12247",
+        "voxels": 5761,
+        "inside": [
+          200,
+          229,
+          123
+        ]
+      },
+      {
+        "code": 114,
+        "name": "substantia nigra",
+        "id": "DHBA:12251",
+        "voxels": 5124,
+        "inside": [
+          186,
+          236,
+          111
+        ]
+      },
+      {
+        "code": 115,
+        "name": "superior colliculus",
+        "id": "DHBA:12292",
+        "voxels": 24,
+        "inside": [
+          180,
+          208,
+          128
+        ]
+      },
+      {
+        "code": 116,
+        "name": "inferior colliculus",
+        "id": "DHBA:12305",
+        "voxels": 2375,
+        "inside": [
+          194,
+          197,
+          122
+        ]
+      },
+      {
+        "code": 117,
+        "name": "cerebral peduncle (crus cerebri)",
+        "id": "DHBA:12330",
+        "voxels": 21666,
+        "inside": [
+          189,
+          239,
+          109
+        ]
+      },
+      {
+        "code": 118,
+        "name": "superior cerebellar peduncle (brachium conjunctivum)",
+        "id": "DHBA:12354",
+        "voxels": 709,
+        "inside": [
+          189,
+          190,
+          101
+        ]
+      },
+      {
+        "code": 119,
+        "name": "cerebral aqueduct",
+        "id": "DHBA:12369",
+        "voxels": 906,
+        "inside": [
+          196,
+          197,
+          114
+        ]
+      },
+      {
+        "code": 120,
+        "name": "paravermis of cerebellum",
+        "id": "DHBA:12384",
+        "voxels": 5123,
+        "inside": [
+          182,
+          187,
+          103
+        ]
+      },
+      {
+        "code": 121,
+        "name": "lateral hemisphere of cerebellum",
+        "id": "DHBA:12390",
+        "voxels": 11494,
+        "inside": [
+          164,
+          198,
+          90
+        ]
+      },
+      {
+        "code": 122,
+        "name": "basilar part of pons",
+        "id": "DHBA:12405",
+        "voxels": 99213,
+        "inside": [
+          196,
+          218,
+          76
+        ]
+      },
+      {
+        "code": 123,
+        "name": "pontine tegmentum",
+        "id": "DHBA:12416",
+        "voxels": 23711,
+        "inside": [
+          196,
+          202,
+          95
+        ]
+      },
+      {
+        "code": 124,
+        "name": "pyramidal part of medulla oblongata",
+        "id": "DHBA:12535",
+        "voxels": 200,
+        "inside": [
+          193,
+          206,
+          46
+        ]
+      },
+      {
+        "code": 125,
+        "name": "tegmentum of medulla oblongata",
+        "id": "DHBA:12538",
+        "voxels": 4,
+        "inside": [
+          189,
+          203,
+          50
+        ]
+      },
+      {
+        "code": 126,
+        "name": "inferior olive",
+        "id": "DHBA:12600",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 127,
+        "name": "inferior cerebellar peduncle",
+        "id": "DHBA:12741",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 128,
+        "name": "middle cerebellar peduncle",
+        "id": "DHBA:12768",
+        "voxels": 2280,
+        "inside": [
+          169,
+          194,
+          82
+        ]
+      },
+      {
+        "code": 129,
+        "name": "fourth ventricle",
+        "id": "DHBA:12805",
+        "voxels": 933,
+        "inside": [
+          196,
+          190,
+          97
+        ]
+      },
+      {
+        "code": 130,
+        "name": "central canal of medulla oblongata",
+        "id": "DHBA:12826",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 131,
+        "name": "midline nuclear complex",
+        "id": "DHBA:13045",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 132,
+        "name": "lateral olfactory gyrus",
+        "id": "DHBA:13229",
+        "voxels": 3722,
+        "inside": [
+          174,
+          278,
+          112
+        ]
+      },
+      {
+        "code": 133,
+        "name": "parietal operculum",
+        "id": "DHBA:13230",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 134,
+        "name": "posteroventral putamen",
+        "id": "DHBA:146034754",
+        "voxels": 3169,
+        "inside": [
+          247,
+          252,
+          124
+        ]
+      },
+      {
+        "code": 135,
+        "name": "paracingulate gyrus",
+        "id": "DHBA:146034872",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 136,
+        "name": "rostral gyrus",
+        "id": "DHBA:146034876",
+        "voxels": 11421,
+        "inside": [
+          197,
+          323,
+          110
+        ]
+      },
+      {
+        "code": 137,
+        "name": "frontomarginal gyrus",
+        "id": "DHBA:146034884",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 138,
+        "name": "frontal pole",
+        "id": "DHBA:146034888",
+        "voxels": 0,
+        "inside": null
+      },
+      {
+        "code": 139,
+        "name": "perirhinal gyrus ( rostral part of FuGt)",
+        "id": "DHBA:146034892",
+        "voxels": 74321,
+        "inside": [
+          156,
+          272,
+          65
+        ]
+      },
+      {
+        "code": 140,
+        "name": "optic radiation",
+        "id": "DHBA:266441621",
+        "voxels": 20,
+        "inside": [
+          281,
+          227,
+          114
+        ]
+      },
+      {
+        "code": 141,
+        "name": "atrium of lateral ventricle",
+        "id": "DHBA:266441657",
+        "voxels": 0,
+        "inside": null
+      }
+    ],
+    "initial": [
+      198,
+      260,
+      103
+    ],
+    "overlapCenters": 590337,
+    "encoding": "gzip. Three consecutive uint8 arrays in order T1, anatomical code, evaluation mask (0 or 1). X changes fastest.",
+    "views": {
+      "overview": {
+        "file": "artery-overview.bin",
+        "bytes": 5376381,
+        "sha256": "614adcbd758e0dbefdd996729101ebc20749e620e7d51dccd73da655d7d4b9de",
+        "decodedBytes": 26025867,
+        "decodedSHA256": "bde13ee523306fb49e941d6cfb127151f6c0f88627cd20a44ff5b2c71c0159ef",
+        "shape": [
+          197,
+          233,
+          189
+        ],
+        "step": 2,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "spacingMm": 1.0,
+        "originRasMm": [
+          -98.0,
+          -134.0,
+          -72.0
+        ]
+      },
+      "detail": {
+        "file": "artery-detail.bin",
+        "bytes": 3379307,
+        "sha256": "e1d48b6071751cb5fdb4a421fdec9f180ed6ab7bda11e78947e1d018ff54cf46",
+        "decodedBytes": 14168088,
+        "decodedSHA256": "2b1a614a3dc230c1bf4b77fd4002c594cd4a049229e54dcef7d30cee5879ee9a",
+        "shape": [
+          198,
+          178,
+          134
+        ],
+        "step": 1,
+        "offset": [
+          100,
+          174,
+          22
+        ],
+        "spacingMm": 0.5,
+        "originRasMm": [
+          -48.0,
+          -47.0,
+          -61.0
+        ]
+      }
+    }
+  }
+}

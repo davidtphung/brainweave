@@ -2,7 +2,13 @@
 
 [Map](https://brainwave.davidtphung.com/lattice/) · [Gaps](https://brainwave.davidtphung.com/lattice/#view=gaps) · [Dataset receipts](https://brainwave.davidtphung.com/lattice/#view=sources) · [Study index](https://brainwave.davidtphung.com/lattice/#view=studies) · [Benchmarks](https://brainwave.davidtphung.com/lattice/#view=tests) · [Harness log](https://brainwave.davidtphung.com/lattice/#view=harness)
 
-## Release 1.2
+## Browser release 1.3
+
+[Human artery scoring](https://brainwave.davidtphung.com/lattice/#view=tests&id=arteries) adds paired validation results from Sabrowsky-Hirsch et al., MIDL 2024. The [reanalysis](../data/arteries.json) includes separate source hashes and 2,626 matched results. These are aggregate benchmarks. The existing graph and source inventory keep their original denominators. The SQLite release remains version 1.2.
+
+A narrower region changes structural MRI overlap from 0.522890 to 0.664944 on the same 1,957 predictions. The reference labels were themselves predicted from angiography. The blue region is a scoring area on a symmetric MNI 2009b template, separate from participant scans. The two display levels coincide at 590,337 shared centers. [Methods and limits](artery-guide.md) · [Repository license](../credits/LICENSE-arteries.txt)
+
+## Graph and inventory
 
 The browser loads 39,910 addressable entries and 61,838 typed links from the existing graph and three Human Reference Atlas tables. These counts describe this collection. They measure neither anatomical completeness nor the total number of known brain connections. Search by ID or name, restrict a collection, select a relation and follow a branch to inspect its direction, sample, limits and source. The 22 documented gaps apply to this inventory. A search miss is not evidence of biological absence. Candidate name matches remain separate from typed assignments. The unplaced biological terms do not gain anatomy coordinates by navigation.
 

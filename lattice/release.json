@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "files": {
     "meg.json": {
       "bytes": 22196,
@@ -20,6 +20,18 @@
     "opm.json": {
       "bytes": 11212,
       "sha256": "d30d650185cfc8cb36dbf8a6c0b13799c33e5d15ca86458ba0f45388b03de0ef"
+    },
+    "arteries.json": {
+      "bytes": 41384,
+      "sha256": "a5dd9d01dbee4aab494663105353e2f7903bfb281b4ab894ffe05cb291a55410"
+    },
+    "artery-overview.bin": {
+      "bytes": 5376381,
+      "sha256": "614adcbd758e0dbefdd996729101ebc20749e620e7d51dccd73da655d7d4b9de"
+    },
+    "artery-detail.bin": {
+      "bytes": 3379307,
+      "sha256": "e1d48b6071751cb5fdb4a421fdec9f180ed6ab7bda11e78947e1d018ff54cf46"
     },
     "contacts.json": {
       "bytes": 9412,

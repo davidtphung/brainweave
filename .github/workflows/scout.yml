@@ -1,0 +1,45 @@
+name: Brainwave dataset scout
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */6 * * *'
+  push:
+    paths: ['.github/workflows/scout.yml', 'monitor/scout.py', 'monitor/test_scout.py']
+permissions:
+  contents: write
+concurrency: brainwave-scout
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: monitor
+      - name: Test privacy, first observations, changes and rate limits
+        run: cd monitor && python3 -B -m unittest test_scout
+      - name: Restore last public metadata snapshot
+        run: |
+          if git ls-remote --heads origin refs/heads/discovery | grep -q refs/heads/discovery; then
+            git fetch origin discovery
+            git show FETCH_HEAD:discovery.json > discovery.json
+          fi
+      - name: Read public OpenNeuro and NEMAR dataset descriptions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -IB monitor/scout.py
+      - name: Append aggregate report and file hashes
+        run: |
+          mv discovery.json "$RUNNER_TEMP"
+          if git rev-parse -q --verify FETCH_HEAD >/dev/null && git cat-file -e FETCH_HEAD:discovery.json; then
+            git switch -C discovery FETCH_HEAD
+          else
+            git switch --orphan discovery
+          fi
+          cp "$RUNNER_TEMP/discovery.json" .
+          git config user.name 'Brainwave dataset scout'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add discovery.json
+          git commit -m "Metadata search $GITHUB_RUN_ID"
+          git push origin HEAD:discovery
+          python3 -c 'import json; assert all(s["checked"] for s in json.load(open("discovery.json"))["runs"][0]["sources"])'

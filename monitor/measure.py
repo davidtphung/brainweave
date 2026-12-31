@@ -1,3 +1,4 @@
+from quality import audit
 """Runner-local public EEG replay. Only aggregate scores leave the runner."""
 import hashlib, json, struct, subprocess, datetime, os, io, zipfile, statistics
 
@@ -38,13 +39,21 @@ def probe():
     try:
         assert b'Open Data Commons Attribution License' in fetch('https://physionet.org/content/eegmmidb/1.0.0/')
         cohort=[]
-        for num in range(1,4):
+        for num in range(1,11):
             name=f'S{num:03}'
-            data=fetch(f'https://physionet.org/files/eegmmidb/1.0.0/{name}/{name}R01.edf')
-            series=edf(data)
+            try:
+                data=fetch(f'https://physionet.org/files/eegmmidb/1.0.0/{name}/{name}R01.edf')
+                series=edf(data)
+                qc=audit(series,data)
+            except Exception as e:
+                out['errors'].append(name+' '+type(e).__name__)
+                continue
             cohort.append(series)
             record(name,data,series)
-        # Participant-level transfer. Select only on the two other recordings.
+            out['records'][-1]['quality']=qc
+        if len(cohort)<2:
+            raise ValueError("Insufficient participants")
+        # Participant-level transfer. Select only on the other recordings.
         for i,series in enumerate(cohort):
             train=[s for j,s in enumerate(cohort) if i!=j]
             w=min((1,2,4,8,16), key=lambda k:sum(evaluate(s,k)['mae'] for s in train))

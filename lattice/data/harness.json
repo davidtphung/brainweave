@@ -472,14 +472,15 @@
       "trigger": "workflow_dispatch"
     },
     "observatory": {
-      "run": "52944588374",
-      "utc": "2026-12-31T10:03:46+00:00",
-      "revision": "601e4e10b13986bf22b664dec5ba1bc992cf03be",
+      "run": "52958762908",
+      "utc": "2026-12-31T11:46:17+00:00",
+      "revision": "70401b40edadaec9d08b992dbbca0ed76d7d0fc9",
       "records": 21,
       "errors": 0,
       "physicsChecks": 9,
-      "routes": 4,
-      "tls": 4,
+      "routes": 8,
+      "missing": [],
+      "tls": 8,
       "redirect": 0
     }
   },

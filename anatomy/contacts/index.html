@@ -14,7 +14,7 @@
     <title>Brainwave · Human H01 contact map</title>
     <meta
       name="description"
-      content="Explore the H01 proofread_104 table from one human temporal cortex specimen. Follow predicted contact annotations to twelve local segmentation masks and inspect disagreements."
+      content="Explore the H01 proofread_104 table from one human temporal cortex specimen. Follow predicted contact annotations to 1,560 local segmentation masks and inspect disagreements."
     />
     <link rel="icon" href="../../brainwave-tab.svg" />
     <link rel="stylesheet" href="../micro/style.css" />
@@ -125,6 +125,7 @@
         <div id="warn" hidden></div>
       </section>
       <aside aria-label="H01 record" id="record">
+        <p id="archiveError" role="alert" hidden></p>
         <div id="mapFields">
           <div class="eyebrow">Locations · Predicted</div>
           <h2 id="sideTitle">104 named cells</h2>
@@ -157,9 +158,13 @@
           </form>
           <div id="lookupError" role="status" hidden></div>
           <div id="starter">
+            <button id="browse" hidden>
+              <b>Browse 1,560 masks</b
+              ><span>12 cells · Compare labeled locations</span>
+            </button>
             <h3>Try a route</h3>
             <button id="branch">
-              <b>Inside a dendrite</b
+              <b>Inside a cell mask</b
               ><span>One predicted contact and its cell mask</span>
             </button>
             <button id="gap">
@@ -173,9 +178,20 @@
           </div>
         </div>
         <div id="maskFields" hidden>
-          <label class="row" for="masks"
-            >Local mask<select id="masks"></select
-          ></label>
+          <div class="archiveBar">
+            <label class="row" for="masks"
+              ><span class="sr">Study mask</span
+              ><select
+                id="masks"
+                aria-label="Study example or selected archive row"
+              ></select
+            ></label>
+            <button id="openGallery" hidden>All masks ↗</button>
+          </div>
+          <div class="flex" id="resolution">
+            <span id="gridMode">Study surface</span>
+            <button id="precision" hidden>Native grid</button>
+          </div>
           <div class="flex sectionlabel">
             <b>Mask · Modeled</b>
             <div
@@ -220,7 +236,17 @@
             <button id="toNearest">Nearest label</button>
           </div>
           <p id="agree"></p>
-          <label class="row" for="nearby"
+          <div class="flex" id="downloads">
+            <span id="ties"></span
+            ><button
+              id="saveMask"
+              hidden
+              title="Save the exact segmentation and its source metadata"
+            >
+              OME-Zarr ↓
+            </button>
+          </div>
+          <label id="nearbyLabel" class="row" for="nearby"
             >Local rows<select id="nearby"></select
           ></label>
         </div>
@@ -261,6 +287,62 @@
         <button id="learn">Source, limits &amp; methods <span>↗</span></button>
       </aside>
     </main>
+    <dialog id="gallery" aria-labelledby="galleryTitle">
+      <div class="galleryTop">
+        <div class="flex">
+          <div class="eyebrow">H01 · Human · One patient</div>
+          <button id="closeGallery" aria-label="Close mask library">×</button>
+        </div>
+        <h2 id="galleryTitle">Local masks</h2>
+        <p class="caption">
+          Modeled cell surfaces · 130 locations on each of 12 cells. Check
+          whether a predicted postsynaptic point lands on its label.
+        </p>
+        <div class="filterBar">
+          <input
+            type="search"
+            id="maskFind"
+            placeholder="Row or cell ID"
+            aria-label="Filter by row, cell or mask key"
+            enterkeyhint="search"
+            autocomplete="off"
+            spellcheck="false"
+            maxlength="18"
+          />
+          <select id="maskCell" aria-label="Filter by named segment">
+            <option value="">All 12 cells</option>
+          </select>
+          <select id="maskScope" aria-label="Filter by mask check">
+            <option value="all">All 1,560 masks</option>
+            <option value="in">On label · 1,005</option>
+            <option value="out">Outside · 555</option>
+            <option value="ties">Tied nearest · 73</option>
+            <option value="study">Study set · 12</option>
+          </select>
+          <select id="maskOrder" aria-label="Order of masks">
+            <option value="source">Source order</option>
+            <option value="row">Row number</option>
+            <option value="far">Largest offset</option>
+            <option value="size">Most label voxels</option>
+          </select>
+        </div>
+      </div>
+      <div id="maskTiles" aria-label="Matching masks"></div>
+      <div class="galleryFoot">
+        <div class="flex">
+          <output id="range" aria-live="polite"></output>
+          <div>
+            <button id="resetMasks">Reset</button
+            ><button id="earlier" aria-label="Previous masks">←</button
+            ><button id="later" aria-label="Next masks">→</button>
+          </div>
+        </div>
+        <div id="graphicNote" class="caption">
+          Shaded Z projections for navigation. Distances run from the predicted
+          post point to a labeled voxel center.
+        </div>
+      </div>
+    </dialog>
     <dialog id="proof" aria-labelledby="heading">
       <div class="panelhead">
         <h2 id="heading">H01 · Evidence</h2>

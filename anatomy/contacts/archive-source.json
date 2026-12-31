@@ -1,0 +1,83 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-28",
+  "id": "h01-proofread104-20210601",
+  "provider": "Lichtman laboratory, Harvard University and Connectomics at Google",
+  "paper": "Shapson-Coe A, Januszewski M, Berger DR, et al. A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution. Science 384, eadk4858 (2024).",
+  "doi": "https://doi.org/10.1126/science.adk4858",
+  "species": "Homo sapiens",
+  "n": 1,
+  "sample": "One surgically excised temporal cortex fragment from one patient",
+  "release": "20210601",
+  "layer": "proofread_104",
+  "source": "https://storage.googleapis.com/h01-release/data/20210601/proofread_104",
+  "originalTable": "https://storage.googleapis.com/h01-release/data/20210601/proofread_104/synapse_locations.csv",
+  "repo": "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2",
+  "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+  "attribution": "InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts and an unchanged copy of the original H01 coordinate table only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included.",
+  "method": "Published annotations and binary segmentation crops from human serial EM",
+  "evidence": "MODELED",
+  "scale": "L5",
+  "pitchNm": [
+    8,
+    8,
+    33
+  ],
+  "frame": "XYZ voxel indices local to the proofread_104 segmentation. Add 0.5 to each index to locate voxel centers in the grid boundary convention.",
+  "registration": "GAP",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseEvidence": "The release README names H01 geometry under CC BY 4.0. The fetch metadata identifies the original CSV hash and license. Use of the mask and annotation data only. No upstream code is executed.",
+  "access": "Pinned, anonymous public GitHub release of the H01 subset. Original cloud storage access unconfirmed. No clinical metadata.",
+  "confidence": "Strong for identity to the pinned bytes. Uncertain biological accuracy. No reference registration.",
+  "files": {
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/README.md",
+      "sha256": "de7d09899ecbd790402c756f2215df8c442ebeeb4d6b0407c1b69b58492ca70d",
+      "bytes": 14974,
+      "gitBlob": "1bff52034ce9f7e168a86e7443440b137852b738"
+    },
+    "h01_reader.py": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_reader.py",
+      "sha256": "0b805af60bd17a4dec7fd4803ce8cdccc03f64796645af90053976a65012850f",
+      "bytes": 7765,
+      "gitBlob": "7791ea241a6497b306611f65d8cba875079c4933"
+    },
+    "h01_fetch.py": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_fetch.py",
+      "sha256": "2fd0227a9d0695fbcacf848cefdb901cbf52d92a8041fa7342dec783c5caaa49",
+      "bytes": 4784,
+      "gitBlob": "70592d2297e53f046018865672c2b64512ee12ec"
+    },
+    "h01_data/fetch_meta.json": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/fetch_meta.json",
+      "sha256": "b8b16b85f93d45f561006acaee13a27ce9192078f11156edb699eae945abbff3",
+      "bytes": 1522,
+      "gitBlob": "1d76a6b018034d7fec0a5dbce27c66cd698dd7ba"
+    },
+    "h01_data/CUTOUTS.sha256": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/CUTOUTS.sha256",
+      "sha256": "142a5c5fcf92aeaef67f6c388e4b08fdbf76d2b6519fdf5b07d90e1a2daa6a97",
+      "bytes": 148070,
+      "gitBlob": "c78937aee7e9a78c2e7b17034293f2ff06246e9f"
+    },
+    "h01_data/synapse_locations.csv": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/synapse_locations.csv",
+      "sha256": "640ccb12c75b930f96373c7273bbf9688aa111b97b425ee22d8ef6db19f496be",
+      "bytes": 18917333,
+      "gitBlob": "ad90ee3af834c6292a3a537e2885637ba80eeb92"
+    },
+    "h01_data/candidates.csv": {
+      "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/candidates.csv",
+      "sha256": "8c1e9d68d2217ea90a95b2860db34c21cc90ae137408e2710c0b9e8c45fe3468",
+      "bytes": 278194,
+      "gitBlob": "941c42b8f8bc953151b119889f198b1b77f7b39c"
+    }
+  },
+  "cutouts": {
+    "urlTemplate": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/{candidate}.npz",
+    "index": "h01_data/CUTOUTS.sha256",
+    "count": 1560,
+    "selection": "12 proofread cells with the most annotated postsynaptic sites; 130 sites per cell drawn without replacement, numpy default_rng(0)"
+  }
+}

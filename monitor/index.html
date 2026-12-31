@@ -1,57 +1,188 @@
 <!doctype html><html lang=en><meta charset=utf-8><script>if(location.protocol==="http:"&&location.hostname==="brainwave.davidtphung.com")location.replace("https://brainwave.davidtphung.com"+location.pathname+location.search+location.hash)
 </script><meta name=viewport content="width=device-width,initial-scale=1"><title>Brainwave · Observatory</title>
+<link rel="icon" href="/brainwave-tab.svg">
+<meta property="og:title" content="Brainwave · Observatory">
+<meta property="og:image" content="https://brainwave.davidtphung.com/brainwave-share.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://brainwave.davidtphung.com/brainwave-share.png">
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:960px;padding:5vw;background:#050507;color:white;font:16px/1.55 system-ui}nav,section{display:flex;flex-wrap:wrap;gap:22px}nav{justify-content:space-between}h1{font-size:clamp(38px,7vw,78px);letter-spacing:-.065em;margin:70px 0 0;line-height:1.1}a{color:inherit;text-underline-offset:5px}p,small,time{color:#afb1bc}article{flex:1;min-width:220px;border-top:1px solid #373740;padding:20px 0}strong{display:block;font-size:25px;letter-spacing:-.04em}button{background:white;color:black;padding:10px 18px;border:none;border-radius:24px;cursor:pointer}details{border-bottom:1px solid #25252b;padding:14px 0;overflow-wrap:anywhere}summary{cursor:pointer}#status{font-variant-numeric:tabular-nums}h2{margin-top:44px;letter-spacing:-.035em}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1050px;padding:0 5vw 60px;background:#050506;color:#fafafa;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}
+nav,footer,.line{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav,footer{padding:21px 0;font-size:14px;border-bottom:1px solid #262629}
+nav a:first-child{margin-right:auto;font-size:18px;font-weight:600;letter-spacing:-.04em}
+img{vertical-align:middle;margin:-4px 8px 0 0}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none}
+nav a:hover,summary:hover{text-decoration:underline}
+h1,h2,strong{font-weight:550;letter-spacing:-.05em;line-height:1.1}
+h1{font-size:clamp(40px,6vw,66px);margin:54px 0 12px}
+h2{font-size:26px;margin:0}
+section{border-top:1px solid #39393b;padding:28px 0}
+p,small,footer,#status{color:#b4b4bb}
+p{margin:10px 0;font-size:14px}
+.line{justify-content:space-between;gap:10px}
+small{font:12px/1.5 ui-monospace,monospace}
+#metrics,#qc{display:grid;gap:18px}
+#metrics{grid-template-columns:repeat(4,1fr);margin:30px 0}
+#qc{grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0}
+#qc article{border-radius:16px;border:1px solid #2f2f32;padding:22px;background:#101012}
+strong{display:block;margin:8px 0;font-size:clamp(22px,3vw,32px)}
+details{border-top:1px solid #29292c;overflow-wrap:anywhere}
+summary{padding:14px 0;cursor:pointer;font-size:14px}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:14px;margin:14px 0}
+th,td{padding:10px 4px;border-bottom:1px solid #262628}
+th{font-weight:500;color:#b4b4bb}
+:is(th,td):first-child{text-align:left;padding-left:0}
+b{font-weight:600}
+button{border:1px solid #555;border-radius:20px;padding:9px 14px;color:white;background:none;cursor:pointer}
+button:hover{background:white;color:black}
+#historyList{margin-top:18px;max-height:400px;overflow:auto}
+#historyList details[open]{padding-bottom:16px}
+#historyList p{font-size:13px}
+code{color:#aaa}
+@media(max-width:660px){#metrics{grid-template-columns:repeat(2,1fr)}#qc{grid-template-columns:1fr;gap:12px}#qc article{padding:16px}nav{gap:12px;font-size:13px}nav a:first-child{font-size:16px}nav img{width:20px;margin-right:4px}th,td{font-size:12px}h1{margin-top:36px}small{font-size:11px}}
+
+.bar{margin:7px 0 12px;background:#323236;height:5px;border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#6C4CF1,#4F7CFF)}
+:focus-visible{outline:3px solid #4F7CFF;outline-offset:3px}
+details[open]>summary::marker{color:#4F7CFF}
+button:hover,button:disabled{color:white;background:#5839d4;border-color:#4F7CFF}
+button:disabled{cursor:progress}
 </style>
-<nav><a href="/">Brainwave</a><a href="/signal.html">Signal Lab</a><a href="/#harness/pulse">Spatial benchmark</a><a href="https://github.com/davidtphung/brainweave/actions/workflows/observe.yml">Runner ↗</a></nav>
+<nav><a href="/"><img src="/brainwave-tab.svg" alt="" width="26">Brainwave</a><a href="/signal.html">Signal Lab</a><a href="#logs">Runs ↓</a></nav>
+<main>
 <h1>Observatory</h1>
-<p id="status" role="status">Checking the latest run…</p>
-<section id="metrics"></section>
-<div id="results"></div>
-<h2>Artifact check</h2><section id="qc"></section>
-<p>PhysioNet only · First electrode calibrated to µV. After one second, flag excursions beyond both 100 µV and eight robust standard deviations from the preceding second’s median. Test replacing the input with that median against the next untouched sample on the second half. Flat counts mark repeated values after 80 samples. These are candidate artifacts. Raw files stay unchanged.</p>
-<h2>Galaxy in motion</h2><section><article>Rotation<strong>16.8 ms</strong>83.4 ms p95 · 146 intervals</article><article>Zoom<strong>33.3 ms</strong>183.3 ms p95 · 134 intervals</article></section>
-<p>Local Chromium 156 · 1280 × 720 · 31 Dec 2026, 06:50 UTC. Median animation intervals during 60 drag steps followed by 60 wheel events on the 65,162-mark human atlas. Frame timing includes browser scheduling. <a href="camera.json">Measurement</a></p>
-<h2>Your device</h2><p>Measure 120 animation intervals in this tab. This checks browser cadence on this page only. Galaxy rendering load is separate.</p>
-<button id="test">Run on this device</button> <output id="fps"></output>
-<h2>Run history</h2><div id="historyList"></div>
-<p><a href="https://github.com/davidtphung/brainweave/commits/observations/">Receipt archive ↗</a> · Scheduled every six hours. This page checks every five minutes.</p>
-<h2>What the scores mean</h2>
-<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Transfer selects a width on the other available PhysioNet participants and tests the held-out participant’s second half. This comparison is exploratory. Replays reuse the same data.</p>
-<p>Sources checked · Schalk et al., <a href="https://physionet.org/content/eegmmidb/1.0.0/">EEG Motor Movement/Imagery, 1.0.0</a>, ODC-By, R01 first electrode, 160 Hz. Rösler &amp; Suendermann, <a href="https://doi.org/10.24432/C57G7J">UCI EEG Eye State</a>, CC BY 4.0, AF3. Only successful files count below each timestamp. No diagnostic inference.</p>
+<div class="line"><small id="status" role="status">Checking last run…</small><a href="https://github.com/davidtphung/brainweave/actions/workflows/observe.yml">Runner</a></div>
+<div id="metrics"></div>
+<section>
+<div class="line"><h2>Signal cleaning</h2><small id="cohort"></small></div>
+<p>Mean absolute error in µV before and after filtering. Each sample has equal weight. Lower is better.</p>
+<div id="qc"></div>
+<details><summary>Participant results</summary><div id="results"></div></details>
+<details><summary>How the tests work</summary>
+<p>We test the first electrode from PhysioNet S011–020 separately from the development group S001–010. Both tests use the second half of each recording. We replace a value with the preceding second’s median in a test copy only when it deviates by more than both 100 µV and eight robust standard deviations.</p>
+<p>Simulated impulses alternate between +300 and −300 µV every 241 samples, starting 80 samples into the test half. We compare every output with the original recording, excluding identical terminal runs of at least 80 samples. Such runs may be padding. Other flags have no expert labels.</p>
+<p>In the forecast test we use the latest value to predict the next untouched sample, including flat tails. Better recovery of artificial impulses may still worsen this forecast. Original recordings stay unchanged.</p>
+</details>
+</section>
+<section>
+<div class="line"><h2>Galaxy in motion</h2><a href="./camera.json">Data</a></div>
+<div id="camera"><p>Reading camera benchmark…</p></div>
+<details><summary>Measure this tab</summary><p>120 frame intervals on the dashboard. This measures browser scheduling without Galaxy rendering.</p>
+<button id="test">Run locally</button> <output id="fps"></output></details>
+</section>
+<section id="logs">
+<div class="line"><h2>Run history</h2><a href="https://github.com/davidtphung/brainweave/commits/observations/">Archive</a></div>
+<p>Scheduled every six hours. The dashboard checks every five minutes. Repeated runs reuse recordings.</p>
+<div id="historyList"></div>
+</section>
+<details><summary>Sources and units</summary>
+<p>Measured human scalp EEG · Schalk et al., <a href="https://physionet.org/content/eegmmidb/1.0.0/">EEG Motor Movement/Imagery 1.0.0</a>, ODC-By, R01 first electrode, 160 Hz. Rösler &amp; Suendermann, <a href="https://doi.org/10.24432/C57G7J">UCI EEG Eye State</a>, CC BY 4.0, AF3. The UCI recording appears in the logs only.</p>
+<p>Predicted · Log scores use source units within each recording. The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests it against repeating the last sample. New transfer runs select a width using other development participants only. Earlier runs used available peers. Research use only.</p>
+</details>
+</main>
+<footer>NLT143 RESEARCH<a href="/#harness/pulse">Spatial benchmark</a></footer>
 <script>
 const el=id=>document.getElementById(id)
 function add(root,tag,str){let n=document.createElement(tag);n.textContent=str;root.append(n);return n}
+const num=x=>x.toLocaleString('en-US'), fixed=x=>x.toFixed(3)
+const sum=(a,k)=>a.reduce((s,x)=>s+x[k],0)
+const pair=q=>fixed(q.raw)+' → '+fixed(q.filtered)
+const stamp=x=>x.slice(0,19).replace('T',' ')+' UTC'
+function bar(root,fraction){
+ const b=add(root,'div','')
+ b.className='bar'
+ b.setAttribute('aria-hidden','true')
+ add(b,'i','').style.width=(100*fraction)+'%'
+}
+function table(root,headers,rows){
+ const t=add(root,'table','')
+ const head=t.createTHead().insertRow()
+ headers.forEach(h=>add(head,'th',h))
+ const body=t.createTBody()
+ for(const row of rows){
+  const r=body.insertRow();row.forEach(x=>add(r,'td',x))
+  if(root.id==='camera')bar(r.cells[2],row[2]/Math.max(...rows.map(a=>a[2]),1))
+ }
+}
+function validation(records){
+ const group=records.filter(r=>r.cohort==='validation'&&r.quality?.injection)
+ el('cohort').textContent=group.length+' validation participants'
+ if(!group.length)return add(el('qc'),'p','No validation data in this run.')
+ const a=group.map(r=>r.quality), b=a.map(q=>q.injection)
+ function card(title,rows,note){
+   const box=add(el('qc'),'article',title)
+   const tested=sum(rows,'tested')
+   const weighted=k=>rows.reduce((s,x)=>s+x[k]*x.tested,0)/tested
+   add(box,'strong',pair({raw:weighted('raw'),filtered:weighted('filtered')}))
+   add(box,'small',num(tested)+' test samples')
+   add(box,'p',note)
+   bar(box,rows===b?sum(b,'detected')/sum(b,'injected'):a.filter(q=>q.filtered<q.raw).length/a.length)
+ }
+ card('Simulated impulse recovery',b,sum(b,'detected')+' of '+sum(b,'injected')+' impulses detected · '+sum(b,'extra')+' other flags')
+ card('Untouched EEG forecast',a,a.filter(q=>q.filtered<q.raw).length+' improved · '+a.filter(q=>q.filtered>q.raw).length+' worsened · '+a.filter(q=>q.filtered===q.raw).length+' tied')
+ table(el('results'),['ID','Recovery','Forecast','Tail'],group.map(({id,quality:q})=>[id,pair(q.injection),pair(q),q.tail]))
+ add(el('results'),'p','Error in µV · Tail counts consecutive identical samples at the end of each recording, starting at 80.')
+}
+function archive(row){
+ const d=add(el('historyList'),'details','')
+ add(d,'summary',stamp(row.utc)+' · '+row.records.length+' EEG · '+row.errors.length+' errors')
+ d.ontoggle=()=>{
+  if(!d.open||d.childElementCount>1)return
+  add(d,'a','GitHub run '+row.run+'').href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
+  for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
+  for(const item of row.records){
+   const rec=add(d,'details','')
+   add(rec,'summary',item.id+' · '+num(item.samples)+' samples · '+(item.cohort||'replay'))
+   add(rec,'p',item.width+' point mean · MAE '+fixed(item.mae)+' vs '+fixed(item.baseline)+' baseline')
+   if(item.transfer)add(rec,'p','Transfer '+fixed(item.transfer.mae)+' ('+item.transfer.width+' point)')
+   const a=item.quality
+   if(a){
+    add(rec,'p',a.flags+' flagged · '+a.flat+' flat · forecast '+pair(a)+' µV')
+    if(a.injection)add(rec,'p',a.tail+' tail samples · recovery '+pair(a.injection)+' µV · '+a.injection.detected+'/'+a.injection.injected+' simulated impulses detected')
+   }
+   add(rec,'code','SHA256 '+item.sha256)
+  }
+  if(row.errors.length)add(d,'p',row.errors.join(' · '))
+ }
+}
+let last=''
 async function update(){
  try{
  const r=await fetch('https://raw.githubusercontent.com/davidtphung/brainweave/observations/history.json',{cache:'no-store'})
  if(!r.ok)throw Error()
- const rows=await r.json(),x=rows[0],routes=Object.values(x.routes)
- el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+x.utc
+ const rows=await r.json(), x=rows[0], routes=Object.values(x.routes)
+ el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+stamp(x.utc)
+ if(last===x.utc)return
  for(const id of ['metrics','results','historyList','qc'])el(id).replaceChildren()
- for(const [label,value] of [['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3'],['EEG recordings',x.records.length]]){
- const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
- const q=x.records.map(i=>i.quality).filter(Boolean)
- if(q.length){
- for(const [label,val] of [['Flagged samples',q.reduce((n,a)=>n+a.flags,0)],['Lower forecast error',q.filter(a=>a.filtered<a.raw).length+' / '+q.length],['Higher forecast error',q.filter(a=>a.filtered>a.raw).length+' / '+q.length]]){
- const box=add(el('qc'),'article',label);add(box,'strong',val)}
- }else add(el('qc'),'p','No calibrated data in this run.')
- for(const row of rows){
- const d=add(el('historyList'),'details','');add(d,'summary',row.utc+' · '+row.records.length+' EEG · '+row.errors.length+' errors')
- const link=add(d,'a','GitHub run '+row.run);link.href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
- for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
- for(const item of row.records){
- let t=item.id+' · '+item.samples+' samples · '+item.width+' point mean · MAE '+item.mae.toFixed(3)+' vs '+item.baseline.toFixed(3)+' baseline'
- if(item.transfer)t+=' · transfer '+item.transfer.mae.toFixed(3)+' ('+item.transfer.width+' point)'
- if(item.quality){
- const a=item.quality
- t+=' · '+a.flags+' flagged · '+a.flat+' flat · raw → filtered MAE '+a.raw.toFixed(3)+' → '+a.filtered.toFixed(3)+' µV'}
- if(row===x)add(el('results'),'p',t)
- add(d,'p',t+' · SHA256 '+item.sha256)}
- if(row.errors.length)add(d,'p',row.errors.join(' · '))
- d.open=row===x}
- }catch{el('status').textContent='Feed unavailable. Check the runner for current status.'}}
+ for(const [label,value] of [['EEG recordings',x.records.length],['Samples',num(sum(x.records,'samples'))],['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3']]){
+  const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
+ validation(x.records)
+ rows.forEach(archive)
+ last=x.utc
+ }catch{el('status').textContent=last?'Refresh failed · Showing '+stamp(last):'Feed unavailable. Check the runner.'}}
 update();setInterval(update,300000)
+async function camera(){
+ const box=el('camera')
+ try{
+  const r=await fetch('./camera.json',{cache:'no-store'})
+  const {cpu,trials}=await r.json()
+  box.replaceChildren()
+  add(box,'p','CPU time per moving preview, in milliseconds. Lower is better. This test covers projection and drawing calculations only.')
+  const modes=['rotate','zoom']
+  table(box,['Motion','Median','p95','Frames'],modes.flatMap(k=>cpu[k].map((a,i)=>[(i?'After':'Before')+' · '+k,a.msMedian,a.ms95,a.frames])))
+  add(box,'small',stamp(cpu.utc)+' · Node '+cpu.node+' · 65,162 atlas points at start')
+  const details=add(box,'details','')
+  add(details,'summary','Browser timing varied across runs')
+  add(details,'p','Chromium 156 · Canvas 2D · 1280 × 720. The table shows animation intervals in milliseconds. The two runs used opposite test orders. Their settled image crops matched. We have no consistent frame-rate gain.')
+  trials.forEach((t,i)=>{
+    add(details,'small','Pair '+(i+1)+' · '+stamp(t.base.utc)+' baseline')
+    table(details,['Motion','Median','p95','Intervals'],modes.flatMap(k=>[t.base[k],t.candidate[k]].map((a,i)=>[(i?'After':'Before')+' · '+k,a.median,a.p95,a.frames])))
+  })
+ }catch{box.textContent='Camera measurement unavailable.'}
+}
+camera()
 el('test').onclick=()=>{const times=[];el('test').disabled=true;function frame(t){times.push(t);if(times.length<=120)return requestAnimationFrame(frame)
 const ms=times.slice(1).map((v,i)=>v-times[i]).sort((a,b)=>a-b)
 el('fps').textContent='Median '+ms[59].toFixed(1)+' ms · p95 '+ms[113].toFixed(1)+' ms';el('test').disabled=false}requestAnimationFrame(frame)}

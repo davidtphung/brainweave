@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Brainwave</title>
+  <defs><linearGradient id="signal" x1="0" y1="1" x2="0" y2="0">
+    <stop stop-color="#6C4CF1"/><stop offset="1" stop-color="#4F7CFF"/>
+  </linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#050507"/>
+  <path fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"
+        d="M10 35V23.5a4.5 4.5 0 0 1 9 0V41a4.5 4.5 0 0 0 9 0V16
+           M36 48V22a4.5 4.5 0 0 1 9 0V38a4.5 4.5 0 0 0 9 0V29"/>
+  <path d="M23.5 45.5a4.5 4.5 0 0 0 4.5-4.5V16" stroke="url(#signal)" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+</svg>

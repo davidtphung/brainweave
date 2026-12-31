@@ -49,8 +49,21 @@ code{color:#aaa}
 details[open]>summary::marker{color:#4F7CFF}
 button:hover,button:disabled{color:white;background:#5839d4;border-color:#4F7CFF}
 button:disabled{cursor:progress}
+
+#sleep,#discovery,#logs{scroll-margin-top:22px}
+#sleep .bar{margin:6px 0 0}
+#sleep th:nth-child(2){width:36%}
+#discovery input{font:inherit;min-width:0;width:100%;color:white;background:#121214;border:1px solid #36363a;border-radius:9px;padding:11px;margin:8px 0}
+#candidates,#scans{max-height:365px;overflow:auto;margin:8px 0}
+#candidates details{padding-right:10px}
+#candidates summary small{display:block;padding:4px 0 0 15px}
+#candidates details[open]{padding-bottom:16px}
+.stats{display:flex;gap:8px 20px;flex-wrap:wrap;margin:16px 0}
+.stats article{flex:1;min-width:92px}
+.stats strong{font-size:24px}
+@media(max-width:660px){nav a:first-child{flex:1 0 100%}.stats{display:grid;grid-template-columns:repeat(2,1fr)}}
 </style>
-<nav><a href="/"><img src="/brainwave-tab.svg" alt="" width="26">Brainwave</a><a href="/signal.html">Signal Lab</a><a href="#logs">Runs ↓</a></nav>
+<nav><a href="/"><img src="/brainwave-tab.svg" alt="" width="26">Brainwave</a><a href="/signal.html">Signal Lab</a><a href="/physics/">Physics</a><a href="#sleep">Sleep</a><a href="#discovery">Discovery</a><a href="#logs">Runs ↓</a></nav>
 <main>
 <h1>Observatory</h1>
 <div class="line"><small id="status" role="status">Checking last run…</small><a href="https://github.com/davidtphung/brainweave/actions/workflows/observe.yml">Runner</a></div>
@@ -64,6 +77,25 @@ button:disabled{cursor:progress}
 <p>We test the first electrode from PhysioNet S011–020 separately from the development group S001–010. Both tests use the second half of each recording. We replace a value with the preceding second’s median in a test copy only when it deviates by more than both 100 µV and eight robust standard deviations.</p>
 <p>Simulated impulses alternate between +300 and −300 µV every 241 samples, starting 80 samples into the test half. We compare every output with the original recording, excluding identical terminal runs of at least 80 samples. Such runs may be padding. Other flags have no expert labels.</p>
 <p>In the forecast test we use the latest value to predict the next untouched sample, including flat tails. Better recovery of artificial impulses may still worsen this forecast. Original recordings stay unchanged.</p>
+</details>
+</section>
+<section id="sleep">
+<div class="line"><h2>Sleep EEG</h2><a href="https://physionet.org/content/sleep-edfx/1.0.0/">Sleep-EDF Expanded</a></div>
+<div id="sleepResult"><p>Checking for paired measurements…</p></div>
+</section>
+<section id="discovery">
+<div class="line"><h2>Dataset discovery</h2><a href="https://github.com/davidtphung/brainweave/actions/workflows/scout.yml">Scout runs</a></div>
+<p>Every six hours the scout checks a selection of recently updated OpenNeuro and NEMAR descriptions. Only metadata is collected. Titles suggest modalities and the reported licenses still require review.</p>
+<small id="scanStatus" role="status">Checking metadata…</small>
+<div id="scanSummary" class="stats"></div>
+<div id="searchBox" hidden>
+<input id="search" type="search" aria-label="Search candidate datasets" placeholder="Search by title, ID, modality or license">
+<small id="matches" role="status"></small>
+<div id="candidates"></div>
+</div>
+<details><summary>Source checks and file hashes</summary><div id="scans"></div>
+<div class="line"><a href="https://github.com/davidtphung/brainweave/commits/discovery/">Change history</a>
+<a href="https://raw.githubusercontent.com/davidtphung/brainweave/discovery/discovery.json">Metadata JSON</a></div>
 </details>
 </section>
 <section>
@@ -103,6 +135,7 @@ function table(root,headers,rows){
  const body=t.createTBody()
  for(const row of rows){
   const r=body.insertRow();row.forEach(x=>add(r,'td',x))
+  if(root.id==='sleepResult')bar(r.cells[1],row[1]/sum(rows,1))
   if(root.id==='camera')bar(r.cells[2],row[2]/Math.max(...rows.map(a=>a[2]),1))
  }
 }
@@ -125,13 +158,64 @@ function validation(records){
  table(el('results'),['ID','Recovery','Forecast','Tail'],group.map(({id,quality:q})=>[id,pair(q.injection),pair(q),q.tail]))
  add(el('results'),'p','Error in µV · Tail counts consecutive identical samples at the end of each recording, starting at 80.')
 }
+const github='https://github.com/davidtphung/brainweave/'
+function link(root,label,url){
+ const target=new URL(url)
+ if(target.protocol!=='https:'||!['github.com','api.github.com','physionet.org'].includes(target.hostname))return
+ add(root,'a',label).href=target.href
+}
+function digest(root,value){
+ add(root,'code','SHA-256 '+value)
+}
+function stats(root,fields){
+ root.replaceChildren()
+ for(const [label,value] of fields){
+  const a=add(root,'article','')
+  add(a,'small',label)
+  add(a,'strong',num(value))
+ }
+}
+function sleepEvidence(root,x){
+ const s=x.sleep
+ const more=add(root,'details','')
+ add(more,'summary',s.id+' · '+s.channel+' · '+num(s.epochs)+' scored epochs · File checks')
+ add(more,'p',stamp(s.utc)+' · Sleep-EDF Expanded '+s.version+' · '+s.license)
+ const links=add(more,'div','')
+ links.className='line'
+ link(links,'Runner '+x.run,github+'actions/runs/'+x.run)
+ link(links,'MNE inventory',s.inventory)
+ link(links,'Reader code',github+'blob/'+x.revision+'/monitor/expert.py')
+ for(const f of s.files){
+  add(more,'p',f.url.split('/').pop()+' · '+num(f.bytes)+' bytes')
+  digest(more,f.sha256)
+ }
+}
+function sleep(x){
+ const root=el('sleepResult'),s=x.sleep
+ root.replaceChildren()
+ if(!s)return add(root,'p','No paired sleep EEG measurement in this run.')
+ add(root,'p','Measured human EEG · '+s.n+' participant · '+s.channel+' · '+s.hz+' Hz · '+stamp(s.utc))
+ const asleep=(s.epochs-(s.stages.W?.epochs||0))*s.epoch_seconds/60
+ add(root,'strong',num(asleep)+' min asleep')
+ const names={W:'Wake',R:'REM'}
+ const rows=['W','1','2','3','4','R'].filter(k=>s.stages[k]).map(k=>{
+   const a=s.stages[k]
+   return [names[k]||'Stage '+k,a.epochs,(a.epochs*s.epoch_seconds/60).toLocaleString('en-US'),fixed(a.rms_uv)]
+ })
+ table(root,['Stage','Epochs','Minutes','RMS (µV)'],rows)
+ add(root,'p','Technicians used the Rechtschaffen and Kales system to score '+num(s.epochs)+' intervals of '+s.epoch_seconds+' seconds. '+s.excluded+' intervals excluded. The bars show share of scored time, including wakefulness.')
+ add(root,'p','RMS is the median root mean square amplitude after centering each interval. Sleep stages cannot identify artifacts. This recording is separate from the cleaning benchmark.')
+ add(root,'small','Kemp et al. · Sleep-EDF Expanded · PhysioNet')
+ sleepEvidence(root,x)
+}
 function archive(row){
  const d=add(el('historyList'),'details','')
- add(d,'summary',stamp(row.utc)+' · '+row.records.length+' EEG · '+row.errors.length+' errors')
+ add(d,'summary',stamp(row.utc)+' · '+row.records.length+' EEG'+(row.sleep?' + sleep':'')+' · '+row.errors.length+' errors')
  d.ontoggle=()=>{
   if(!d.open||d.childElementCount>1)return
   add(d,'a','GitHub run '+row.run+'').href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
   for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
+  if(row.sleep)sleepEvidence(d,row)
   for(const item of row.records){
    const rec=add(d,'details','')
    add(rec,'summary',item.id+' · '+num(item.samples)+' samples · '+(item.cohort||'replay'))
@@ -156,25 +240,85 @@ async function update(){
  el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+stamp(x.utc)
  if(last===x.utc)return
  for(const id of ['metrics','results','historyList','qc'])el(id).replaceChildren()
- for(const [label,value] of [['EEG recordings',x.records.length],['Samples',num(sum(x.records,'samples'))],['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3']]){
+ for(const [label,value] of [['Replay recordings',x.records.length],['Replay samples',num(sum(x.records,'samples'))],['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3']]){
   const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
  validation(x.records)
  rows.forEach(archive)
+ sleep(x)
  last=x.utc
- }catch{el('status').textContent=last?'Refresh failed · Showing '+stamp(last):'Feed unavailable. Check the runner.'}}
-update();setInterval(update,300000)
+ }catch{if(!last)el('sleepResult').textContent='Sleep data unavailable.';el('status').textContent=last?'Refresh failed · Showing '+stamp(last):'Feed unavailable. Check the runner.'}}
+const firstUpdate=update();setInterval(update,300000)
+let known=[],scanUTC=''
+function renderCandidates(){
+ const search=el('search').value.toLowerCase().trim()
+ const matches=known.filter(x=>[x.id,x.title,x.source,x.license,...x.tags].join(' ').toLowerCase().includes(search))
+ const root=el('candidates')
+ root.replaceChildren()
+ el('matches').textContent=num(matches.length)+' of '+num(known.length)+' known candidates'
+ for(const x of matches){
+  const d=add(root,'details','')
+  const summary=add(d,'summary',x.title)
+  add(summary,'small',[x.id,x.status,...x.tags].join(' · '))
+  add(d,'p','BIDS '+x.bids+' · Reported license · '+x.license)
+  add(d,'p','First seen '+stamp(x.firstSeen)+' · Last checked '+stamp(x.checked))
+  link(add(d,'p',''),x.source+' / '+x.id+' · Current metadata',x.url)
+  digest(d,x.sha256)
+ }
+}
+el('search').oninput=renderCandidates
+function inspection(run){
+ const d=add(el('scans'),'details','')
+ const errors=run.sources.reduce((n,s)=>n+s.errors.length,0)
+ add(d,'summary',stamp(run.utc)+' · '+run.results.length+' checked · '+errors+' issues')
+ const links=add(d,'div','')
+ links.className='line'
+ link(links,'GitHub run '+run.run,github+'actions/runs/'+run.run)
+ link(links,'Scout code',github+'blob/'+run.revision+'/monitor/scout.py')
+ for(const s of run.sources){
+  const p=add(d,'p','')
+  link(p,s.source,s.query)
+  p.append(' · '+s.checked+' checked · '+(s.listed??'unknown')+' listed · '+s.requests+' requests · '+(s.errors.join(', ')||'OK'))
+ }
+ for(const item of run.results){
+  const p=add(d,'p',item.key+' · '+item.status+' ')
+  digest(p,item.sha256)
+ }
+}
+async function discover(){
+ const status=el('scanStatus')
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/davidtphung/brainweave/discovery/discovery.json',{cache:'no-store'})
+  if(!r.ok)throw Error()
+  const db=await r.json(),latest=db.runs[0]
+  const issues=latest.sources.reduce((n,s)=>n+s.errors.length,0)
+  status.textContent=(Date.now()-Date.parse(latest.utc)>28800000?'Delayed':'Last scan')+' · '+stamp(latest.utc)+' · '+(issues?issues+' issues':'OK')
+  if(scanUTC===latest.utc)return
+  known=Object.values(db.known).sort((a,b)=>b.checked.localeCompare(a.checked)||a.id.localeCompare(b.id))
+  const count=state=>latest.results.filter(r=>r.status===state).length
+  stats(el('scanSummary'),[['Checked',latest.results.length],['First seen',count('first seen')],['Changed',count('metadata changed')],['Unchanged',count('unchanged')]])
+  el('searchBox').hidden=false
+  renderCandidates()
+  el('scans').replaceChildren()
+  db.runs.forEach(inspection)
+  scanUTC=latest.utc
+ }catch{
+  status.textContent=scanUTC?'Refresh failed · Showing '+stamp(scanUTC):'Scout feed unavailable. See the public run history.'
+ }
+}
+const firstDiscovery=discover();setInterval(discover,300000)
 async function camera(){
  const box=el('camera')
  try{
   const r=await fetch('./camera.json',{cache:'no-store'})
-  const {cpu,trials}=await r.json()
+  const {cpu,trials,equality}=await r.json()
   box.replaceChildren()
   add(box,'p','CPU time per moving preview, in milliseconds. Lower is better. This test covers projection and drawing calculations only.')
   const modes=['rotate','zoom']
   table(box,['Motion','Median','p95','Frames'],modes.flatMap(k=>cpu[k].map((a,i)=>[(i?'After':'Before')+' · '+k,a.msMedian,a.ms95,a.frames])))
   add(box,'small',stamp(cpu.utc)+' · Node '+cpu.node+' · 65,162 atlas points at start')
+  if(equality)add(box,"p",equality.checks+" CPU raster comparisons matched byte for byte across four systems, two color modes, slices and both detail levels.")
   const details=add(box,'details','')
-  add(details,'summary','Browser timing varied across runs')
+  add(details,'summary','Browser timing · Previous baseline')
   add(details,'p','Chromium 156 · Canvas 2D · 1280 × 720. The table shows animation intervals in milliseconds. The two runs used opposite test orders. Their settled image crops matched. We have no consistent frame-rate gain.')
   trials.forEach((t,i)=>{
     add(details,'small','Pair '+(i+1)+' · '+stamp(t.base.utc)+' baseline')
@@ -182,7 +326,12 @@ async function camera(){
   })
  }catch{box.textContent='Camera measurement unavailable.'}
 }
-camera()
+const startAnchor=location.hash
+let moved=false
+for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,()=>{moved=true},{once:true,passive:true})
+Promise.all([firstUpdate,firstDiscovery,camera()]).then(()=>{
+ if(!moved&&location.hash===startAnchor&&['#sleep','#discovery','#logs'].includes(startAnchor))el(startAnchor.slice(1)).scrollIntoView()
+})
 el('test').onclick=()=>{const times=[];el('test').disabled=true;function frame(t){times.push(t);if(times.length<=120)return requestAnimationFrame(frame)
 const ms=times.slice(1).map((v,i)=>v-times[i]).sort((a,b)=>a-b)
 el('fps').textContent='Median '+ms[59].toFixed(1)+' ms · p95 '+ms[113].toFixed(1)+' ms';el('test').disabled=false}requestAnimationFrame(frame)}

@@ -1,4 +1,5 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Brainwave · Observatory</title>
+<!doctype html><html lang=en><meta charset=utf-8><script>if(location.protocol==="http:"&&location.hostname==="brainwave.davidtphung.com")location.replace("https://brainwave.davidtphung.com"+location.pathname+location.search+location.hash)
+</script><meta name=viewport content="width=device-width,initial-scale=1"><title>Brainwave · Observatory</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:960px;padding:5vw;background:#050507;color:white;font:16px/1.55 system-ui}nav,section{display:flex;flex-wrap:wrap;gap:22px}nav{justify-content:space-between}h1{font-size:clamp(38px,7vw,78px);letter-spacing:-.065em;margin:70px 0 0;line-height:1.1}a{color:inherit;text-underline-offset:5px}p,small,time{color:#afb1bc}article{flex:1;min-width:220px;border-top:1px solid #373740;padding:20px 0}strong{display:block;font-size:25px;letter-spacing:-.04em}button{background:white;color:black;padding:10px 18px;border:none;border-radius:24px;cursor:pointer}details{border-bottom:1px solid #25252b;padding:14px 0;overflow-wrap:anywhere}summary{cursor:pointer}#status{font-variant-numeric:tabular-nums}h2{margin-top:44px;letter-spacing:-.035em}
 </style>
@@ -7,12 +8,16 @@
 <p id="status" role="status">Checking the latest run…</p>
 <section id="metrics"></section>
 <div id="results"></div>
-<h2>Frame timing</h2><p>Measure 120 animation intervals in this tab. This checks browser cadence on this page only. Galaxy rendering load is separate.</p>
+<h2>Artifact check</h2><section id="qc"></section>
+<p>PhysioNet only · First electrode calibrated to µV. After one second, flag excursions beyond both 100 µV and eight robust standard deviations from the preceding second’s median. Test replacing the input with that median against the next untouched sample on the second half. Flat counts mark repeated values after 80 samples. These are candidate artifacts. Raw files stay unchanged.</p>
+<h2>Galaxy in motion</h2><section><article>Rotation<strong>16.8 ms</strong>83.4 ms p95 · 146 intervals</article><article>Zoom<strong>33.3 ms</strong>183.3 ms p95 · 134 intervals</article></section>
+<p>Local Chromium 156 · 1280 × 720 · 31 Dec 2026, 06:50 UTC. Median animation intervals during 60 drag steps followed by 60 wheel events on the 65,162-mark human atlas. Frame timing includes browser scheduling. <a href="camera.json">Measurement</a></p>
+<h2>Your device</h2><p>Measure 120 animation intervals in this tab. This checks browser cadence on this page only. Galaxy rendering load is separate.</p>
 <button id="test">Run on this device</button> <output id="fps"></output>
 <h2>Run history</h2><div id="historyList"></div>
 <p><a href="https://github.com/davidtphung/brainweave/commits/observations/">Receipt archive ↗</a> · Scheduled every six hours. This page checks every five minutes.</p>
 <h2>What the scores mean</h2>
-<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Transfer selects a width on the other two PhysioNet participants and tests the held-out participant’s second half. This comparison is exploratory. Replays reuse the same data.</p>
+<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Transfer selects a width on the other available PhysioNet participants and tests the held-out participant’s second half. This comparison is exploratory. Replays reuse the same data.</p>
 <p>Sources checked · Schalk et al., <a href="https://physionet.org/content/eegmmidb/1.0.0/">EEG Motor Movement/Imagery, 1.0.0</a>, ODC-By, R01 first electrode, 160 Hz. Rösler &amp; Suendermann, <a href="https://doi.org/10.24432/C57G7J">UCI EEG Eye State</a>, CC BY 4.0, AF3. Only successful files count below each timestamp. No diagnostic inference.</p>
 <script>
 const el=id=>document.getElementById(id)
@@ -23,9 +28,14 @@ async function update(){
  if(!r.ok)throw Error()
  const rows=await r.json(),x=rows[0],routes=Object.values(x.routes)
  el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+x.utc
- for(const id of ['metrics','results','historyList'])el(id).replaceChildren()
+ for(const id of ['metrics','results','historyList','qc'])el(id).replaceChildren()
  for(const [label,value] of [['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3'],['EEG recordings',x.records.length]]){
  const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
+ const q=x.records.map(i=>i.quality).filter(Boolean)
+ if(q.length){
+ for(const [label,val] of [['Flagged samples',q.reduce((n,a)=>n+a.flags,0)],['Lower forecast error',q.filter(a=>a.filtered<a.raw).length+' / '+q.length],['Higher forecast error',q.filter(a=>a.filtered>a.raw).length+' / '+q.length]]){
+ const box=add(el('qc'),'article',label);add(box,'strong',val)}
+ }else add(el('qc'),'p','No calibrated data in this run.')
  for(const row of rows){
  const d=add(el('historyList'),'details','');add(d,'summary',row.utc+' · '+row.records.length+' EEG · '+row.errors.length+' errors')
  const link=add(d,'a','GitHub run '+row.run);link.href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
@@ -33,6 +43,9 @@ async function update(){
  for(const item of row.records){
  let t=item.id+' · '+item.samples+' samples · '+item.width+' point mean · MAE '+item.mae.toFixed(3)+' vs '+item.baseline.toFixed(3)+' baseline'
  if(item.transfer)t+=' · transfer '+item.transfer.mae.toFixed(3)+' ('+item.transfer.width+' point)'
+ if(item.quality){
+ const a=item.quality
+ t+=' · '+a.flags+' flagged · '+a.flat+' flat · raw → filtered MAE '+a.raw.toFixed(3)+' → '+a.filtered.toFixed(3)+' µV'}
  if(row===x)add(el('results'),'p',t)
  add(d,'p',t+' · SHA256 '+item.sha256)}
  if(row.errors.length)add(d,'p',row.errors.join(' · '))

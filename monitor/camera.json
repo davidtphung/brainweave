@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-31T06:50:04.485058+00:00",
+  "browser": "156.0.8078.79",
+  "rotate": {
+    "changed_pixels": 93482,
+    "frames": 146,
+    "median": 16.8,
+    "p95": 83.4
+  },
+  "zoom": {
+    "changed_pixels": 152099,
+    "frames": 134,
+    "median": 33.3,
+    "p95": 183.3
+  }
+}

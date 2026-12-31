@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brainwave · ExG Studio</title>
+    <meta
+      name="description"
+      content="Inspect four 200 Hz channels, compare signal quality, mark events and test a small cue decoder."
+    />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-mVVVSoDOkXds4JPELq4ik/fAKnG6E7xdCasz2LL2Pgs=' 'sha256-fJjt5CZYRftSDNQJiilvf/VFnVY+8pBsIruRymkXMcw='; base-uri 'none'; form-action 'none'"><script>if(location.protocol==="http:"&&location.hostname==="brainwave.davidtphung.com")location.replace("https://brainwave.davidtphung.com"+location.pathname+location.search+location.hash)</script>
+    <style>
+      * {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --fg: #fafafc;
+  --muted: #a5a6b5;
+  --edge: #ffffff1b;
+  --ink: #111116;
+  --detail: #97aaff;
+  background: #060609;
+  color: var(--fg);
+  font:
+    14px/1.46 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Inter,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+header,
+header > div,
+.row,
+.intro,
+.brand,
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header {
+  padding: 0 max(4vw, (100vw - 1320px)/2);
+  height: 68px;
+  border-bottom: 1px solid var(--edge);
+}
+a {
+  color: var(--fg);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.brand {
+  justify-content: start;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  gap: 9px;
+}
+.brand span,
+.muted {
+  color: var(--muted);
+  font-weight: 400;
+}
+.links a {
+  font-size: 13px;
+  margin-right: 10px;
+}
+button,
+select {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #ffffff24;
+  border-radius: 10px;
+  background: #ffffff07;
+  color: var(--fg);
+  padding: 9px 14px;
+  cursor: pointer;
+}
+select {
+  padding: 7px 9px;
+  background: #19191f;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+button:enabled:hover,
+select:hover {
+  background: #ffffff19;
+}
+button.primary {
+  color: #101017;
+  background: white;
+  min-width: 109px;
+}
+button.primary:enabled:hover {
+  background: #e5e5ec;
+}
+:focus-visible {
+  outline: 2px solid var(--detail);
+  outline-offset: 3px;
+}
+kbd {
+  margin-left: 6px;
+  font: 11px monospace;
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  color: var(--muted);
+  padding: 1px 4px;
+}
+main {
+  margin: auto;
+  width: min(92vw, 1320px);
+}
+.intro {
+  margin-top: 28px;
+}
+.kicker,
+.mini,
+#selected {
+  font-size: 11px;
+  font-weight: 550;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 7px;
+  background: #7a7b86;
+  margin-right: 6px;
+  vertical-align: 1px;
+}
+body[data-active='true'] i {
+  background: #617dff;
+  box-shadow: 0 0 10px #6374ff;
+}
+h1 {
+  font-size: clamp(32px, 3.1vw, 48px);
+  font-weight: 510;
+  letter-spacing: -0.055em;
+  line-height: 1.13;
+  margin: 6px 0;
+}
+h2 {
+  font-weight: 550;
+  letter-spacing: -0.03em;
+  font-size: 18px;
+}
+#status,
+p {
+  color: var(--muted);
+  font-size: 13px;
+}
+#status {
+  margin: 4px 0 22px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(312px, 28vw, 375px);
+  gap: 18px;
+  align-items: start;
+}
+.board,
+aside section,
+dialog {
+  background: var(--ink);
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  min-width: 0;
+  overflow: hidden;
+}
+.bar {
+  padding: 13px 20px;
+  font-size: 12px;
+  color: var(--muted);
+  gap: 10px;
+}
+.bar > div:first-child {
+  margin-right: auto;
+}
+.bar strong {
+  font-size: 14px;
+  color: var(--fg);
+}
+.lane {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+  padding: 13px 20px;
+  border-block: 1px solid transparent;
+  border-top-color: var(--edge);
+  background: #0b0b10;
+}
+.lane.current {
+  background: linear-gradient(110deg, #191829, #0e0e19);
+  border-block-color: #7062f655;
+  box-shadow: inset 3px 0 #7f79ff;
+}
+.lane button {
+  border: none;
+  background: none;
+  padding: 3px 0;
+  font-weight: 550;
+  display: block;
+  text-align: left;
+  width: 100%;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+.current button {
+  color: #b9c4ff;
+}
+.lane select {
+  margin: 5px 0;
+  font-size: 12px;
+  width: 100%;
+  padding: 5px;
+}
+.lane small,
+.metrics small {
+  color: var(--muted);
+  display: block;
+  font-size: 11px;
+}
+.trace {
+  height: clamp(95px, 11.5vh, 152px);
+  width: 100%;
+  cursor: pointer;
+}
+.export {
+  padding: 12px 20px;
+  font-size: 12px;
+  color: var(--muted);
+  border-top: 1px solid var(--edge);
+}
+aside {
+  display: grid;
+  gap: 16px;
+}
+aside section {
+  padding: 20px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 16px 0 12px;
+  gap: 6px;
+}
+output {
+  font-size: clamp(19px, 1.65vw, 26px);
+  letter-spacing: -0.04em;
+}
+#power {
+  display: block;
+  width: 100%;
+  height: 80px;
+  border-bottom: 1px solid var(--edge);
+}
+.axis {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.line {
+  margin: 12px 0 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.line b {
+  color: #fafafe;
+  font-weight: 550;
+  margin-left: 6px;
+}
+#interpret,
+#score {
+  font-size: 12px;
+}
+#taskInfo,
+#score,
+#report {
+  margin-top: 10px;
+}
+#cue {
+  display: block;
+  font-size: 26px;
+  font-weight: 500;
+  margin-top: 14px;
+  letter-spacing: -0.035em;
+}
+progress {
+  height: 7px;
+  display: block;
+  width: 100%;
+  margin: 7px 0 14px;
+  accent-color: #8191ff;
+}
+#hold {
+  user-select: none;
+  touch-action: none;
+}
+#hold.down {
+  background: #5245dd;
+}
+footer {
+  margin: 24px 0 30px;
+  color: var(--muted);
+  font-size: 12px;
+}
+footer b {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: white;
+}
+dialog {
+  color: var(--fg);
+  width: min(534px, 94vw);
+  padding: 25px;
+  max-height: 88dvh;
+  overflow: auto;
+}
+dialog::backdrop {
+  background: #000b;
+}
+dialog h3 {
+  font-size: 15px;
+  margin: 22px 0 7px;
+}
+dialog p {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  header {
+    height: 58px;
+  }
+  .brand {
+    font-size: 15px;
+    gap: 5px;
+  }
+  .brand span,
+  kbd {
+    display: none;
+  }
+  .links {
+    gap: 5px;
+  }
+  .links a {
+    margin: 0;
+    font-size: 12px;
+  }
+  .intro {
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .actions {
+    gap: 6px;
+  }
+  .actions button {
+    min-width: 0;
+    padding: 9px 12px;
+  }
+  aside {
+    grid-template-columns: 1fr;
+  }
+  .lane {
+    padding: 9px 12px;
+    grid-template-columns: 83px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .trace {
+    height: 94px;
+  }
+  .bar,
+  .export {
+    gap: 6px;
+    padding: 10px;
+    font-size: 11px;
+  }
+  .lane small {
+    font-size: 10px;
+  }
+  .lane button {
+    font-size: 14px;
+  }
+  .export button,
+  select {
+    font-size: 12px;
+    padding: 7px;
+  }
+  #status {
+    margin: 10px 0 16px;
+  }
+}
+
+    </style>
+  </head>
+  <body data-source="SIMULATED">
+    <header>
+      <a
+        class="brand"
+        href="https://brainwave.davidtphung.com/"
+        target="_blank"
+        rel="noopener"
+        ><svg width="33" height="28" viewBox="0 0 60 48" aria-hidden="true">
+          <path
+            d="M4 26V15a5 5 0 0 1 10 0v19a5 5 0 0 0 10 0V5 M36 43V14a5 5 0 0 1 10 0v19a5 5 0 0 0 10 0V20"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="6"
+          /></svg
+        >Brainwave <span>ExG Studio</span></a
+      >
+      <div class="links">
+        <a id="kit" href="https://brainwave.davidtphung.com/exg/Ganglion.zip"
+          >Get kit code ↓</a
+        ><button id="how">Guide</button>
+      </div>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <div class="kicker">
+            <i></i><span id="source"></span> · 4 CH · 200 HZ
+          </div>
+          <h1 id="heading">Signal desk</h1>
+        </div>
+        <div class="actions">
+          <button id="mark" disabled>Mark <kbd>M</kbd></button
+          ><button id="start" class="primary">Start</button>
+        </div>
+      </section>
+      <p id="status" role="status"></p>
+      <div class="columns">
+        <div class="board">
+          <div class="row bar">
+            <div><strong>ExG</strong><span class="muted"> · Raw µV</span></div>
+            <select id="gain" aria-label="Scale">
+              <option value="0">Auto scale</option>
+              <option value="50">±50 µV</option>
+              <option value="250">±250 µV</option>
+              <option value="1000">±1 mV</option>
+            </select>
+            <select id="window" aria-label="Window length">
+              <option>4 s</option>
+              <option>8 s</option>
+            </select>
+          </div>
+          <div id="lanes"></div>
+          <div class="row bar">
+            <div id="count">0 samples</div>
+            <div id="markers">0 markers</div>
+            <div id="gaps">0 interruptions</div>
+          </div>
+          <div class="row export">
+            <div>Last <span id="span">4</span> seconds · RAM only</div>
+            <button id="csv" disabled>Export window ↓</button>
+          </div>
+        </div>
+        <aside>
+          <section class="inspect">
+            <div class="row">
+              <h2>Signal quality</h2>
+              <span id="selected">CH 1</span>
+            </div>
+            <div class="metrics">
+              <div><output id="rms">—</output><small>AC RMS · µV</small></div>
+              <div><output id="peak">—</output><small>Peak · Hz</small></div>
+              <div><output id="range">—</output><small>Span · µV</small></div>
+            </div>
+            <canvas
+              id="power"
+              aria-label="Relative power from 0 to 100 Hz"
+            ></canvas>
+            <div class="row axis">
+              <span>0 Hz</span><span>50</span><span>100</span>
+            </div>
+            <div class="row line">
+              <span>50 Hz <b id="p50">—</b></span
+              ><span>60 Hz <b id="p60">—</b></span>
+            </div>
+            <p id="interpret">Select a trace to inspect its power spectrum.</p>
+          </section>
+          <section class="experiment">
+            <div class="row">
+              <h2>Muscle switch</h2>
+              <span class="mini">16 CUES</span>
+            </div>
+            <p id="taskInfo"></p>
+            <strong id="cue" role="status">Ready</strong>
+            <progress
+              id="progress"
+              value="0"
+              max="1"
+              aria-label="Trial progress"
+            ></progress>
+            <div class="row">
+              <button id="task" disabled>Begin task</button
+              ><button id="hold" disabled>Hold <kbd>Space</kbd></button>
+            </div>
+            <p id="score"></p>
+            <button id="report" hidden>Save scorecard ↓</button>
+          </section>
+        </aside>
+      </div>
+      <footer>
+        <b>NLT143 RESEARCH</b> ·
+        <a href="https://x.com/davidtphung" rel="noopener" target="_blank"
+          >@davidtphung</a
+        >
+        · Research and education only · No diagnosis or stimulation
+      </footer>
+    </main>
+    <dialog aria-labelledby="guide">
+      <div class="row">
+        <h2 id="guide">Getting a useful signal</h2>
+        <button id="close">Close</button>
+      </div>
+      <h3>01 · Establish the source</h3>
+      <p>
+        The public demo generates four example traces. For your Ganglion,
+        download the kit code and open its local viewer. Check the setup in
+        OpenBCI GUI, then quit that app before using the board directly. Follow
+        manufacturer guidance. Use battery power only while connected to a
+        person. Never charge the connected board.
+      </p>
+      <h3>02 · Check quality before filtering</h3>
+      <p>
+        Compare quiet windows with the same scale and channel reference. Mark a
+        blink or motion to see how much it changes the trace. Check loose leads
+        and the reference if a channel flatlines. Strong 50 or 60 Hz peaks can
+        indicate interference. They do not establish its cause. Keep raw
+        recordings intact.
+      </p>
+      <h3>03 · Read the plots</h3>
+      <p>
+        Each trace is centered on its own mean for display. Auto scales each
+        independently. Use one fixed scale to compare amplitudes. The inspector
+        shows mean-removed RMS, sample range, strongest non-DC frequency, and 50
+        and 60 Hz shares within ±1 Hz. Spectral estimates use a Hann taper after
+        one second. The displayed peak is approximate. Voltage alone cannot
+        identify its tissue source.
+      </p>
+      <h3>04 · Test a switch</h3>
+      <p>
+        Use a channel you know is muscle EMG. For a simulation hold Space or the
+        Hold button on Activate. Release on Rest. The first eight cues calibrate
+        a threshold, then the next eight test it. Each two-second trial ignores
+        the first half second. Predictions measure agreement with cues. Only the
+        display is controlled. No output goes to a device.
+      </p>
+      <h3>Limits and privacy</h3>
+      <p>
+        Four surface channels cannot record intracranial ECoG, single-neuron
+        spikes or intent. No source localization is performed. Exported CSV
+        files may contain sensitive personal signals. Keep them private. Public
+        recordings and teaching examples are available in the
+        <a
+          href="https://brainwave.davidtphung.com/anatomy/atlas/#view=signals"
+          target="_blank"
+          rel="noopener"
+          >signal atlas</a
+        >.
+      </p>
+    </dialog>
+    <script>(()=>{function te(e,t){let s=e.length;for(let r=1,n=0;r<s;r++){let i=s>>>1;for(;n&i;)n^=i,i>>>=1;if(n^=i,r<n){let c=e[r];e[r]=e[n],e[n]=c}}for(let r=2;r<=s;r*=2){let n=r/2,i=-2*Math.PI/r,c=Math.cos(i),h=Math.sin(i);for(let d=0;d<s;d+=r){let a=1,u=0;for(let m=d;m<d+n;m++){let g=m+n,E=a*e[g]-u*t[g],G=a*t[g]+u*e[g];e[g]=e[m]-E,t[g]=t[m]-G,e[m]+=E,t[m]+=G;let l=a*c-u*h;u=u*c+a*h,a=l}}}}function $(e,t=200){if(!Array.isArray(e)&&!(ArrayBuffer.isView(e)&&Number.isInteger(e.length)))throw new TypeError("Expected an array or numeric typed array");if(!Number.isFinite(t)||t<=0)throw new RangeError("Expected a positive sample rate");let s=e.length,r=Array(101).fill(0),n={mean:0,rms:0,pp:0,line50:0,line60:0,peakHz:null,spectrum:r,flat:!0};if(!s)return n;let i=1/0,c=-1/0;for(let l=0;l<s;l++){let w=e[l];if(!Number.isFinite(w))throw new TypeError("Expected finite numeric samples");i=Math.min(i,w),c=Math.max(c,w)}if(n.mean=i,i===c)return n;let h=c-i;if(!Number.isFinite(h))throw new RangeError("Sample span exceeds numeric range");n.pp=h,n.flat=!1;let d=0;for(let l=0;l<s;l++)d+=(e[l]-i)/h;d/=s,n.mean=i+d*h;let a=0;if(s>=t)for(a=2;a<2*s;)a*=2;let u=new Float64Array(a),m=0;for(let l=0;l<s;l++){let w=(e[l]-i)/h-d;m+=w*w,a&&(u[l]=w*(.5-.5*Math.cos(2*Math.PI*(l+.5)/s)))}if(n.rms=h*Math.sqrt(m/s),!a)return n;let g=new Float64Array(a);te(u,g);let E=0,G=0;for(let l=1;l<=a/2;l++){let w=l*t/a,C=(u[l]**2+g[l]**2)*(l===a/2?1:2);E+=C,Math.abs(w-50)<=1&&(n.line50+=C),Math.abs(w-60)<=1&&(n.line60+=C);let F=Math.round(w);F<=100&&(r[F]+=C),C>G&&(G=C,n.peakHz=F||w)}if(E>0){n.line50/=E,n.line60/=E;for(let l=0;l<r.length;l++)r[l]/=E}return n}function J(e){let t=Array.from({length:8},(s,r)=>r%2?"activate":"rest");for(let s=t.length-1;s>0;s--){e=48271*e%2147483647;let r=Math.floor(e/2147483647*(s+1)),n=t[s];t[s]=t[r],t[r]=n}return t}var D=[...J(202),...J(203)],O=class{#e=0;#t=0;#n=0;#i=0;#r=0;#s=1/0;#l=null;#a=!1;#c="";#o={correct:0,total:0,fp:0,fn:0};get state(){return{phase:this.#a?"complete":this.#e<8?"calibration":"test",cue:D[this.#e],trial:this.#e+1,progress:this.#t/400,score:this.#a&&!this.#c?{...this.#o}:null,threshold:this.#l,valid:!this.#c,reason:this.#c}}#h(t){this.#c=t,this.#a=!0,this.#l=null,this.#n=this.#i=0}feed(t){if(this.#a)return;if(!Number.isFinite(t)||Math.abs(t)>2e4)return this.#h("Invalid sample. Check the input and restart.");if(this.#t++,this.#t<=100)return;let s=t-this.#n;if(this.#n+=s/(this.#t-100),this.#i+=s*(t-this.#n),this.#t<400)return;let r=Math.sqrt(this.#i/300);if(this.#n=this.#i=0,!(r>0))return this.#h("Flat signal. Check the selected channel and restart.");let n=D[this.#e]==="activate";if(this.#e<8){if(n?this.#s=Math.min(this.#s,r):this.#r=Math.max(this.#r,r),this.#e===7){if(this.#s<1.5*this.#r||this.#s-this.#r<3)return this.#h("Rest and activation were too similar. Check the channel and retry.");this.#l=(this.#r+this.#s)/2}}else{let i=r>=this.#l;this.#o.total++,i===n?this.#o.correct++:i?this.#o.fp++:this.#o.fn++}this.#e===D.length-1?this.#a=!0:(this.#e++,this.#t=0)}};var o=e=>document.getElementById(e),N=document.body.dataset.source,k=N==="SIMULATED",q=N==="FILE REPLAY",v=200,Y=!1,X=o("start"),p=[],x=[],W=[],_=k?["EEG","EEG","ECG","EMG"]:["ExG","ExG","ExG","ExG"],j=0,M=800,y=0,K=0,b=null,V=!1,I=null,H,B=0,f=(e,t)=>{o(e).textContent=t},U=e=>f("status",e),L=()=>I&&I.state.phase!=="complete",P=e=>Number(e.toFixed(1)).toLocaleString("en-US");f("source",N);U(k?"Generated examples only. Start to see four channels. No board is connected.":q?"OpenBCI GUI file replay. Check the channel labels before interpreting.":"OpenBCI Ganglion \xB7 Close the GUI and check your battery-powered setup before starting.");X.textContent=k?"Start demo":q?"Replay":"Connect";Y&&(o("kit").hidden=!0);f("taskInfo",q?"Use a live or simulated session for this timed exercise.":k?"Practice on CH 4. Hold Space during Activate, release on Rest. This is a simulated switch.":"Label one known muscle channel EMG and select it. Alternate between comfortable activation and rest. No external control.");for(let e=0;e<4;e++){let t=document.createElement("div");t.className="lane",t.innerHTML=`<div><button>CH ${e+1}</button><select aria-label="Channel ${e+1} label">${["ExG","EEG","EMG","ECG","EOG"].map(n=>"<option>"+n+"</option>").join("")}</select><small>Waiting</small></div>
+ <canvas class="trace" aria-label="Channel ${e+1} centered voltage"></canvas>`;let s=t.querySelector("select"),r=t.querySelector("canvas");s.value=_[e],s.disabled=k,s.onchange=()=>{_[e]=s.value,A("Channel label changed. Restart calibration."),p.length=0,x.length=0,z(e)},t.querySelector("button").onclick=r.onclick=()=>z(e),o("lanes").append(t),W.push(t)}function z(e){L()&&H!==e&&A("Channel changed. Restart the task."),j=e,W.forEach((t,s)=>{t.classList.toggle("current",e===s),t.querySelector("button").setAttribute("aria-pressed",e===s)}),f("selected","CH "+(e+1)),S()}function Q(e){let t=Math.min(devicePixelRatio,2),s=e.clientWidth,r=e.clientHeight;(e.width!==Math.round(s*t)||e.height!==Math.round(r*t))&&(e.width=Math.round(s*t),e.height=Math.round(r*t));let n=e.getContext("2d");return n.setTransform(t,0,0,t,0,0),n.clearRect(0,0,s,r),{g:n,w:s,h:r}}function ne(e,t,s,r){let{g:n,w:i,h:c}=Q(e.querySelector("canvas"));for(let a=0;a<M/v+1;a++)n.fillStyle="#ffffff0c",n.fillRect(i*a*v/M,0,1,c);if(n.fillStyle="#ffffff21",n.fillRect(0,c/2,i,1),!t.length){e.querySelector("small").textContent="Waiting";return}let h=+o("gain").value||Math.max(5,...t.map(a=>Math.abs(a-s.mean)))*1.09,d=!1;n.strokeStyle=r===j?"#98abff":"#d9dbe8",n.lineWidth=1.35,n.beginPath(),t.forEach((a,u)=>{let m=(a-s.mean)/h;Math.abs(m)>1&&(d=!0),n.lineTo(i*(M-t.length+u)/(M-1),c/2-m*c*.48)}),n.stroke();for(let a of x)a>=y-t.length&&(n.fillStyle="#e6c496",n.fillRect(i*(M-y+a)/(M-1),0,1.5,c));e.querySelector("small").textContent=d?"Off scale":s.flat?"No variation":"\xB1"+P(h)+" \xB5V"}function S(){let e;W.forEach((c,h)=>{let d=p.slice(-M).map(u=>u.a[h]),a=$(d,v);ne(c,d,a,h),h===j&&(e=a)});let{g:t,w:s,h:r}=Q(o("power")),n=Math.max(...e.spectrum,1e-8);e.spectrum.forEach((c,h)=>{let d=r*.94*Math.sqrt(c/n);t.fillStyle=Math.abs(h-50)<=1||Math.abs(h-60)<=1?"#cacbd5":"#8c9ffd",t.fillRect(h*s/101,r-d,Math.max(1,s/101-1),d)});let i=p.length>=v&&e.peakHz!==null;f("rms",p.length?P(e.rms):"\u2014"),f("range",p.length?P(e.pp):"\u2014"),f("peak",i?P(e.peakHz):"\u2014");for(let c of[50,60])f("p"+c,i?(e["line"+c]*100).toFixed(1)+"%":"\u2014");f("interpret",p.length?p.length<v?"Collecting the first second\u2026":e.flat?"Flat window. Check the channel and reference.":Math.max(e.line50,e.line60)>.2?"Strong line-band component. Compare a quiet window and check the reference.":"Shares show relative power within \xB11 Hz. Bars use a square-root scale.":"Select a trace to inspect its spectrum."),f("count",y.toLocaleString("en-US")+" samples"),f("markers",x.filter(c=>c>=y-Math.min(p.length,M)).length+" markers"),f("gaps",K+" interruptions"),f("span",M/v),o("mark").disabled=!b||!p.length,o("csv").disabled=!p.length,o("task").disabled=!b||q||p.length<v||!k&&_[j]!=="EMG",o("hold").disabled=!L()||!k,o("hold").hidden=!k}function A(e=""){I=null,T(!1),o("progress").value=0,o("report").hidden=!0,f("score",e),f("cue","Ready"),f("task","Begin task")}function Z(){if(!I)return;let e=I.state;f("task",e.phase==="complete"?"Try again":"Cancel"),e.phase==="complete"?(T(!1),f("cue",e.valid?e.score.correct+" / 8 correct":"No score"),f("score",e.valid?"False alarms "+e.score.fp+" \xB7 Misses "+e.score.fn+" \xB7 "+P(e.threshold)+" \xB5V threshold. Agreement with prompts only.":e.reason),o("progress").value=1,o("report").hidden=!e.valid):(f("cue",e.cue==="activate"?"Activate":"Rest"),f("score",(e.phase==="test"?"Test":"Calibration")+" \xB7 "+e.trial+" / 16 \xB7 CH "+(H+1)),o("progress").value=e.progress)}o("task").onclick=()=>{L()?A("Canceled. No score."):(k&&z(3),H=j,A(),I=new O,Z()),S()};function T(e){V=!!(e&&k&&L()),o("hold").classList.toggle("down",V)}o("hold").onpointerdown=e=>{e.target.setPointerCapture(e.pointerId),T(!0)};for(let e of["pointerup","pointercancel","lostpointercapture"])o("hold").addEventListener(e,()=>T(!1));window.addEventListener("blur",()=>T(!1));window.addEventListener("keydown",e=>{o("how").disabled||o("guide").closest("dialog").open||(e.code==="Space"&&L()&&k&&(e.preventDefault(),T(!0)),e.code==="KeyM"&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&o("mark").click())});window.addEventListener("keyup",e=>{e.code==="Space"&&T(!1)});o("mark").onclick=()=>{p.length&&x.at(-1)!==y-1&&(x.push(y-1),S())};function ee(e,t,s){let r=document.createElement("a");r.href=URL.createObjectURL(new Blob([s],{type:t})),r.download="Brainwave-"+N.replace(" ","-")+"-"+e,r.click(),setTimeout(()=>URL.revokeObjectURL(r.href),1200)}o("report").onclick=()=>{let{score:e,threshold:t}=I.state;ee("cue.json","application/json",JSON.stringify({mode:N,task:"Fixed schedule cue agreement",channel:H+1,hz:v,training:8,test:8,thresholdUv:t,score:e,limits:"Same-session cue agreement only. No intent inference."},null,2))};o("csv").onclick=()=>{let e=["mode,index,nominal_s,source_unix_s,marker,"+_.map((t,s)=>"CH"+(s+1)+"_"+t+"_uV").join(",")];for(let t of p.slice(-M))e.push([N,t.n,t.n/v,t.stamp??"",+x.includes(t.n),...t.a].join(","));ee("window.csv","text/csv",e.join(`
+`))};function re(e){let t=performance.now();if(e.first!==y||!Array.isArray(e.rows)||e.rows.length>400)throw Error("Sequence mismatch");if(e.rows.length){(e.gap||t-B>500&&y>0||e.rows.length>50)&&(K++,p.length=0,x.length=0,A("Timing interruption. Start a new task.")),B=t;for(let[s,r]of e.rows.entries()){if(!Array.isArray(r)||r.length!==4||!r.every(Number.isFinite))throw Error("Invalid row");V&&(r[3]+=48*Math.sin(2*Math.PI*34*y/v)),L()&&I.feed(r[H]),p.push({n:y++,a:r,stamp:e.clock?.[s]})}for(p.length>1600&&p.splice(0,p.length-1600);x.length&&x[0]<y-1600;)x.shift();Z(),S()}}function R(e){b&&(b.abort(),b=null,L()&&A("Interrupted. No score."),document.body.dataset.active="false",f("start",q?"Replay":k?"Start demo":"Connect"),U(e),S())}async function se(){if(b){R("Stopped. The last window remains in memory until you restart or close this tab.");return}let e=b=new AbortController;f("start","Stop"),U("Waiting for the first samples\u2026"),y=K=p.length=x.length=0,A(),S();let t=!1;B=performance.now();let s=setInterval(()=>{e===b&&performance.now()-B>(t?5500:2e4)&&R("No recent data. Check the source and reconnect.")},500),r=n=>{e===b&&(re(n),!t&&y&&(t=!0,document.body.dataset.active="true",U(k?"SIMULATED \xB7 No device data. Change the scale, add a marker or run the muscle switch.":q?"FILE REPLAY \xB7 Values from your file. Source and channel labels require your verification.":"DEVICE \xB7 Ganglion readings. Label channels using your setup. No origin is inferred.")))};try{if(!Y){let d=performance.now(),a=247,u=()=>(a=Math.imul(a,1664525)+1013904223>>>0)/4294967296-.5;for(;e===b;){if(await new Promise(E=>setTimeout(E,50)),e!==b)return;let m=Math.min(30,Math.floor((performance.now()-d)*.2)-y);if(m<1)continue;let g=Array.from({length:m},(E,G)=>{let l=(y+G)/v,w=F=>Math.sin(Math.PI*2*l*F),C=l%.82-.27;return[17*w(10)+4*w(4)+u()*9,12*w(9)+6*w(60)+u()*9,540*Math.exp(-.5*(C/.013)**2)-138*Math.exp(-.5*((C-.027)/.017)**2)+89*Math.exp(-.5*((C-.25)/.061)**2)+u()*21,3*w(31)+u()*6]});r({first:y,rows:g})}return}let n=await fetch("/stream",{method:"POST",headers:{"X-Brainwave":"local-1"},signal:e.signal,cache:"no-store"});if(n.status===409){R("Already in use. Stop the stream in the other tab.");return}if(!n.ok)throw Error("Connection error");let i=n.body.pipeThrough(new TextDecoderStream).getReader(),c="",h=!1;for(;e===b;){let{value:d,done:a}=await i.read();if(e!==b)return;if(a)throw Error("Unexpected end");c+=d;let u=c.split(`
+`);c=u.pop();for(let m of u){let g=JSON.parse(m);if(h)if(g.error){R(g.error);return}else if(g.end===y){R("End of replay.");return}else r(g);else{if(g.mode!==N||g.hz!==v)throw Error("Wrong source");h=!0}}}}catch{e===b&&R("Stream stopped. Check the local companion, driver, adapter and battery. No simulated fallback.")}finally{clearInterval(s)}}X.onclick=se;o("how").onclick=()=>{L()&&A("Guide opened. Restart the task."),o("guide").closest("dialog").showModal()};o("close").onclick=()=>o("guide").closest("dialog").close();o("window").onchange=()=>{M=parseInt(o("window").value,10)*v,S()};o("gain").onchange=S;new ResizeObserver(S).observe(o("lanes"));window.addEventListener("pagehide",()=>R("Disconnected."));document.addEventListener("visibilitychange",()=>{document.hidden&&R("Paused when this tab went out of view. Restart to reconnect.")});z(0);})();
+</script>
+  </body>
+</html>

@@ -126,6 +126,16 @@
       "path": "src/data/generated/body-manifest.json",
       "bytes": 523305,
       "sha256": "79716babd5070bcf87ca912feeb98ee29718de8fb733845a902abb39d5351332"
+    },
+    "bones.deep.glb": {
+      "path": "public/models/body-rest/bones.deep.glb",
+      "bytes": 483840,
+      "sha256": "8d42f921bcfa6ebb86a976d7ef382ba3bb4384a9d750b4edf209f5bb5a4f3319"
+    },
+    "bones.outer.glb": {
+      "path": "public/models/body-rest/bones.outer.glb",
+      "bytes": 535480,
+      "sha256": "4ee879f917ae877895d0fa109bdc881e84eab68d72dfca6c160422db999279f4"
     }
   }
 }

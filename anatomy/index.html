@@ -14,7 +14,7 @@
     <title>Brainwave · Anatomy</title>
     <meta
       name="description"
-      content="Explore a human brain model, a public 7 T MRI, an H01 tissue sample and one traced neuron. Inspect the source and uncertainty of each view."
+      content="Explore a human brain model, a public 7 T MRI, an H01 tissue sample and 14 neuron reconstructions. Inspect the source and uncertainty of each view."
     />
     <link rel="icon" href="../brainwave-tab.svg" />
     <link rel="stylesheet" href="view.css" />
@@ -108,6 +108,21 @@
       <div id="dock"></div>
       <div id="legend"></div>
     </main>
+    <dialog id="cells" aria-labelledby="cellsTitle">
+      <div class="catalogHead">
+        <div class="micro">Human · Modeled · Allen Institute</div>
+        <button id="closeCells" aria-label="Close collection">×</button>
+        <h2 id="cellsTitle">14 neuron reconstructions</h2>
+        <p>
+          904 axon tips and 639 dendrite tips. Each cell fits its own XY view.
+          Donor count is unknown. Traces stop at gaps.
+        </p>
+        <p id="previewStatus" hidden>
+          Previews unavailable. Choose a specimen by number.
+        </p>
+      </div>
+      <div id="cellGrid"></div>
+    </dialog>
     <dialog id="details" aria-labelledby="about">
       <button id="close" aria-label="Close">×</button>
       <div class="micro">Brainwave / Evidence</div>

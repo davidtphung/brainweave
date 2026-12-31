@@ -9,17 +9,109 @@
     "n": null,
     "scope": "An educational composite with no single participant. Assembly and material colors are illustrative.",
     "license": "CC BY-SA 4.0",
-    "positionsSha256": "b6ee31b423ae84d09062292a1937f167b082c05d1e066ab2d42d5eb29d492432",
-    "decodedSha256": "be84514a630344be4d2542c8abb0f0c30a31f18f8064dddd084f7a6e1fef092e",
+    "positionsSha256": "9663ed97512dc98f305661399575ecbe98b9986b670f61e11353f0c6088d582c",
+    "original": {
+      "count": 398,
+      "decodedSha256": "be84514a630344be4d2542c8abb0f0c30a31f18f8064dddd084f7a6e1fef092e"
+    },
+    "studies": {
+      "eye": 40,
+      "ear": 30
+    },
+    "excluded": [
+      {
+        "name": "Ciliary body-curve.l",
+        "base": "Ciliary body-curve",
+        "side": "left",
+        "layer": "nerves",
+        "nv": 117,
+        "nt": 192,
+        "flipped": false,
+        "missing": 0,
+        "file": "nerves.outer.glb",
+        "boundsMm": [
+          80.639374,
+          -181.255493,
+          3280.186035,
+          105.015526,
+          -179.337769,
+          3304.574219
+        ]
+      },
+      {
+        "name": "Ciliary body-curve.r",
+        "base": "Ciliary body-curve",
+        "side": "right",
+        "layer": "nerves",
+        "nv": 117,
+        "nt": 192,
+        "flipped": true,
+        "missing": 0,
+        "file": "nerves.deep.glb",
+        "boundsMm": [
+          -37.156185,
+          -34.957642,
+          71.457306,
+          -24.968113,
+          -22.763672,
+          72.416153
+        ]
+      },
+      {
+        "name": "Zonular fibres.l",
+        "base": "Zonular fibres",
+        "side": "left",
+        "layer": "nerves",
+        "nv": 446,
+        "nt": 704,
+        "flipped": false,
+        "missing": 0,
+        "file": "nerves.deep.glb",
+        "boundsMm": [
+          31.040886,
+          -28.976563,
+          72.136505,
+          31.240887,
+          -28.714844,
+          72.352745
+        ]
+      },
+      {
+        "name": "Zonular fibres.r",
+        "base": "Zonular fibres",
+        "side": "right",
+        "layer": "nerves",
+        "nv": 14721,
+        "nt": 23900,
+        "flipped": false,
+        "missing": 0,
+        "file": "nerves.deep.glb",
+        "boundsMm": [
+          -38.624519,
+          -36.306152,
+          71.490112,
+          -23.754396,
+          -21.417847,
+          74.096931
+        ]
+      }
+    ],
+    "exclusionNotes": [
+      "Ciliary body-curve.l is over 3 m from the head in this export. Both sides withheld.",
+      "Zonular fibres.l spans 0.27 mm on its longest axis, versus 14.95 mm on the right. Both sides withheld."
+    ],
+    "earSource": "OpenEar ZETA · one temporal bone model, mirrored and resized upstream. Other parts modeled separately. CC BY 4.0 and CC BY-SA 4.0.",
+    "earDOI": "https://doi.org/10.1038/sdata.2018.297",
+    "decodedSha256": "1113f30dd60ee125bf567739043af70a13b6f8d9a16ab91334459dc58070d538",
     "maxPackingErrorMM": 0.008604857101223691,
     "referenceErrorMM": null,
     "sideConflicts": [
       "Cochlear nerve"
     ],
-    "reflectionsCorrected": 179,
-    "triangles": 431023,
-    "vertices": 233044,
-    "partCount": 398,
+    "reflectionsCorrected": 193,
+    "triangles": 495625,
+    "vertices": 269830,
+    "partCount": 432,
     "counts": {
       "arteries": 76,
       "surface": 126,
@@ -32,7 +124,12 @@
       "ear": 6,
       "dura": 3,
       "glands": 3,
-      "veins": 17
+      "veins": 17,
+      "middleEar": 10,
+      "orbital": 12,
+      "globe": 4,
+      "optics": 6,
+      "retina": 2
     },
     "parts": [
       {
@@ -372,6 +469,7 @@
         "faces": 240
       },
       {
+        "study": "eye",
         "source": "Ophthalmic artery.l",
         "name": "Ophthalmic artery",
         "side": "left",
@@ -380,6 +478,7 @@
         "faces": 288
       },
       {
+        "study": "eye",
         "source": "Ophthalmic artery.r",
         "name": "Ophthalmic artery",
         "side": "right",
@@ -660,6 +759,7 @@
         "faces": 184
       },
       {
+        "study": "eye",
         "source": "Abducens nerve (VI).l",
         "name": "Abducens nerve (VI)",
         "side": "left",
@@ -668,6 +768,7 @@
         "faces": 840
       },
       {
+        "study": "eye",
         "source": "Abducens nerve (VI).r",
         "name": "Abducens nerve (VI)",
         "side": "right",
@@ -724,6 +825,7 @@
         "faces": 527
       },
       {
+        "study": "ear",
         "source": "Anterior cochlear nucleus.l",
         "name": "Anterior cochlear nucleus",
         "side": "left",
@@ -732,6 +834,7 @@
         "faces": 192
       },
       {
+        "study": "ear",
         "source": "Anterior cochlear nucleus.r",
         "name": "Anterior cochlear nucleus",
         "side": "right",
@@ -1012,6 +1115,7 @@
         "faces": 278
       },
       {
+        "study": "ear",
         "source": "Cochlea.l",
         "name": "Cochlea",
         "side": "left",
@@ -1020,6 +1124,7 @@
         "faces": 9965
       },
       {
+        "study": "ear",
         "source": "Cochlea.r",
         "name": "Cochlea",
         "side": "right",
@@ -1028,6 +1133,7 @@
         "faces": 9965
       },
       {
+        "study": "ear",
         "source": "Cochlear nerve",
         "name": "Cochlear nerve",
         "side": "unresolved",
@@ -1036,6 +1142,7 @@
         "faces": 860
       },
       {
+        "study": "ear",
         "source": "Cochlear nerve.l",
         "name": "Cochlear nerve",
         "side": "left",
@@ -1876,6 +1983,7 @@
         "faces": 487
       },
       {
+        "study": "eye",
         "source": "Oculomotor nerve (III).l",
         "name": "Oculomotor nerve (III)",
         "side": "left",
@@ -1884,6 +1992,7 @@
         "faces": 532
       },
       {
+        "study": "eye",
         "source": "Oculomotor nerve (III).r",
         "name": "Oculomotor nerve (III)",
         "side": "right",
@@ -1956,6 +2065,7 @@
         "faces": 258
       },
       {
+        "study": "eye",
         "source": "Ophthalmic nerve.l",
         "name": "Ophthalmic nerve",
         "side": "left",
@@ -1964,6 +2074,7 @@
         "faces": 406
       },
       {
+        "study": "eye",
         "source": "Ophthalmic nerve.r",
         "name": "Ophthalmic nerve",
         "side": "right",
@@ -1972,6 +2083,7 @@
         "faces": 406
       },
       {
+        "study": "eye",
         "source": "Optic chiasm.l",
         "name": "Optic chiasm",
         "side": "left",
@@ -1980,6 +2092,7 @@
         "faces": 310
       },
       {
+        "study": "eye",
         "source": "Optic chiasm.r",
         "name": "Optic chiasm",
         "side": "right",
@@ -1988,6 +2101,7 @@
         "faces": 310
       },
       {
+        "study": "eye",
         "source": "Optic nerve (II).l",
         "name": "Optic nerve (II)",
         "side": "left",
@@ -1996,6 +2110,7 @@
         "faces": 300
       },
       {
+        "study": "eye",
         "source": "Optic nerve (II).r",
         "name": "Optic nerve (II)",
         "side": "right",
@@ -2004,6 +2119,7 @@
         "faces": 300
       },
       {
+        "study": "eye",
         "source": "Optic tract.l",
         "name": "Optic tract",
         "side": "left",
@@ -2012,6 +2128,7 @@
         "faces": 816
       },
       {
+        "study": "eye",
         "source": "Optic tract.r",
         "name": "Optic tract",
         "side": "right",
@@ -2212,6 +2329,7 @@
         "faces": 415
       },
       {
+        "study": "ear",
         "source": "Posterior cochlear nucleus.l",
         "name": "Posterior cochlear nucleus",
         "side": "left",
@@ -2220,6 +2338,7 @@
         "faces": 960
       },
       {
+        "study": "ear",
         "source": "Posterior cochlear nucleus.r",
         "name": "Posterior cochlear nucleus",
         "side": "right",
@@ -2860,6 +2979,7 @@
         "faces": 408
       },
       {
+        "study": "eye",
         "source": "Trochlear nerve (IV).l",
         "name": "Trochlear nerve (IV)",
         "side": "left",
@@ -2868,6 +2988,7 @@
         "faces": 636
       },
       {
+        "study": "eye",
         "source": "Trochlear nerve (IV).r",
         "name": "Trochlear nerve (IV)",
         "side": "right",
@@ -2884,6 +3005,7 @@
         "faces": 412
       },
       {
+        "study": "ear",
         "source": "Tympanic membrane.l",
         "name": "Tympanic membrane",
         "side": "left",
@@ -2892,6 +3014,7 @@
         "faces": 4996
       },
       {
+        "study": "ear",
         "source": "Tympanic membrane.r",
         "name": "Tympanic membrane",
         "side": "right",
@@ -2908,6 +3031,7 @@
         "faces": 760
       },
       {
+        "study": "ear",
         "source": "Vestibular nerve.l",
         "name": "Vestibular nerve",
         "side": "left",
@@ -2916,6 +3040,7 @@
         "faces": 860
       },
       {
+        "study": "ear",
         "source": "Vestibular nerve.r",
         "name": "Vestibular nerve",
         "side": "right",
@@ -2924,6 +3049,7 @@
         "faces": 860
       },
       {
+        "study": "ear",
         "source": "Vestibular nuclei.l",
         "name": "Vestibular nuclei",
         "side": "left",
@@ -2932,6 +3058,7 @@
         "faces": 548
       },
       {
+        "study": "ear",
         "source": "Vestibular nuclei.r",
         "name": "Vestibular nuclei",
         "side": "right",
@@ -2940,6 +3067,7 @@
         "faces": 548
       },
       {
+        "study": "ear",
         "source": "Vestibule.l",
         "name": "Vestibule",
         "side": "left",
@@ -2948,6 +3076,7 @@
         "faces": 7958
       },
       {
+        "study": "ear",
         "source": "Vestibule.r",
         "name": "Vestibule",
         "side": "right",
@@ -2956,6 +3085,7 @@
         "faces": 7958
       },
       {
+        "study": "ear",
         "source": "Vestibulocochlear nerve (VIII).l",
         "name": "Vestibulocochlear nerve (VIII)",
         "side": "left",
@@ -2964,6 +3094,7 @@
         "faces": 312
       },
       {
+        "study": "ear",
         "source": "Vestibulocochlear nerve (VIII).r",
         "name": "Vestibulocochlear nerve (VIII)",
         "side": "right",
@@ -3004,6 +3135,7 @@
         "faces": 1099
       },
       {
+        "study": "ear",
         "source": "Facial nerve (VII).l",
         "name": "Facial nerve (VII)",
         "side": "left",
@@ -3012,6 +3144,7 @@
         "faces": 1628
       },
       {
+        "study": "ear",
         "source": "Facial nerve (VII).r",
         "name": "Facial nerve (VII)",
         "side": "right",
@@ -3218,6 +3351,380 @@
         "layer": "veins",
         "vertices": 198,
         "faces": 336
+      },
+      {
+        "study": "ear",
+        "finish": "tube",
+        "sourceLayer": "nerves",
+        "source": "Auditory tube.l",
+        "name": "Auditory tube",
+        "side": "left",
+        "layer": "middleEar",
+        "vertices": 347,
+        "faces": 644
+      },
+      {
+        "study": "ear",
+        "finish": "tube",
+        "sourceLayer": "nerves",
+        "source": "Auditory tube.r",
+        "name": "Auditory tube",
+        "side": "right",
+        "layer": "middleEar",
+        "vertices": 347,
+        "faces": 644
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Central retinal artery.l",
+        "name": "Central retinal artery",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 7573,
+        "faces": 12095
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Central retinal artery.r",
+        "name": "Central retinal artery",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 7573,
+        "faces": 12095
+      },
+      {
+        "study": "ear",
+        "finish": "branch",
+        "sourceLayer": "nerves",
+        "source": "Chorda tympani.l",
+        "name": "Chorda tympani",
+        "side": "left",
+        "layer": "middleEar",
+        "vertices": 187,
+        "faces": 300
+      },
+      {
+        "study": "ear",
+        "finish": "branch",
+        "sourceLayer": "nerves",
+        "source": "Chorda tympani.r",
+        "name": "Chorda tympani",
+        "side": "right",
+        "layer": "middleEar",
+        "vertices": 187,
+        "faces": 300
+      },
+      {
+        "study": "eye",
+        "finish": "cornea",
+        "sourceLayer": "nerves",
+        "source": "Cornea.l",
+        "name": "Cornea",
+        "side": "left",
+        "layer": "globe",
+        "vertices": 605,
+        "faces": 940
+      },
+      {
+        "study": "eye",
+        "finish": "cornea",
+        "sourceLayer": "nerves",
+        "source": "Cornea.r",
+        "name": "Cornea",
+        "side": "right",
+        "layer": "globe",
+        "vertices": 605,
+        "faces": 940
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Incus.l",
+        "name": "Incus",
+        "side": "left",
+        "layer": "middleEar",
+        "vertices": 2000,
+        "faces": 3996
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Incus.r",
+        "name": "Incus",
+        "side": "right",
+        "layer": "middleEar",
+        "vertices": 2000,
+        "faces": 3996
+      },
+      {
+        "study": "eye",
+        "finish": "venous",
+        "sourceLayer": "veins",
+        "source": "Inferior ophthalmic vein.l",
+        "name": "Inferior ophthalmic vein",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "study": "eye",
+        "finish": "venous",
+        "sourceLayer": "veins",
+        "source": "Inferior ophthalmic vein.r",
+        "name": "Inferior ophthalmic vein",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "study": "eye",
+        "finish": "iris",
+        "sourceLayer": "nerves",
+        "source": "Iris.l",
+        "name": "Iris",
+        "side": "left",
+        "layer": "optics",
+        "vertices": 656,
+        "faces": 1136
+      },
+      {
+        "study": "eye",
+        "finish": "iris",
+        "sourceLayer": "nerves",
+        "source": "Iris.r",
+        "name": "Iris",
+        "side": "right",
+        "layer": "optics",
+        "vertices": 656,
+        "faces": 1136
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Lacrimal artery.l",
+        "name": "Lacrimal artery",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 432,
+        "faces": 720
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Lacrimal artery.r",
+        "name": "Lacrimal artery",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 432,
+        "faces": 720
+      },
+      {
+        "study": "eye",
+        "finish": "gland",
+        "sourceLayer": "nerves",
+        "source": "Lacrimal gland.l",
+        "name": "Lacrimal gland",
+        "side": "left",
+        "layer": "optics",
+        "vertices": 318,
+        "faces": 632
+      },
+      {
+        "study": "eye",
+        "finish": "gland",
+        "sourceLayer": "nerves",
+        "source": "Lacrimal gland.r",
+        "name": "Lacrimal gland",
+        "side": "right",
+        "layer": "optics",
+        "vertices": 318,
+        "faces": 632
+      },
+      {
+        "study": "eye",
+        "finish": "lens",
+        "sourceLayer": "nerves",
+        "source": "Lens.l",
+        "name": "Lens",
+        "side": "left",
+        "layer": "optics",
+        "vertices": 281,
+        "faces": 558
+      },
+      {
+        "study": "eye",
+        "finish": "lens",
+        "sourceLayer": "nerves",
+        "source": "Lens.r",
+        "name": "Lens",
+        "side": "right",
+        "layer": "optics",
+        "vertices": 281,
+        "faces": 558
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Long posterior ciliary arteries.l",
+        "name": "Long posterior ciliary arteries",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 432,
+        "faces": 720
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Long posterior ciliary arteries.r",
+        "name": "Long posterior ciliary arteries",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 432,
+        "faces": 720
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Malleus.l",
+        "name": "Malleus",
+        "side": "left",
+        "layer": "middleEar",
+        "vertices": 2000,
+        "faces": 3996
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Malleus.r",
+        "name": "Malleus",
+        "side": "right",
+        "layer": "middleEar",
+        "vertices": 2000,
+        "faces": 3996
+      },
+      {
+        "study": "eye",
+        "finish": "retina",
+        "sourceLayer": "nerves",
+        "source": "Retina.l",
+        "name": "Retina",
+        "side": "left",
+        "layer": "retina",
+        "vertices": 1212,
+        "faces": 2206
+      },
+      {
+        "study": "eye",
+        "finish": "retina",
+        "sourceLayer": "nerves",
+        "source": "Retina.r",
+        "name": "Retina",
+        "side": "right",
+        "layer": "retina",
+        "vertices": 1212,
+        "faces": 2206
+      },
+      {
+        "study": "eye",
+        "finish": "sclera",
+        "sourceLayer": "nerves",
+        "source": "Sclera.l",
+        "name": "Sclera",
+        "side": "left",
+        "layer": "globe",
+        "vertices": 882,
+        "faces": 1590
+      },
+      {
+        "study": "eye",
+        "finish": "sclera",
+        "sourceLayer": "nerves",
+        "source": "Sclera.r",
+        "name": "Sclera",
+        "side": "right",
+        "layer": "globe",
+        "vertices": 882,
+        "faces": 1590
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Short posterior ciliary arteries.l",
+        "name": "Short posterior ciliary arteries",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 261,
+        "faces": 432
+      },
+      {
+        "study": "eye",
+        "finish": "arterial",
+        "sourceLayer": "arteries",
+        "source": "Short posterior ciliary arteries.r",
+        "name": "Short posterior ciliary arteries",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 261,
+        "faces": 432
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Stapes.l",
+        "name": "Stapes",
+        "side": "left",
+        "layer": "middleEar",
+        "vertices": 1000,
+        "faces": 2000
+      },
+      {
+        "study": "ear",
+        "finish": "ossicle",
+        "sourceLayer": "bones",
+        "source": "Stapes.r",
+        "name": "Stapes",
+        "side": "right",
+        "layer": "middleEar",
+        "vertices": 1000,
+        "faces": 2000
+      },
+      {
+        "study": "eye",
+        "finish": "venous",
+        "sourceLayer": "veins",
+        "source": "Superior ophthalmic vein.l",
+        "name": "Superior ophthalmic vein",
+        "side": "left",
+        "layer": "orbital",
+        "vertices": 117,
+        "faces": 192
+      },
+      {
+        "study": "eye",
+        "finish": "venous",
+        "sourceLayer": "veins",
+        "source": "Superior ophthalmic vein.r",
+        "name": "Superior ophthalmic vein",
+        "side": "right",
+        "layer": "orbital",
+        "vertices": 117,
+        "faces": 192
       }
     ]
   },
@@ -4821,14 +5328,6 @@
   },
   "cell": {
     "id": "614651270",
-    "frame": "Separate local SWC XYZ coordinates for each specimen. No placement across cells, H01, or the reference brain.",
-    "units": "µm by SWC convention",
-    "species": "human",
-    "n": 1,
-    "scope": "One reconstruction from the Allen Institute collection. A traced endpoint may be a cut branch. Synaptic identity and connectivity are unknown.",
-    "shape": "MODELED",
-    "license": "Allen Institute Software License · BSD-2-Clause plus noncommercial redistribution restriction",
-    "url": "https://github.com/AllenInstitute/Human_all_active_models_EAP/tree/750e7840cc1a9eb32492c924e79609a85a893b8a",
     "sample": {
       "id": "614651270",
       "layer": "L3",
@@ -4852,9 +5351,484 @@
       "terminals": 209,
       "tracedMicrometers": 36178.484
     },
+    "file": "cell/model.bin",
     "axonEnds": 181,
     "dendriteEnds": 28,
-    "uncertainty": "No position errors supplied. Sampled arbors may be incomplete. The layer and e/i annotations come from the model table. Cell classification uses dendrite morphology, without direct transmitter measurements."
+    "apicalEnds": 0,
+    "fragmentEnds": 0,
+    "firstFragmentEnd": null,
+    "frame": "Separate local SWC XYZ coordinates for each specimen. No placement across cells, H01, or the reference brain.",
+    "units": "µm by SWC convention",
+    "species": "human",
+    "n": 1,
+    "scope": "One Allen Institute reconstruction per view. The 14 specimens have separate coordinates. The number of independent donors is unknown. Endpoints may be cut branches. Synaptic identity and connectivity are unknown.",
+    "shape": "MODELED",
+    "license": "Allen Institute Software License · BSD-2-Clause plus noncommercial redistribution restriction",
+    "url": "https://github.com/AllenInstitute/Human_all_active_models_EAP/tree/750e7840cc1a9eb32492c924e79609a85a893b8a",
+    "version": "750e7840cc1a9eb32492c924e79609a85a893b8a",
+    "accessed": "2026-12-28",
+    "uncertainty": "No position errors supplied. Sampled arbors may be incomplete. The layer and e/i annotations come from the model table. Cell classification uses dendrite morphology, without direct transmitter measurements.",
+    "catalog": [
+      {
+        "id": "541563728",
+        "sample": {
+          "id": "541563728",
+          "layer": "L2",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/541563728.swc",
+          "sha256": "956784deb7062d7067d19537c45bb93c35aace56fe41e0152b487b62abfa7ea9",
+          "bytes": 474221
+        },
+        "receipt": {
+          "bytes": 150259,
+          "counts": {
+            "1": 1,
+            "2": 3780,
+            "3": 2624,
+            "4": 4245
+          },
+          "decodedSha256": "c4d5d27c789e85d476844653a5c38e79536b4b48ead3990470392bb9eb1208ee",
+          "forks": 89,
+          "roots": 5,
+          "samples": 10650,
+          "sha256": "12e7686cbcd9c32816b22bcfca3388799b91f44e4112b96c6a12427eda545e6c",
+          "terminals": 104,
+          "tracedMicrometers": 12413.216
+        },
+        "file": "cell/541563728.bin",
+        "axonEnds": 56,
+        "dendriteEnds": 48,
+        "apicalEnds": 26,
+        "fragmentEnds": 12,
+        "firstFragmentEnd": 10298
+      },
+      {
+        "id": "571500474",
+        "sample": {
+          "id": "571500474",
+          "layer": "L2",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/571500474.swc",
+          "sha256": "20bbd9b78ae5190c468bccd746500e8c6f223114996da49b05fb3120899fa084",
+          "bytes": 245428
+        },
+        "receipt": {
+          "bytes": 80469,
+          "counts": {
+            "1": 1,
+            "2": 943,
+            "3": 2135,
+            "4": 2497
+          },
+          "decodedSha256": "f5493aa879341d821e73e9272d0694d7cddb955b366d3ab974faf8f38c0d2e6b",
+          "forks": 42,
+          "roots": 1,
+          "samples": 5576,
+          "sha256": "5e92e4c4576707185992e993204331d18660b976261adf7257e7701e00f66e28",
+          "terminals": 48,
+          "tracedMicrometers": 6466.583
+        },
+        "file": "cell/571500474.bin",
+        "axonEnds": 10,
+        "dendriteEnds": 38,
+        "apicalEnds": 16,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "571654895",
+        "sample": {
+          "id": "571654895",
+          "layer": "L2",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/571654895.swc",
+          "sha256": "7ebb04f256f67f1ff9952fbb38889bfea481a59dd6cb2f0d70a41d3dd138d90a",
+          "bytes": 843738
+        },
+        "receipt": {
+          "bytes": 245130,
+          "counts": {
+            "1": 1,
+            "2": 13499,
+            "3": 2368,
+            "4": 2721
+          },
+          "decodedSha256": "48f07cd56e9695c24bfb2daae752b725224f73ef58daa10cd9ab2ee31015f3f3",
+          "forks": 105,
+          "roots": 1,
+          "samples": 18589,
+          "sha256": "1c3558e88babef730fc68d09ad1feca93efdf7d25546b4d8a43afcd83d768e8b",
+          "terminals": 112,
+          "tracedMicrometers": 21519.366
+        },
+        "file": "cell/571654895.bin",
+        "axonEnds": 73,
+        "dendriteEnds": 39,
+        "apicalEnds": 21,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "508378649",
+        "sample": {
+          "id": "508378649",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/508378649.swc",
+          "sha256": "749f22c3ceba4501268c5d2c0a69a45348be313d29bf4591daf1adb20839a61c",
+          "bytes": 692487
+        },
+        "receipt": {
+          "bytes": 195091,
+          "counts": {
+            "1": 1,
+            "2": 9345,
+            "3": 3103,
+            "4": 2819
+          },
+          "decodedSha256": "1002a0d38c5c907bc0a148c2230670120d5450aa6e16dfae077058bff57aabbb",
+          "forks": 121,
+          "roots": 1,
+          "samples": 15268,
+          "sha256": "4dc732bed571a26fd804e5cf5fdd4dcc6ec013bd7a3d472f60666600fc530bb1",
+          "terminals": 128,
+          "tracedMicrometers": 17650.329
+        },
+        "file": "cell/508378649.bin",
+        "axonEnds": 75,
+        "dendriteEnds": 53,
+        "apicalEnds": 24,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "508417989",
+        "sample": {
+          "id": "508417989",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/508417989.swc",
+          "sha256": "1b7783bcba78841626c337e29b029ddb7cb2ceb9a8a8bfd1acf4f0bf76235f0e",
+          "bytes": 347608
+        },
+        "receipt": {
+          "bytes": 115658,
+          "counts": {
+            "1": 1,
+            "2": 78,
+            "3": 2518,
+            "4": 5242
+          },
+          "decodedSha256": "e5cbf6dbbb87810ba4dcf14892e160193482245ebf99b4b5384daadbddaa167d",
+          "forks": 74,
+          "roots": 1,
+          "samples": 7839,
+          "sha256": "d6c0a8696be3bda6e1164e29c9f4453e7cc7657b44a2e3df9c58bf6a82137334",
+          "terminals": 84,
+          "tracedMicrometers": 9220.35
+        },
+        "file": "cell/508417989.bin",
+        "axonEnds": 1,
+        "dendriteEnds": 83,
+        "apicalEnds": 41,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "526734407",
+        "sample": {
+          "id": "526734407",
+          "layer": "L3",
+          "type": "i",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/526734407.swc",
+          "sha256": "3f9b124e10ade2929125833705fc47d04202f836e35971a1da09a0703e05589b",
+          "bytes": 1185640
+        },
+        "receipt": {
+          "bytes": 333679,
+          "counts": {
+            "1": 1,
+            "2": 21211,
+            "3": 4694
+          },
+          "decodedSha256": "fbb887ae24bc10332742689d02a2989346ca63a1cc3b97cd631a05b2b7e732d7",
+          "forks": 187,
+          "roots": 3,
+          "samples": 25906,
+          "sha256": "9299a6e905dba366df16643232734c250fdeda10f98f9c50c6e8fb8cb18b1da4",
+          "terminals": 199,
+          "tracedMicrometers": 31119.131
+        },
+        "file": "cell/526734407.bin",
+        "axonEnds": 175,
+        "dendriteEnds": 24,
+        "apicalEnds": 0,
+        "fragmentEnds": 2,
+        "firstFragmentEnd": 25781
+      },
+      {
+        "id": "528038990",
+        "sample": {
+          "id": "528038990",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/528038990.swc",
+          "sha256": "e75a18bc95667a80d499ed39287f6885c1f397ad99014edd1cec5972c8cd0180",
+          "bytes": 536188
+        },
+        "receipt": {
+          "bytes": 167574,
+          "counts": {
+            "1": 1,
+            "2": 3042,
+            "3": 5006,
+            "4": 3779
+          },
+          "decodedSha256": "a179a00b47754bc59933693fb5cbe40e58822db5da4d292eefeada45cfacbd6c",
+          "forks": 76,
+          "roots": 1,
+          "samples": 11828,
+          "sha256": "8f67d2ccb25ca67c220ef934860fd0deeab328431d1f268790c2a8fdcbe76bca",
+          "terminals": 83,
+          "tracedMicrometers": 14572.723
+        },
+        "file": "cell/528038990.bin",
+        "axonEnds": 15,
+        "dendriteEnds": 68,
+        "apicalEnds": 27,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "529878215",
+        "sample": {
+          "id": "529878215",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/529878215.swc",
+          "sha256": "8ace1108814a61e66072112f316c6f2598d3eb3c273d95d52c55875864a9e69f",
+          "bytes": 577211
+        },
+        "receipt": {
+          "bytes": 180592,
+          "counts": {
+            "1": 1,
+            "2": 4381,
+            "3": 3141,
+            "4": 5355
+          },
+          "decodedSha256": "ba633b33e7943b290384b788813290e3d4a6f8a52aca49ec2a401e6f869b015c",
+          "forks": 90,
+          "roots": 1,
+          "samples": 12878,
+          "sha256": "2b166fa8ad2fd09f08865e8feef2e0d0e88a4c3d9d092afb876cdd70bfa80216",
+          "terminals": 97,
+          "tracedMicrometers": 15084.26
+        },
+        "file": "cell/529878215.bin",
+        "axonEnds": 34,
+        "dendriteEnds": 63,
+        "apicalEnds": 33,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "531520637",
+        "sample": {
+          "id": "531520637",
+          "layer": "L3",
+          "type": "i",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/531520637.swc",
+          "sha256": "b54ab1e42cc0e078e061997e8f575f0ffb5723d98a200459a90ec9f059fc1192",
+          "bytes": 1061486
+        },
+        "receipt": {
+          "bytes": 299055,
+          "counts": {
+            "1": 1,
+            "2": 19455,
+            "3": 3716
+          },
+          "decodedSha256": "50c8174e4e8bdd3b4f419d358b017988cfccd357f567d843b1e701bed1691e76",
+          "forks": 149,
+          "roots": 2,
+          "samples": 23172,
+          "sha256": "ba84f17d8f16bfa9c7de5d4e0f666629615f7a01e0060fad749a9f24ff1598f9",
+          "terminals": 153,
+          "tracedMicrometers": 27796.807
+        },
+        "file": "cell/531520637.bin",
+        "axonEnds": 132,
+        "dendriteEnds": 21,
+        "apicalEnds": 0,
+        "fragmentEnds": 3,
+        "firstFragmentEnd": 22959
+      },
+      {
+        "id": "531526539",
+        "sample": {
+          "id": "531526539",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/531526539.swc",
+          "sha256": "7187b5d8eb706aeab999c5a108220274e91e485a86b39328dfb8e32636ad8f93",
+          "bytes": 595681
+        },
+        "receipt": {
+          "bytes": 175131,
+          "counts": {
+            "1": 1,
+            "2": 7460,
+            "3": 1611,
+            "4": 4196
+          },
+          "decodedSha256": "cf01a201f741f5a0975099f4a8d5f4fd2858d8c7d609c99cb8c8351f9f7c40d5",
+          "forks": 119,
+          "roots": 1,
+          "samples": 13268,
+          "sha256": "277fbbd3e9c38df3ab52c41ed29e28a3544d2707a0f28cb842cb6cdaee0ea30e",
+          "terminals": 125,
+          "tracedMicrometers": 15618.419
+        },
+        "file": "cell/531526539.bin",
+        "axonEnds": 78,
+        "dendriteEnds": 47,
+        "apicalEnds": 30,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "548457754",
+        "sample": {
+          "id": "548457754",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/548457754.swc",
+          "sha256": "e81dd1cf10155c8929a41ab2ea9d4ecabbb6aa5624fb6a9e1899742bcee557f3",
+          "bytes": 1205691
+        },
+        "receipt": {
+          "bytes": 354532,
+          "counts": {
+            "1": 1,
+            "2": 14260,
+            "3": 5515,
+            "4": 6430
+          },
+          "decodedSha256": "2b93c004957bd54c3e9225628c01b7d085859b12ce803a98f97de15606855266",
+          "forks": 140,
+          "roots": 1,
+          "samples": 26206,
+          "sha256": "6035e77e766df2b4a76d0c9613752455683516619b731c5129fa0e4a72a9db53",
+          "terminals": 149,
+          "tracedMicrometers": 30886.566
+        },
+        "file": "cell/548457754.bin",
+        "axonEnds": 70,
+        "dendriteEnds": 79,
+        "apicalEnds": 43,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "569844159",
+        "sample": {
+          "id": "569844159",
+          "layer": "L3",
+          "type": "e",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/569844159.swc",
+          "sha256": "6c0ecef63edd3604d35d4ad8c617904462129c83d2568d70fd670c4e4e14e7fd",
+          "bytes": 224917
+        },
+        "receipt": {
+          "bytes": 75591,
+          "counts": {
+            "1": 1,
+            "2": 491,
+            "3": 1568,
+            "4": 3047
+          },
+          "decodedSha256": "1311b30b76e8a24b217a67fe2bc0164a73233cdce1d47d8d03043f0611d54de3",
+          "forks": 26,
+          "roots": 1,
+          "samples": 5107,
+          "sha256": "30ba72b5399947a9b364b486c0ca2b7d9bf85134e59f37407e3a0be865941c6b",
+          "terminals": 34,
+          "tracedMicrometers": 6043.92
+        },
+        "file": "cell/569844159.bin",
+        "axonEnds": 1,
+        "dendriteEnds": 33,
+        "apicalEnds": 20,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "601927090",
+        "sample": {
+          "id": "601927090",
+          "layer": "L3",
+          "type": "i",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/601927090.swc",
+          "sha256": "1ca6b56ee3f7b6753620b4a4efcd5de21eeabbc122270f61393fe64eb72c0e33",
+          "bytes": 64562
+        },
+        "receipt": {
+          "bytes": 21112,
+          "counts": {
+            "1": 1,
+            "2": 488,
+            "3": 1008
+          },
+          "decodedSha256": "ce258f35f7bbca385e4ab6edcc1eac2b31e0c71c186757acc617c39e6a261861",
+          "forks": 17,
+          "roots": 1,
+          "samples": 1497,
+          "sha256": "b1c5ac3be27d6adfdcc1f707afd4a853bba82b656d20c065c83399a4b1e651a8",
+          "terminals": 18,
+          "tracedMicrometers": 1679.307
+        },
+        "file": "cell/601927090.bin",
+        "axonEnds": 3,
+        "dendriteEnds": 15,
+        "apicalEnds": 0,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      },
+      {
+        "id": "614651270",
+        "sample": {
+          "id": "614651270",
+          "layer": "L3",
+          "type": "i",
+          "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/614651270.swc",
+          "sha256": "dde02eca91ec003b2c77b119c8b74231110abddbb215fe3701b95064f5ad7e91",
+          "bytes": 1411505
+        },
+        "receipt": {
+          "bytes": 375425,
+          "counts": {
+            "1": 1,
+            "2": 24064,
+            "3": 6220
+          },
+          "decodedSha256": "e7f6feb3966267c594424da0635431614f84cf63c1d083efaf0605ce5bfe69b1",
+          "forks": 205,
+          "roots": 1,
+          "samples": 30285,
+          "sha256": "345d295c5b2460024a7dbb19c74eb5d5c9b9a7c5b1b91f1560ca04e145597749",
+          "terminals": 209,
+          "tracedMicrometers": 36178.484
+        },
+        "file": "cell/model.bin",
+        "axonEnds": 181,
+        "dendriteEnds": 28,
+        "apicalEnds": 0,
+        "fragmentEnds": 0,
+        "firstFragmentEnd": null
+      }
+    ],
+    "projections": "XY in local SWC axes, y up. Each view is independently fitted with a fixed-width stroke. Rows are in catalog order."
   },
   "h01": {
     "frame": "H01 C3 20210601 · one sample from one patient, human temporal cortex",
@@ -4916,6 +5890,43 @@
     "sourceHash": "fca539e4bb169e97d6c7473653455ff00d466f66c8d1b6c9cff003b8262dce91",
     "source": "https://h01-release.storage.googleapis.com/data.html"
   },
+  "surface": {
+    "species": "human",
+    "n": 1,
+    "flag": "MODELED",
+    "license": "CC0 1.0",
+    "name": "Display surface from the 7 T label mask",
+    "frame": "0.4 mm MRI label lattice",
+    "originIndex": [
+      171,
+      220,
+      183.5
+    ],
+    "axes": [
+      "x",
+      "z",
+      "-y"
+    ],
+    "units": "mm",
+    "method": "Binary non-background occupancy, Gaussian sigma 0.95 voxels, 0.50 isovalue, quadric display reduction. Normals and stylized cavity shading from occupancy. Per-vertex nearest labeled voxel. No anatomical accuracy estimate.",
+    "sourceMaskSha256": "442a61dba3562672b59e4675577549191d943c3379cfb6e90ec0495cacb3c9ef",
+    "decodedSha256": "033bf3133f99dff6e811185fde4492ce2e5a73d387eef661ab71e570ec72ce9c",
+    "sourceFaces": 3597684,
+    "vertices": 154587,
+    "triangles": 309999,
+    "labels": 169,
+    "packingErrorMM": 0.002679973367395908,
+    "labelSnapMM": {
+      "mean": 0.26845855973156846,
+      "p95": 0.40625,
+      "max": 0.6063546945682865
+    },
+    "versions": {
+      "vtk": "9.3.1",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
   "files": {
     "anatomy/CC-BY-SA-4.0.txt": {
       "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
@@ -4926,8 +5937,60 @@
       "bytes": 17258
     },
     "anatomy/mesh.bin": {
-      "sha256": "c0e7032f0cb7dc7a215f975a29c0b4d83b19ea142e82b9368732ebf8d30fd21c",
-      "bytes": 3442147
+      "sha256": "240e60b63aa7063c09d3040750a1f0123c74b6c921c46570e745cb27b5927e9d",
+      "bytes": 3956936
+    },
+    "cell/508378649.bin": {
+      "sha256": "4dc732bed571a26fd804e5cf5fdd4dcc6ec013bd7a3d472f60666600fc530bb1",
+      "bytes": 195091
+    },
+    "cell/508417989.bin": {
+      "sha256": "d6c0a8696be3bda6e1164e29c9f4453e7cc7657b44a2e3df9c58bf6a82137334",
+      "bytes": 115658
+    },
+    "cell/526734407.bin": {
+      "sha256": "9299a6e905dba366df16643232734c250fdeda10f98f9c50c6e8fb8cb18b1da4",
+      "bytes": 333679
+    },
+    "cell/528038990.bin": {
+      "sha256": "8f67d2ccb25ca67c220ef934860fd0deeab328431d1f268790c2a8fdcbe76bca",
+      "bytes": 167574
+    },
+    "cell/529878215.bin": {
+      "sha256": "2b166fa8ad2fd09f08865e8feef2e0d0e88a4c3d9d092afb876cdd70bfa80216",
+      "bytes": 180592
+    },
+    "cell/531520637.bin": {
+      "sha256": "ba84f17d8f16bfa9c7de5d4e0f666629615f7a01e0060fad749a9f24ff1598f9",
+      "bytes": 299055
+    },
+    "cell/531526539.bin": {
+      "sha256": "277fbbd3e9c38df3ab52c41ed29e28a3544d2707a0f28cb842cb6cdaee0ea30e",
+      "bytes": 175131
+    },
+    "cell/541563728.bin": {
+      "sha256": "12e7686cbcd9c32816b22bcfca3388799b91f44e4112b96c6a12427eda545e6c",
+      "bytes": 150259
+    },
+    "cell/548457754.bin": {
+      "sha256": "6035e77e766df2b4a76d0c9613752455683516619b731c5129fa0e4a72a9db53",
+      "bytes": 354532
+    },
+    "cell/569844159.bin": {
+      "sha256": "30ba72b5399947a9b364b486c0ca2b7d9bf85134e59f37407e3a0be865941c6b",
+      "bytes": 75591
+    },
+    "cell/571500474.bin": {
+      "sha256": "5e92e4c4576707185992e993204331d18660b976261adf7257e7701e00f66e28",
+      "bytes": 80469
+    },
+    "cell/571654895.bin": {
+      "sha256": "1c3558e88babef730fc68d09ad1feca93efdf7d25546b4d8a43afcd83d768e8b",
+      "bytes": 245130
+    },
+    "cell/601927090.bin": {
+      "sha256": "b1c5ac3be27d6adfdcc1f707afd4a853bba82b656d20c065c83399a4b1e651a8",
+      "bytes": 21112
     },
     "cell/LICENSE-Allen.txt": {
       "sha256": "46ec619c193e5ee1b0f39d71c8729e0ead2f64a1ce54cad99c28e325a45c38c3",
@@ -4936,6 +5999,10 @@
     "cell/model.bin": {
       "sha256": "345d295c5b2460024a7dbb19c74eb5d5c9b9a7c5b1b91f1560ca04e145597749",
       "bytes": 375425
+    },
+    "cell/projections.png": {
+      "sha256": "08bba5043c544367db4c4dc34e30a1978d1f652c26807495aac17b79110ce858",
+      "bytes": 321285
     },
     "h01/NOTICE.md": {
       "sha256": "2f35ec0c49b7f16b1def392e406a3e314b6b667a6bf142dfef2ab39467eec4ea",
@@ -5000,43 +6067,6 @@
     "mri/surface.bin": {
       "sha256": "2ee8df19e898e9e2a069fbc6311dd584eea5b5430393586fe4163476d2650771",
       "bytes": 3508619
-    }
-  },
-  "surface": {
-    "species": "human",
-    "n": 1,
-    "flag": "MODELED",
-    "license": "CC0 1.0",
-    "name": "Display surface from the 7 T label mask",
-    "frame": "0.4 mm MRI label lattice",
-    "originIndex": [
-      171,
-      220,
-      183.5
-    ],
-    "axes": [
-      "x",
-      "z",
-      "-y"
-    ],
-    "units": "mm",
-    "method": "Binary non-background occupancy, Gaussian sigma 0.95 voxels, 0.50 isovalue, quadric display reduction. Normals and stylized cavity shading from occupancy. Per-vertex nearest labeled voxel. No anatomical accuracy estimate.",
-    "sourceMaskSha256": "442a61dba3562672b59e4675577549191d943c3379cfb6e90ec0495cacb3c9ef",
-    "decodedSha256": "033bf3133f99dff6e811185fde4492ce2e5a73d387eef661ab71e570ec72ce9c",
-    "sourceFaces": 3597684,
-    "vertices": 154587,
-    "triangles": 309999,
-    "labels": 169,
-    "packingErrorMM": 0.002679973367395908,
-    "labelSnapMM": {
-      "mean": 0.26845855973156846,
-      "p95": 0.40625,
-      "max": 0.6063546945682865
-    },
-    "versions": {
-      "vtk": "9.3.1",
-      "numpy": "2.3.5",
-      "scipy": "1.17.0"
     }
   }
 }

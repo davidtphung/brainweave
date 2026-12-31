@@ -1,9 +1,9 @@
-from quality import audit
 """Runner-local public EEG replay. Only aggregate scores leave the runner."""
+from quality import audit
 import hashlib, json, struct, subprocess, datetime, os, io, zipfile, statistics
 
 def fetch(url):
-    return subprocess.check_output(['curl','-fsSL','--proto','=https','--max-time','25','--max-filesize','5000000',url])
+    return subprocess.check_output(['curl','-fsSL','--proto','=https','--max-time','15','--max-filesize','5000000',url])
 
 def edf(data):
     n=int(data[252:256])
@@ -23,6 +23,18 @@ def evaluate(x, fixed=None):
     w=fixed or min([1,2,4,8,16],key=lambda w:err(16,m,w))
     return dict(samples=len(x),width=w,baseline=err(m,len(x),1),mae=err(m,len(x),w))
 
+def transfer(cohort):
+    """Freeze validation settings on S001–010 only. Leave one out on development."""
+    widths = (1, 2, 4, 8, 16)
+    dev = {name: {w: evaluate(series,w)['mae'] for w in widths}
+           for name,series in cohort.items() if name <= 'S010'}
+    for name,series in cohort.items():
+        others = [loss for subject,loss in dev.items() if subject != name]
+        if others:
+            width = min(widths, key=lambda w: sum(loss[w] for loss in others))
+            yield name, evaluate(series,width)
+
+
 def probe():
     out=dict(run=os.environ['GITHUB_RUN_ID'],revision=os.environ['GITHUB_SHA'],records=[],errors=[],routes={})
     for path in ['/','/signal.html','/monitor/']:
@@ -38,8 +50,8 @@ def probe():
         out['records'].append(dict(id=name,sha256=hashlib.sha256(data).hexdigest(),**evaluate(series)))
     try:
         assert b'Open Data Commons Attribution License' in fetch('https://physionet.org/content/eegmmidb/1.0.0/')
-        cohort=[]
-        for num in range(1,11):
+        cohort={}
+        for num in range(1,21):
             name=f'S{num:03}'
             try:
                 data=fetch(f'https://physionet.org/files/eegmmidb/1.0.0/{name}/{name}R01.edf')
@@ -48,16 +60,16 @@ def probe():
             except Exception as e:
                 out['errors'].append(name+' '+type(e).__name__)
                 continue
-            cohort.append(series)
+            cohort[name]=series
             record(name,data,series)
-            out['records'][-1]['quality']=qc
-        if len(cohort)<2:
-            raise ValueError("Insufficient participants")
-        # Participant-level transfer. Select only on the other recordings.
-        for i,series in enumerate(cohort):
-            train=[s for j,s in enumerate(cohort) if i!=j]
-            w=min((1,2,4,8,16), key=lambda k:sum(evaluate(s,k)['mae'] for s in train))
-            out['records'][i]['transfer']=evaluate(series,w)
+            out['records'][-1].update(
+                quality=qc, cohort='development' if num <= 10 else 'validation')
+        scores = dict(transfer(cohort))
+        for item in out['records']:
+            if item['id'] in scores:
+                item['transfer'] = scores[item['id']]
+        if len(scores) != len(cohort) or not cohort:
+            out['errors'].append('Insufficient development EEG for transfer')
     except Exception as e:
         out['errors'].append('PhysioNet '+type(e).__name__)
     try:
@@ -71,7 +83,7 @@ def probe():
     except Exception as e:
         out['errors'].append('UCI '+type(e).__name__)
     out['utc']=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
-    print('::notice::'+json.dumps(out))
+    print('::notice::'+json.dumps({k: v for k,v in out.items() if k!='records'}))
     open('/tmp/result.json','w').write(json.dumps(out))
 
 def fetch_html(url):

@@ -16,12 +16,16 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           sparse-checkout: monitor
-      - run: python3 -B monitor/measure.py
+      - name: Verify detector and transfer split
+        run: cd monitor && python3 -B -m unittest test_quality
+      - name: Replay public recordings
+        run: python3 -B monitor/measure.py
       - name: Record timestamped evidence
         run: |
           git config user.name 'Brainwave Observatory'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git fetch origin observations && git switch -C observations FETCH_HEAD || git switch --orphan observations
+          git fetch origin observations
+          git switch -C observations FETCH_HEAD
           python3 - <<'PY'
           import json,pathlib
           path=pathlib.Path('history.json')
@@ -32,4 +36,14 @@ jobs:
           git add history.json
           git commit -m "Record run $GITHUB_RUN_ID"
           git push origin HEAD:observations
-      - run: python3 -c 'import json; assert json.load(open("/tmp/result.json"))["records"]'
+      - name: Check cohort and publication coverage
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          x=json.load(open('/tmp/result.json'))
+          expected={f'S{i:03}' for i in range(1,21)} | {'UCI'}
+          assert {i['id'] for i in x['records']} == expected and not x['errors'], x['errors']
+          assert all(s['tls'] for s in x['routes'].values())
+          if not all(s['redirect'] for s in x['routes'].values()):
+              print('::warning::HTTP enforcement missing. See Pages settings.')
+          PYTHON

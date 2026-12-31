@@ -1,0 +1,5 @@
+# EEG validation plan · 2026-12-31
+
+Frozen before first run on S011–020. Keep the previous eight-scaled-MAD and 100 µV threshold, 160 samples of history and median replacement. Report each available person and failures separately. Use only S001–010 for transfer selection. Compare the second half of channel 1 of each S011–020 eyes-open run against its unmodified source with ±300 µV simulated impulses at offsets 80, 321, …, alternating signs. Exclude a terminal run of at least 80 equal samples from injection evaluation. Leave that tail in historical next-sample results for comparability. Its origin is uncertain.
+
+Publish injection recall, flags outside injected sites, and mean absolute reconstruction error over all tested samples, including unnecessary edits. Keep both the sample-weighted and per-person results. Recompute the original next-sample error separately. A worse forecast on any validation participant or a missing cohort blocks any suggestion to promote. Better reconstruction on synthetic errors alone never authorizes replacement. Expert artifact truth is absent. The original signal remains immutable.

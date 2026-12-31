@@ -1,0 +1,21 @@
+{
+  "schema": "brainwave.atlas/1",
+  "files": {
+    "distances.json": {
+      "bytes": 51140,
+      "sha256": "2ccc598cab665f70ef6381f70e1520eeb7cfd9a87a0d3303a3acf2864f0813ec"
+    },
+    "coverage.json": {
+      "bytes": 12860,
+      "sha256": "a484a43f976b55c8c7019db02cf5a26b6ccf558f82ca11e9d4a14433eead9eea"
+    },
+    "listening.md": {
+      "bytes": 9233,
+      "sha256": "d2527cd63fe2762640b0977dec7da7df9148b33f233fa510b9fcf1f8781f619d"
+    },
+    "clearance.md": {
+      "bytes": 6057,
+      "sha256": "2773b0e63afb29480b6680c86d3051cd0f51c4ec60473338b6614381e5b99a40"
+    }
+  }
+}

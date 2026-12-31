@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';img-src 'self' data: blob:;style-src 'self' 'unsafe-inline';object-src 'none';base-uri 'none'"
+    />
+    <title>Human atlas · Brainwave</title>
+    <meta
+      name="description"
+      content="Trace individual nerve endings, inspect H01 synapse candidates, measure model vessels and explore human listening coverage in separate 3D reference frames."
+    />
+    <script src="../secure.js"></script>
+    <link rel="icon" href="../../brainwave-tab.svg" />
+    <link rel="stylesheet" href="atlas.css" />
+    <script type="module" src="atlas.js"></script>
+  </head>
+  <body>
+    <header id="mast">
+      <a href="../../" class="home"
+        ><img width="30" height="30" alt="" src="../../brainwave-tab.svg" />
+        Brainwave <span>Atlas</span></a
+      >
+      <nav aria-label="Human atlas">
+        <a href="#view=vessels">Vessels</a><a href="#view=nerve">Nerve tips</a
+        ><a href="#view=synapses">Synapses</a
+        ><a href="#view=listen">Listening</a><a href="#view=signals">Signals</a>
+      </nav>
+      <div>
+        <a href="../">Anatomy</a
+        ><a class="galaxy" href="../../#galaxy/k=ALL">Galaxy</a
+        ><button id="share">Copy link</button>
+      </div>
+    </header>
+    <main id="studio">
+      <section id="plot" aria-label="3D viewport">
+        <canvas
+          id="space"
+          tabindex="0"
+          aria-label="Orbit with arrow keys or drag. Zoom with plus and minus or pinch."
+        ></canvas>
+        <div id="caption"></div>
+        <div id="legend"></div>
+        <button id="reset" title="Reset camera" aria-label="Reset camera">
+          <svg
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M3 9a9 9 0 1 1 1 8M3 3v7h7" />
+          </svg>
+        </button>
+      </section>
+      <aside id="panel" aria-label="Inspector"></aside>
+    </main>
+    <div id="message" role="status">Preparing human atlas…</div>
+  </body>
+</html>

@@ -1,0 +1,691 @@
+{
+  "schema": "brainwave.listening/1",
+  "source": "NEMAR nm000448",
+  "version": "1.0.2",
+  "revision": "3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f",
+  "url": "https://github.com/nemarDatasets/nm000448/tree/3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f",
+  "doi": "https://doi.org/10.82901/nemar.nm000448",
+  "paper": "https://doi.org/10.1038/s41597-026-08918-1",
+  "credit": "Jie Z, Zou J, Wu D, Chen D, Ma Y, Zhang X, Ding N, Wolpert M, Wang K (2026). An sEEG dataset of natural Mandarin narrative comprehension. Science Data Bank, V1. https://doi.org/10.57760/sciencedb.43127",
+  "license": "CC-BY-4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "species": "human",
+  "participants": 19,
+  "task": "Mandarin narrative listening",
+  "frame": "MNI152Lin",
+  "unit": "mm",
+  "atlas": "AAL3 coarse labels from NEMAR",
+  "rows": 2934,
+  "implanted": 2882,
+  "channels": {
+    "SEEG": 4762,
+    "ECG": 17,
+    "MISC": 465
+  },
+  "matchedSEEG": 2934,
+  "repeatedPositions": 7,
+  "hemisphere": {
+    "left": 1496,
+    "right": 1438,
+    "other": 0
+  },
+  "suppliedHemisphere": {
+    "left": 1413,
+    "right": 1343,
+    "missing": 178,
+    "compared": 2756,
+    "disagreements": 0
+  },
+  "regions": [
+    {
+      "name": "Lateral temporal cortex",
+      "code": "ltc",
+      "rows": 690,
+      "participants": 18,
+      "left": 443,
+      "right": 247,
+      "other": 0
+    },
+    {
+      "name": "Inferior frontal gyrus",
+      "code": "ifg",
+      "rows": 274,
+      "participants": 17,
+      "left": 110,
+      "right": 164,
+      "other": 0
+    },
+    {
+      "name": "Occipital cortex",
+      "code": "occ",
+      "rows": 242,
+      "participants": 12,
+      "left": 162,
+      "right": 80,
+      "other": 0
+    },
+    {
+      "name": "Prefrontal cortex",
+      "code": "pfc",
+      "rows": 204,
+      "participants": 12,
+      "left": 17,
+      "right": 187,
+      "other": 0
+    },
+    {
+      "name": "Insula",
+      "code": "insula",
+      "rows": 196,
+      "participants": 17,
+      "left": 82,
+      "right": 114,
+      "other": 0
+    },
+    {
+      "name": "Superior temporal gyrus",
+      "code": "stg",
+      "rows": 190,
+      "participants": 16,
+      "left": 114,
+      "right": 76,
+      "other": 0
+    },
+    {
+      "name": "Orbitofrontal cortex",
+      "code": "ofc",
+      "rows": 147,
+      "participants": 15,
+      "left": 70,
+      "right": 77,
+      "other": 0
+    },
+    {
+      "name": "Ventral temporal cortex",
+      "code": "vtc",
+      "rows": 146,
+      "participants": 16,
+      "left": 84,
+      "right": 62,
+      "other": 0
+    },
+    {
+      "name": "Temporal pole",
+      "code": "tpole",
+      "rows": 131,
+      "participants": 13,
+      "left": 55,
+      "right": 76,
+      "other": 0
+    },
+    {
+      "name": "Hippocampus",
+      "code": "hippocampus",
+      "rows": 125,
+      "participants": 16,
+      "left": 67,
+      "right": 58,
+      "other": 0
+    },
+    {
+      "name": "Motor cortex",
+      "code": "motor",
+      "rows": 125,
+      "participants": 16,
+      "left": 58,
+      "right": 67,
+      "other": 0
+    },
+    {
+      "name": "Parietal cortex",
+      "code": "parietal",
+      "rows": 118,
+      "participants": 8,
+      "left": 86,
+      "right": 32,
+      "other": 0
+    },
+    {
+      "name": "Medial temporal cortex",
+      "code": "mtl_ctx",
+      "rows": 86,
+      "participants": 15,
+      "left": 40,
+      "right": 46,
+      "other": 0
+    },
+    {
+      "name": "Cingulate cortex",
+      "code": "cing",
+      "rows": 83,
+      "participants": 10,
+      "left": 25,
+      "right": 58,
+      "other": 0
+    },
+    {
+      "name": "Somatosensory cortex",
+      "code": "somato",
+      "rows": 61,
+      "participants": 8,
+      "left": 36,
+      "right": 25,
+      "other": 0
+    },
+    {
+      "name": "Precuneus",
+      "code": "precuneus",
+      "rows": 47,
+      "participants": 9,
+      "left": 29,
+      "right": 18,
+      "other": 0
+    },
+    {
+      "name": "Amygdala",
+      "code": "amygdala",
+      "rows": 37,
+      "participants": 9,
+      "left": 8,
+      "right": 29,
+      "other": 0
+    },
+    {
+      "name": "No AAL3 label",
+      "code": "n/a",
+      "rows": 17,
+      "participants": 5,
+      "left": 7,
+      "right": 10,
+      "other": 0
+    },
+    {
+      "name": "Basal ganglia",
+      "code": "basal_ganglia",
+      "rows": 12,
+      "participants": 8,
+      "left": 3,
+      "right": 9,
+      "other": 0
+    },
+    {
+      "name": "Sparse labels",
+      "code": "sparse",
+      "rows": 3,
+      "participants": 1,
+      "left": 0,
+      "right": 3,
+      "other": 0
+    }
+  ],
+  "points": [
+    {
+      "region": "Lateral temporal cortex",
+      "code": "ltc",
+      "side": "left",
+      "rows": 443,
+      "participants": 15,
+      "xyz": [
+        -55,
+        -30,
+        -15
+      ]
+    },
+    {
+      "region": "Lateral temporal cortex",
+      "code": "ltc",
+      "side": "right",
+      "rows": 247,
+      "participants": 17,
+      "xyz": [
+        55,
+        -20,
+        -15
+      ]
+    },
+    {
+      "region": "Inferior frontal gyrus",
+      "code": "ifg",
+      "side": "left",
+      "rows": 110,
+      "participants": 11,
+      "xyz": [
+        -45,
+        30,
+        0
+      ]
+    },
+    {
+      "region": "Inferior frontal gyrus",
+      "code": "ifg",
+      "side": "right",
+      "rows": 164,
+      "participants": 13,
+      "xyz": [
+        45,
+        30,
+        5
+      ]
+    },
+    {
+      "region": "Occipital cortex",
+      "code": "occ",
+      "side": "left",
+      "rows": 162,
+      "participants": 8,
+      "xyz": [
+        -25,
+        -70,
+        10
+      ]
+    },
+    {
+      "region": "Occipital cortex",
+      "code": "occ",
+      "side": "right",
+      "rows": 80,
+      "participants": 6,
+      "xyz": [
+        30,
+        -70,
+        15
+      ]
+    },
+    {
+      "region": "Prefrontal cortex",
+      "code": "pfc",
+      "side": "left",
+      "rows": 17,
+      "participants": 4,
+      "xyz": [
+        -30,
+        40,
+        15
+      ]
+    },
+    {
+      "region": "Prefrontal cortex",
+      "code": "pfc",
+      "side": "right",
+      "rows": 187,
+      "participants": 11,
+      "xyz": [
+        35,
+        40,
+        20
+      ]
+    },
+    {
+      "region": "Insula",
+      "code": "insula",
+      "side": "left",
+      "rows": 82,
+      "participants": 13,
+      "xyz": [
+        -40,
+        0,
+        0
+      ]
+    },
+    {
+      "region": "Insula",
+      "code": "insula",
+      "side": "right",
+      "rows": 114,
+      "participants": 12,
+      "xyz": [
+        40,
+        5,
+        -5
+      ]
+    },
+    {
+      "region": "Superior temporal gyrus",
+      "code": "stg",
+      "side": "left",
+      "rows": 114,
+      "participants": 11,
+      "xyz": [
+        -50,
+        -15,
+        0
+      ]
+    },
+    {
+      "region": "Superior temporal gyrus",
+      "code": "stg",
+      "side": "right",
+      "rows": 76,
+      "participants": 7,
+      "xyz": [
+        55,
+        -15,
+        0
+      ]
+    },
+    {
+      "region": "Orbitofrontal cortex",
+      "code": "ofc",
+      "side": "left",
+      "rows": 70,
+      "participants": 10,
+      "xyz": [
+        -20,
+        20,
+        -20
+      ]
+    },
+    {
+      "region": "Orbitofrontal cortex",
+      "code": "ofc",
+      "side": "right",
+      "rows": 77,
+      "participants": 11,
+      "xyz": [
+        20,
+        25,
+        -15
+      ]
+    },
+    {
+      "region": "Ventral temporal cortex",
+      "code": "vtc",
+      "side": "left",
+      "rows": 84,
+      "participants": 11,
+      "xyz": [
+        -35,
+        -35,
+        -20
+      ]
+    },
+    {
+      "region": "Ventral temporal cortex",
+      "code": "vtc",
+      "side": "right",
+      "rows": 62,
+      "participants": 13,
+      "xyz": [
+        40,
+        -30,
+        -15
+      ]
+    },
+    {
+      "region": "Temporal pole",
+      "code": "tpole",
+      "side": "left",
+      "rows": 55,
+      "participants": 7,
+      "xyz": [
+        -50,
+        10,
+        -15
+      ]
+    },
+    {
+      "region": "Temporal pole",
+      "code": "tpole",
+      "side": "right",
+      "rows": 76,
+      "participants": 9,
+      "xyz": [
+        50,
+        10,
+        -20
+      ]
+    },
+    {
+      "region": "Hippocampus",
+      "code": "hippocampus",
+      "side": "left",
+      "rows": 67,
+      "participants": 12,
+      "xyz": [
+        -30,
+        -20,
+        -15
+      ]
+    },
+    {
+      "region": "Hippocampus",
+      "code": "hippocampus",
+      "side": "right",
+      "rows": 58,
+      "participants": 14,
+      "xyz": [
+        35,
+        -15,
+        -20
+      ]
+    },
+    {
+      "region": "Motor cortex",
+      "code": "motor",
+      "side": "left",
+      "rows": 58,
+      "participants": 9,
+      "xyz": [
+        -45,
+        -10,
+        15
+      ]
+    },
+    {
+      "region": "Motor cortex",
+      "code": "motor",
+      "side": "right",
+      "rows": 67,
+      "participants": 10,
+      "xyz": [
+        45,
+        -5,
+        25
+      ]
+    },
+    {
+      "region": "Parietal cortex",
+      "code": "parietal",
+      "side": "left",
+      "rows": 86,
+      "participants": 6,
+      "xyz": [
+        -50,
+        -40,
+        30
+      ]
+    },
+    {
+      "region": "Parietal cortex",
+      "code": "parietal",
+      "side": "right",
+      "rows": 32,
+      "participants": 4,
+      "xyz": [
+        45,
+        -45,
+        45
+      ]
+    },
+    {
+      "region": "Medial temporal cortex",
+      "code": "mtl_ctx",
+      "side": "left",
+      "rows": 40,
+      "participants": 9,
+      "xyz": [
+        -25,
+        -25,
+        -15
+      ]
+    },
+    {
+      "region": "Medial temporal cortex",
+      "code": "mtl_ctx",
+      "side": "right",
+      "rows": 46,
+      "participants": 15,
+      "xyz": [
+        30,
+        -20,
+        -15
+      ]
+    },
+    {
+      "region": "Cingulate cortex",
+      "code": "cing",
+      "side": "left",
+      "rows": 25,
+      "participants": 3,
+      "xyz": [
+        -10,
+        -10,
+        30
+      ]
+    },
+    {
+      "region": "Cingulate cortex",
+      "code": "cing",
+      "side": "right",
+      "rows": 58,
+      "participants": 8,
+      "xyz": [
+        10,
+        0,
+        25
+      ]
+    },
+    {
+      "region": "Somatosensory cortex",
+      "code": "somato",
+      "side": "left",
+      "rows": 36,
+      "participants": 5,
+      "xyz": [
+        -55,
+        -15,
+        25
+      ]
+    },
+    {
+      "region": "Somatosensory cortex",
+      "code": "somato",
+      "side": "right",
+      "rows": 25,
+      "participants": 5,
+      "xyz": [
+        40,
+        -25,
+        45
+      ]
+    },
+    {
+      "region": "Precuneus",
+      "code": "precuneus",
+      "side": "left",
+      "rows": 29,
+      "participants": 5,
+      "xyz": [
+        -15,
+        -55,
+        20
+      ]
+    },
+    {
+      "region": "Precuneus",
+      "code": "precuneus",
+      "side": "right",
+      "rows": 18,
+      "participants": 5,
+      "xyz": [
+        15,
+        -55,
+        25
+      ]
+    },
+    {
+      "region": "Amygdala",
+      "code": "amygdala",
+      "side": "right",
+      "rows": 29,
+      "participants": 8,
+      "xyz": [
+        30,
+        0,
+        -25
+      ]
+    }
+  ],
+  "mappedRows": 2894,
+  "method": "Within each region and side, average by participant, then average those means and round to 5 mm. Minimum 3 participants and 10 rows.",
+  "evidence": "MODELED",
+  "rates": [
+    {
+      "hz": 2048.0,
+      "files": 18
+    },
+    {
+      "hz": 16385.048643113158,
+      "files": 1
+    }
+  ],
+  "reportedRates": [
+    {
+      "hz": 2048,
+      "files": 17
+    },
+    {
+      "hz": 16384,
+      "files": 2
+    }
+  ],
+  "rateConflict": true,
+  "hours": 29.74,
+  "timing": {
+    "events": 146,
+    "blockFiles": [
+      14,
+      19,
+      19,
+      19,
+      19,
+      19,
+      18,
+      19
+    ],
+    "endsAfterDuration": 1,
+    "endsBeyondOneSample": 0,
+    "reportedPartialFinalBlocks": 2,
+    "reference": "unspecified"
+  },
+  "overlapParticipants": 18,
+  "holdout": "GAP",
+  "limits": "Coordinates summarize placement only. No signals analyzed, no registration to other views and no independent test.",
+  "receipts": {
+    "frame": {
+      "files": 19,
+      "bytes": 1368,
+      "setSha256": "104077dd69a48be956fb024564e4f694e42aec384051543d897eef281543f617"
+    },
+    "recording": {
+      "files": 19,
+      "bytes": 13559,
+      "setSha256": "564e968ce4dc9ff879f148b11a44db0ebd8403be35d0635a7b08cbd7e8b7120b"
+    },
+    "locations": {
+      "files": 19,
+      "bytes": 350972,
+      "setSha256": "d26dd384cc3f1e65db64129999a4b1a7741e2d792e7a31cf88a6126de7c42239"
+    },
+    "events": {
+      "files": 19,
+      "bytes": 6260,
+      "setSha256": "fcbeb4e89795e7409d75aebee4fa940ec276e1e83f02fa1efb4158d373fff046"
+    },
+    "channels": {
+      "files": 19,
+      "bytes": 263460,
+      "setSha256": "2e78fa417174c8334adcf4779c150638aa1e8658dc30870165db97d752cf4cd5"
+    }
+  }
+}

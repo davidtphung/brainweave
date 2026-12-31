@@ -163,3 +163,13 @@ body.signals .dock .now p, body.signals .legend { display: none; }
 @media (max-width: 820px) { .signal { max-height: 52dvh; } .signal h2 { font-size: 22px; margin-bottom: 12px; } .sg-canvas.tall4 { height: 170px; } }
 #evidence:not([hidden]) ~ #signal { display: none; }
 @media (max-width: 480px) { .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .top nav button { padding: 12px 6px; font-size: 13px; } }
+
+/* Lobes and the level cards */
+.lobes { margin: 2px 0 14px; } .lobes p { font-size: var(--xs); margin-bottom: 8px; line-height: 1.5; } .lay.lobe .t .dot { display: inline-block; vertical-align: 1px; }
+.scards { display: flex; gap: 10px; max-width: 100%; overflow-x: auto; scrollbar-width: none; padding: 2px 0; margin-top: 6px; } .scards::-webkit-scrollbar { display: none; }
+.scard { flex: none; width: 148px; display: grid; gap: 3px; text-align: left; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.06); border: 1px solid var(--line); transition: background-color .2s, transform .2s var(--ease); }
+.scard:hover { background: rgba(255,255,255,.12); } .scard:active { transform: scale(.97); }
+.scard .k { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); } .scard b { font-size: var(--m); letter-spacing: -.02em; } .scard .f { font-size: var(--xs); color: var(--soft); min-height: 2.9em; line-height: 1.4; } .scard .chip { font-size: 11px; color: var(--soft); }
+.scard .chip.MEASURED .dot { color: var(--measured); } .scard .chip.PREDICTED .dot { color: var(--predicted); } .scard .chip.MODELED .dot { color: var(--modeled); }
+@media (max-width: 820px) { .scards { margin-right: calc(-1 * var(--edge)); padding-right: var(--edge); } .scard { width: 132px; } }
+body.lobes .dock .now p { display: none; }

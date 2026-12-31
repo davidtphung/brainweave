@@ -238,7 +238,8 @@ const VIEWS = {
   },
 };
 function togglePlay() { rec.playing = !rec.playing; rec.last = performance.now(); const b = $('sg-toggle'); b.textContent = rec.playing ? '❚❚' : '▶'; b.ariaLabel = rec.playing ? 'Pause the recording' : 'Play the recording'; loop(); }
-function setMode(m) {
+function setMode(m, andOpen) {
+  if (andOpen && !open) { mode = m; return openPanel(); }
   if (mode === 'device' && m !== 'device') stopDevice();
   mode = m; rec.playing = false; sim.events = [];
   for (const b of panel.querySelectorAll('.seg button')) { const on = b.dataset.m === m; b.classList.toggle('on', on); b.ariaPressed = String(on); }

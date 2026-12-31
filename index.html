@@ -58,9 +58,11 @@
 <section id="layers-panel" class="pop wide" hidden aria-label="Layers" data-chrome>
   <h2>Layers</h2>
   <div class="seg" role="group" aria-label="Point colors">
-    <button id="mode-flag" type="button" class="on" aria-pressed="true">Color by evidence</button>
+    <button id="mode-flag" type="button" class="on" aria-pressed="true">Evidence</button>
     <button id="mode-source" type="button" aria-pressed="false">Atlas colors</button>
+    <button id="mode-lobe" type="button" aria-pressed="false">Lobes</button>
   </div>
+  <div id="lobe-list" class="lobes" hidden></div>
   <label class="check"><input type="checkbox" id="depth-cues" checked>
     <span>Depth cues <small>A display choice, not data. The far side of the brain in view is drawn dimmer, greyer and softer. Gaps are never changed.</small></span></label>
   <label class="check"><input type="checkbox" id="glow" checked>
@@ -176,6 +178,7 @@
     <button id="intro-start" type="button" class="cta big">Take the tour</button>
     <button id="intro-skip" type="button" class="text big">Explore on your own</button>
   </div>
+  <div id="intro-scales" class="scards" aria-label="Levels of the map"></div>
   <button id="intro-sound" type="button" class="text" aria-pressed="false" hidden>Sound is off. Turn it on</button>
 </section>
 

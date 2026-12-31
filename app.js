@@ -196,9 +196,10 @@ const FOV = (48 * Math.PI) / 180;
 function layerColors(L) {
   const n = L.n, col = new Uint8Array(n * 3);
   const f = FLAG_RGB[L.flag];
-  const useSrc = colorMode === 'source' && L.rgb;
+  const useSrc = colorMode === 'source' && L.rgb, parts = colorMode === 'lobe' && L.groups;
   for (let i = 0; i < n; i++) {
-    if (useSrc) { col[i * 3] = L.rgb[i * 3]; col[i * 3 + 1] = L.rgb[i * 3 + 1]; col[i * 3 + 2] = L.rgb[i * 3 + 2]; }
+    if (parts) { const c = L.groups[L.group[i]].rgb; col[i * 3] = c[0]; col[i * 3 + 1] = c[1]; col[i * 3 + 2] = c[2]; }
+    else if (useSrc) { col[i * 3] = L.rgb[i * 3]; col[i * 3 + 1] = L.rgb[i * 3 + 1]; col[i * 3 + 2] = L.rgb[i * 3 + 2]; }
     else { col[i * 3] = f[0] * 255; col[i * 3 + 1] = f[1] * 255; col[i * 3 + 2] = f[2] * 255; }
   }
   return col;
@@ -763,8 +764,32 @@ function drawTrace() {
 }
 
 // ------------------------------------------------------------------ layers panel
-function buildLayersPanel() {
+// ------------------------------------------------------------------ lobes
+// The human atlas, colored by lobe. The lobes are the atlas's own hierarchy; the colors are a display choice.
+const lobeLayer = () => LAYERS.find((L) => L.groups);
+const lobeOff = new Set();
+function paintLobes() {
+  const L = lobeLayer(), val = new Uint8Array(L.n);
+  for (let i = 0; i < L.n; i++) val[i] = lobeOff.has(L.group[i]) ? 0 : 255;
+  gl.bindBuffer(gl.ARRAY_BUFFER, L.valBuf); gl.bufferSubData(gl.ARRAY_BUFFER, 0, val); wake();
+}
+function buildLobes() {
+  const L = lobeLayer(), box = $('lobe-list'); if (!L) { $('mode-lobe').hidden = true; return; }
+  L.groups.forEach((g, k) => { if (g.kind === 'white' || g.kind === 'fluid') lobeOff.add(k); });   // the inside starts hidden, so the surface reads
+  const rgb = (g) => `rgb(${g.rgb.join(',')})`;
+  box.replaceChildren(h('p', { class: 'dim' }, L.group_note),
+    ...L.groups.map((g, k) => h('label', { class: 'lay lobe' },
+      h('input', { type: 'checkbox', checked: !lobeOff.has(k), 'aria-label': 'Show ' + g.name, onchange: (e) => { e.target.checked ? lobeOff.delete(k) : lobeOff.add(k); paintLobes(); } }),
+      h('span', { class: 't' }, h('span', { class: 'dot', style: `color:${rgb(g)}` }), ' ', g.name), h('span', { class: 'n' }, `${Math.round((100 * g.n) / L.n)}%`),
+      h('span', { class: 'note' }, `${g.regions} atlas region${g.regions === 1 ? '' : 's'}. ${g.atlas_terms.length ? 'In the atlas: ' + g.atlas_terms.join(', ') + '.' : 'No larger part named in the atlas.'}`))));
+}
+function flagLegend() {
+  const L = lobeLayer();
+  if (colorMode === 'lobe' && L) { $('legend').replaceChildren(...L.groups.filter((g) => g.kind !== 'other').map((g) => h('span', { class: 'chip' }, h('span', { class: 'dot', style: `color:rgb(${g.rgb.join(',')})` }), h('span', {}, g.name)))); return; }
   $('legend').replaceChildren(...Object.keys(FLAG_RGB).map((f) => h('span', { class: 'chip ' + f, title: `${FLAG_TEXT[f]} ${fmtN(A.counts.by_flag[f] || 0)} points.` }, h('span', { class: 'dot' }), h('span', {}, FLAG_NAME[f]))));
+}
+function buildLayersPanel() {
+  flagLegend();
   const list = $('layer-list'); list.replaceChildren();
   for (const s of A.systems) {
     list.append(h('div', { class: 'grp' }, s.label));
@@ -776,8 +801,18 @@ function buildLayersPanel() {
   }
 }
 function setMode(m) {
-  colorMode = m; $('mode-flag').classList.toggle('on', m === 'flag'); $('mode-source').classList.toggle('on', m === 'source');
-  $('mode-flag').setAttribute('aria-pressed', m === 'flag'); $('mode-source').setAttribute('aria-pressed', m === 'source'); $('legend').style.visibility = m === 'flag' ? '' : 'hidden';
+  colorMode = m;
+  for (const k of ['flag', 'source', 'lobe']) { $('mode-' + k).classList.toggle('on', m === k); $('mode-' + k).setAttribute('aria-pressed', m === k); }
+  $('legend').style.visibility = m === 'source' ? 'hidden' : ''; $('lobe-list').hidden = m !== 'lobe'; flagLegend();
+  // In lobe view the atlas voxels stand alone: region dots and name shells are put away, and the hidden parts stay hidden.
+  const parts = lobeLayer(); document.body.classList.toggle('lobes', m === 'lobe');
+  if (parts) {
+    for (const L of LAYERS) if (L.system === parts.system && L !== parts && !L.nopick) { if (m === 'lobe') L.show = 0; else delete L.show; }
+    parts.base = m === 'lobe' ? 1 : 0.42;
+    if (m === 'lobe') paintLobes(); else { gl.bindBuffer(gl.ARRAY_BUFFER, parts.valBuf); gl.bufferSubData(gl.ARRAY_BUFFER, 0, new Uint8Array(parts.n).fill(255)); }
+    if (m === 'lobe') { const open = !$('layers-panel').hidden, s = SYS.get(parts.system); visit(parts.system); flyTo(s.pos, s.radius * (W > 820 ? 3 : 4.6), { yaw: -1.25, pitch: 0.18 }); if (open) { $('layers-panel').hidden = false; $('btn-layers').setAttribute('aria-expanded', 'true'); } }
+  }
+  wake();
   for (const L of LAYERS) { gl.bindBuffer(gl.ARRAY_BUFFER, L.colBuf); gl.bufferData(gl.ARRAY_BUFFER, layerColors(L), gl.STATIC_DRAW); }
 }
 
@@ -1133,10 +1168,26 @@ $('gapmap').addEventListener('click', (e) => { if (e.target === $('gapmap')) $('
 $('ev-close').addEventListener('click', deselect);
 $('mode-flag').addEventListener('click', () => setMode('flag'));
 $('mode-source').addEventListener('click', () => setMode('source'));
+$('mode-lobe').addEventListener('click', () => setMode('lobe'));
 $('btn-journey').addEventListener('click', () => { closeAll(); showStep(0); });
 $('j-prev').addEventListener('click', () => showStep(jAt - 1));
 $('j-next').addEventListener('click', () => (jAt === J.length - 1 ? endJourney() : showStep(jAt + 1)));
 $('j-end').addEventListener('click', endJourney);
+// One card per level of the map, on the opening screen. Each says where its data comes from and what kind it is.
+function buildScaleCards() {
+  const n = (id) => { const L = A.layers.find((x) => x.id === id); return L ? fmtN(L.n) : null; }, parts = lobeLayer();
+  const cards = [
+    ['One donor', 'Brain', n('bigbrain-voxels') && `${n('bigbrain-voxels')} blocks of one whole brain`, 'MEASURED', () => visit('human')],
+    ['Average brain', 'Lobes', parts && `${parts.groups.filter((g) => g.kind === 'lobe').length} lobes and ${parts.groups.filter((g) => !['lobe', 'other'].includes(g.kind)).length} other parts`, 'MODELED', () => setMode('lobe')],
+    ['Atlas', 'Regions', n('hmni-regions') && `${n('hmni-regions')} regions with a shape`, 'MODELED', () => { visit('hmni'); setScale('L1', false); }],
+    ['One patient', 'Tissue', 'A sliver of cortex, cell by cell', 'MEASURED', () => (window.__signal ? window.__signal.setMode('tissue', true) : visit('h01'))],
+    ['One patient', 'Synapses', n('h01-synapses') && `${n('h01-synapses')} found by a machine`, 'PREDICTED', () => setScale('L5', true)],
+    ['One molecule', 'Atoms', 'A receptor, atom by atom', 'MEASURED', () => setScale('L7', true)],
+    ['One listener', 'Signals', 'Electrodes on a living brain', 'MEASURED', () => (window.__signal ? window.__signal.setMode('recorded', true) : visit('hmni'))],
+  ].filter((c) => c[2]);
+  $('intro-scales').replaceChildren(...cards.map(([kick, title, fact, flag, go]) => h('button', { type: 'button', class: 'scard', onclick: () => { leaveIntro(false); go(); } },
+    h('span', { class: 'k' }, kick), h('b', {}, title), h('span', { class: 'f' }, fact), h('span', { class: 'chip ' + flag }, h('span', { class: 'dot' }), FLAG_NAME[flag]))));
+}
 function leaveIntro(journey) { turning = opening = false; document.body.classList.remove('pre'); $('intro').classList.add('out'); setTimeout(() => { $('intro').hidden = true; }, 700); if (journey) showStep(0); else overview(); }
 $('intro-start').addEventListener('click', () => leaveIntro(true));
 $('intro-skip').addEventListener('click', () => leaveIntro(false));
@@ -1172,7 +1223,7 @@ async function boot() {
   for (const s of A.systems) SYS.set(s.id, s);
   for (const L of A.layers) setupLayer(L);
   for (const Ln of A.lines) setupLines(Ln);
-  setupBoxes(); buildLabels(); buildRail(); buildSystems(); buildLayersPanel(); buildGapMap(); buildIndex(); buildStructure(); buildLog(); buildJourney();
+  setupBoxes(); buildLabels(); buildRail(); buildSystems(); buildLayersPanel(); buildLobes(); buildScaleCards(); buildGapMap(); buildIndex(); buildStructure(); buildLog(); buildJourney();
 $('intro-facts').textContent = `${fmtN(A.counts.stars)} points, from a whole brain down to single atoms. Each one has a source. Nothing here is decoration.`;
   setScale('ALL', false);
   cam.t = [0, 0, -8]; cam.d = 260; cam.yaw = 0.2; cam.pitch = 0.2;
@@ -1180,7 +1231,7 @@ $('intro-facts').textContent = `${fmtN(A.counts.stars)} points, from a whole bra
   if (fromLink) { $('intro').hidden = true; document.body.classList.remove('pre'); } else { opening = turning = true; view.x = W > 820 ? 0.42 : 0; cam.t = [0, 0, 0]; cam.d = 60; flyTo([0, 0, 0], W > 820 ? 27 : 40, { yaw: 0.7, pitch: 0.2, dur: 4200, quiet: true }); }
   await loadActivity();
   await initSound();
-  window.__atlas = { HDR, A, LAYERS, LINES, SYS, FLAG_RGB, gl, cam, setScale, flyToSystem, flyTo, visit, select, deselect, pick, project, pointOf, snd, setupLayer, wake, closeAll };
+  window.__atlas = { HDR, A, LAYERS, LINES, SYS, FLAG_RGB, gl, cam, setScale, flyToSystem, flyTo, visit, select, deselect, pick, project, pointOf, snd, setupLayer, wake, closeAll, setMode };
   requestAnimationFrame(frame);
   if (!EMB('atlas')) import('./signal.js').catch(() => {});   // the single file has no Signal Lab
 }

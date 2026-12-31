@@ -11,13 +11,13 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           sparse-checkout: monitor
       - name: Verify detector and transfer split
-        run: cd monitor && python3 -B -m unittest test_quality
+        run: cd monitor && python3 -B -m unittest test_quality test_expert
       - name: Replay public recordings
         run: python3 -B monitor/measure.py
       - name: Record timestamped evidence

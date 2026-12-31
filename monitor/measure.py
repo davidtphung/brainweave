@@ -82,6 +82,17 @@ def probe():
         record('UCI',data,x)
     except Exception as e:
         out['errors'].append('UCI '+type(e).__name__)
+    import expert
+    try:
+        out['sleep']=expert.collect()
+    except Exception as e:
+        reason=str(e) if isinstance(e, ValueError) and str(e) in {
+            'Timing mismatch','Unexpected EDF header','Unverified license','Unexpected derivation',
+            'Inventory mismatch','Unverified human scoring','Unexpected sample rate','Truncated EDF',
+            'Unexpected stage','Outside digital range','Misaligned stage','Incomplete stage coverage',
+            'Invalid calibration','Unexpected label channel'} else type(e).__name__
+        print('::warning::Sleep-EDF '+reason)
+        out['errors'].append('Sleep-EDF '+reason)
     out['utc']=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
     print('::notice::'+json.dumps({k: v for k,v in out.items() if k!='records'}))
     open('/tmp/result.json','w').write(json.dumps(out))

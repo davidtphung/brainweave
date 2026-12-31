@@ -1,0 +1,108 @@
+{
+  "schema": "brainwave.synanno/1",
+  "date": "2026-12-31",
+  "species": "Homo sapiens",
+  "n": 1,
+  "sample": "One H01 temporal cortex fragment from one patient.",
+  "evidence": "PREDICTED",
+  "registration": "GAP",
+  "limits": "Two secondary annotation exports from the same specimen. Identity across versions, partner identity, biological direction, function and registration accuracy remain unverified.",
+  "credit": "Lichtman laboratory at Harvard University and Connectomics at Google. SynAnno Contributors. Reference copy via InquilineKea.",
+  "authors": "Leander Lauenburg, Jakob Troidl, Adam Gohain, Zudi Lin, Hanspeter Pfister, Donglai Wei",
+  "paper": "https://doi.org/10.1126/science.adk4858",
+  "synannoPaper": "https://doi.org/10.1101/2025.08.09.669342",
+  "publisher": "https://h01-release.storage.googleapis.com/data.html",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseEvidence": {
+    "url": "https://raw.githubusercontent.com/shandran/em-stack-generator/82934c7e226e401c3384b74c728efc8d72a0e11a/README.md",
+    "sha256": "986e49e1030ae1d38827cfa19c548883c437a16e0cd57d478d5fb3f68e59afd3",
+    "bytes": 7079,
+    "gitBlob": "1d0a4b76f8d2cee9d8a750975d0d99566dbe85c1"
+  },
+  "repositoryLicense": "MIT",
+  "licenseFile": "LICENSE-MIT.txt",
+  "source": {
+    "url": "https://raw.githubusercontent.com/PytorchConnectomics/SynAnno/02968bbe3615b69f0e92d6d9a8f1e5231db068fa/h01/h01_104_materialization.csv",
+    "sha256": "dea130a080be24fd4538022120d27ceabc4cd413e9300160dc0436d98f0597c2",
+    "bytes": 6731516,
+    "gitBlob": "3a6671b131237be226ff14652541a1e9ff170851"
+  },
+  "revision": "02968bbe3615b69f0e92d6d9a8f1e5231db068fa",
+  "repo": "https://github.com/PytorchConnectomics/SynAnno/tree/02968bbe3615b69f0e92d6d9a8f1e5231db068fa",
+  "version": "Pinned SynAnno example. The guide describes a 20210729 C3 workflow. The exact extraction date, release and selection for this file remain unknown.",
+  "reference": "H01 20210601 proofread_104",
+  "referenceCount": 264090,
+  "referenceUrl": "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data",
+  "tableSha256": "640ccb12c75b930f96373c7273bbf9688aa111b97b425ee22d8ef6db19f496be",
+  "manifestSha256": "d05daed0a3d39173e4ee00131b6d3fdb8d5ee56f0033e58f6ae9f5682b23ab17",
+  "method": "Brainwave retained all integer fields. Exact ordered pre, post and center XYZ match, then comparison of the named role and ID. Duplicate reference rows have their own status.",
+  "pitchNm": [
+    8,
+    8,
+    33
+  ],
+  "frame": "Nominal H01 XYZ grid. Exact matching uses integer tuples. No spatial fit.",
+  "count": 86438,
+  "columns": [
+    "pre_pt_x",
+    "pre_pt_y",
+    "pre_pt_z",
+    "post_pt_x",
+    "post_pt_y",
+    "post_pt_z",
+    "x",
+    "y",
+    "z",
+    "pre_neuron_id",
+    "post_neuron_id",
+    "referenceRow",
+    "status",
+    "alternateRow",
+    "referenceId",
+    "referenceSide"
+  ],
+  "statuses": [
+    "No coordinate match",
+    "Same role",
+    "Opposite role",
+    "Neither ID",
+    "Duplicate reference"
+  ],
+  "counts": [
+    9167,
+    74994,
+    2274,
+    2,
+    1
+  ],
+  "examples": [
+    9,
+    1,
+    16,
+    13574,
+    23493
+  ],
+  "missingPre": 578,
+  "missingPost": 13,
+  "bothIds": 85847,
+  "uniqueCenters": 86407,
+  "uniqueTuples": 86438,
+  "centerMatches": 77317,
+  "tupleMatches": 77271,
+  "centerOnly": 46,
+  "format": "gzip little-endian float64 columns. CSV rows numbered from 1. ID -1 is missing. Absent reference values are 0. Reference side 1 pre, 2 post.",
+  "file": "rows.bin",
+  "rawBytes": 11064064,
+  "rawSha256": "a16f03d2bfeec32851e7b1e1d741e2aaa0f951cbf1e9a90cc7f9f96f689c5f29",
+  "files": {
+    "rows.bin": {
+      "bytes": 3190722,
+      "sha256": "aa76497e68bbd8e57655549b3dfa93c8e70c6bb87629fa2462b3fb0da14e101b"
+    },
+    "LICENSE-MIT.txt": {
+      "bytes": 1085,
+      "sha256": "9ca4104b3c3948258d4560ce6323f9e905299170274247e68d70f600374a88da"
+    }
+  }
+}

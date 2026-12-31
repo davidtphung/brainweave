@@ -105,6 +105,9 @@
           <div class="micro" id="scope"></div>
           <h1 id="title"></h1>
           <p id="lede"></p>
+          <button id="openAudit" hidden aria-haspopup="dialog">
+            Examine predictions
+          </button>
         </div>
         <div id="control"></div>
         <div id="inspector"></div>
@@ -118,6 +121,25 @@
         >Research use only &nbsp;·&nbsp; Data gaps ↗</a
       >
     </footer>
+    <dialog id="audit" class="checks" aria-labelledby="checkTitle">
+      <div class="bar">
+        <h2 id="checkTitle">Prediction checks</h2>
+        <button id="closeAudit" aria-label="Close prediction checks">×</button>
+      </div>
+      <div class="auditActions" role="group" aria-label="Study">
+        <button data-study="synapses">Markers</button>
+        <button data-study="partners">Partners</button>
+        <button data-study="vessel">Vessel</button>
+      </div>
+      <div id="auditBody"></div>
+      <div class="auditMeta">
+        Research notes · Berkeley, Stanford, Barrow and neonatal MRI<br /><a
+          href="assets/institutes/sources.md"
+          >Read source notes</a
+        >
+        · <a href="assets/institutes/evidence.json">View source records</a>
+      </div>
+    </dialog>
     <dialog id="sheet" aria-labelledby="evidenceTitle">
       <div class="bar">
         <h2 id="evidenceTitle">Sources and limits</h2>

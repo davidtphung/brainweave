@@ -148,7 +148,7 @@ nav a {
   white-space: nowrap;
   line-height: 1.22;
 }
-nav a span:last-child {
+nav a span:last-of-type {
   display: none;
 }
 nav a,
@@ -795,7 +795,7 @@ dialog a {
   nav a span:first-child {
     display: none;
   }
-  nav a span:last-child {
+  nav a span:last-of-type {
     display: inline;
   }
   nav :is(button, a) {
@@ -1143,5 +1143,29 @@ body[data-mode='mri'] {
   #cellGrid small,
   #cellGrid span:not(.projection) {
     font-size: 11px;
+  }
+}
+
+nav a svg {
+  vertical-align: middle;
+  margin-left: 2px;
+}
+body[data-mode='anatomy'] #act {
+  column-gap: 4px;
+}
+body[data-mode='anatomy'] #act button {
+  padding-inline: 8px;
+}
+@media (min-width: 751px) {
+  body[data-mode='anatomy'].nearTissue #world::after {
+    background:
+      linear-gradient(90deg, #050507da, #0505078e 182px, transparent 335px),
+      linear-gradient(#050507c9, transparent 15%, transparent 70%, #050507ce);
+  }
+  body[data-mode='anatomy'].nearTissue .row {
+    background: transparent;
+  }
+  body[data-mode='anatomy'].nearTissue .row:hover {
+    background: #fff2;
   }
 }

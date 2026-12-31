@@ -1,0 +1,24 @@
+# Marker proximity and spatial sensitivity
+
+31 December 2026 UTC · Follow-up on the previously analyzed human field. Written before computing these regional, displacement and omission results. This is a retrospective sensitivity analysis of one image. The global counts and peak coordinates were available in release 1.8. No part of this field is a new donor, an independent validation set or a source of expert labels.
+
+## Question and fixed inputs
+
+Does the direction of the 300 nm comparison persist when the controls move less far, when a small relative displacement affects the two channels, when a local region is omitted and in a separate perimeter band? A few dense locations, background structure or relative channel placement could affect the original pooled result. Favor a conditional description if any of these checks changes its direction.
+
+Use the two 1,024 × 1,024 detector planes from Briel et al., [AstSyns](https://github.com/nes-b/AstSyns/tree/d392e15c58c3054b2115dd0ac7d5227944e81062), one control frontal cortex donor. Keep the original detector, pitch, same 555 vGLUT1 and 266 HOMER1 peaks, and the 300 nm primary radius. Verify the [released peak table](../field/assets/peaks.json) and [raw channels](../puncta/assets/index.json). No parameter search, new threshold or model fit.
+
+## Comparisons
+
+* Each eligible vGLUT1 peak contributes one if **any** HOMER1 peak is within 300 nm in the image plane, inclusive. A HOMER1 peak may contribute to several comparisons. Coordinates are zero-based integers with x right and y down. Translate only HOMER1. There is no wrap, mirror, interpolation or projection across the boundary.
+* Reproduce the [original comparison](../field/PLAN.md) on the inner square of coordinates 128 through 895 inclusive in both axes. The prior result is 15 of 318 against a median of 8.5 across 80 nonzero shifts. Halt on disagreement.
+* Compare that same inner square with 16 shorter translations. For each of 16 and 20 pixels take all eight nonzero combinations of minus that distance, zero and plus that distance along the two axes. These nearby translations sample more local surroundings. Each translation exceeds twice the comparison radius along at least one axis. For each group report its eligible denominator, observed count and range and median across controls. Median is the mean of the middle two ordered counts.
+* For each integer horizontal and vertical offset from −4 to +4 pixels, add that hypothetical shift to the second channel, then apply the same 16 relative translations around the offset. Compute 81 observed counts and 81 matched control medians on the same inner square. Keep all settings including zero. Never use the largest count to choose a correction. These perturbations are hypothetical, with no measured registration uncertainty.
+* Partition the inner square into 16 contiguous 192 × 192 tiles in row-major order, by vGLUT1 location only. For each tile keep its denominator, count and local-control median, then remove the tile's vGLUT1 locations from the inner square and recompute the pooled count and control median. Keep all HOMER1 candidates, including across tile boundaries. A median of sums must be computed after summing.
+* Score a perimeter band that did not contribute to the previous 318-peak denominator. Require the smallest distance to an image edge, in whole pixel steps from the edge pixel, to be at least 32 and below 64. Use the 16 shorter translations and zero hypothetical offset. Exclude all other vGLUT1 peaks from this check. The margin accommodates 20 steps plus the 300 nm radius without clipping. A 64-pixel guard separates this band from the inner square. The candidate detector and its percentile threshold used the whole image. Treat this band as another region of the same specimen.
+
+## Decision and stop rule
+
+A positive direction requires a count strictly greater than the corresponding median. Count ties separately. Describe the direction as consistent only if both regions, every hypothetical offset and every single-tile omission are strictly positive. Otherwise report which comparison fails or ties. This rule describes sensitivity only. There is no significance threshold, p-value or population test. Exclude no result based on outcome. Withhold a direction if there are no eligible first-channel peaks or no second-channel peaks.
+
+Stop after the fixed comparisons. Recheck the counts and medians by an independent integer-distance implementation. Test empty inputs, edge cases, corrupted inputs and a constructed location with known translation direction. Do not infer a synapse count, partner identity, release, transmission, optical resolution or cross-subject alignment. Independent replication still requires separately documented tissue, detector calibration and channel registration controls.

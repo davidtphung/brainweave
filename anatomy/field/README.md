@@ -1,6 +1,16 @@
-# Human tissue fields · 1.8
+# Human tissue fields · 1.9
 
 Choose Markers to inspect a candidate pair, or open H01 EM, Capillary or Fork to step through physical sections. The sections sample fixed tissue. The depth slider does not represent time. Use Arteries to rotate the reconstructed wall and follow graph paths. Retina compares two independent optical angiograms.
+
+## Examine predictions
+
+Select **Examine predictions** under Markers, H01 EM, Capillary or Fork. Each study retains the underlying camera in the URL. Closing the panel restores the original view. Only the selected study downloads its data.
+
+- [Marker alignment](./#v=1&view=markers&check=synapses&offset=40) compares 81 placements with 16 local shifts each. Arrow keys move one pixel. In the same field, [one tie](./#v=1&view=markers&check=synapses&offset=8) defeats the strict consistency test. [Methods](assets/synapsecheck/README.md)
+- [Partner IDs](./#v=1&view=em&check=partners&row=16) inspects 86,438 predictions from SynAnno. These overlap the H01 specimen already shown here. A matching tuple requires all nine pre, post and center indices. Row 16 shows a role disagreement and provides a link to the other export. [Source terms and audit](assets/human19/README.md)
+- [Vessel contrast](./#v=1&view=fork&check=vessel&section=2962) compares a predicted border against shifted copies on 48 measured sections. Select a bar to change section. Choose **Inspect weakest pair** to look at a deliberately difficult location. The 1.46% gain fell below the planned 10% criterion. [Analysis](assets/vesselcheck/README.md)
+
+These are consistency checks. All three lack matched, independent expert labels. [Institutional sources and developmental templates](assets/institutes/sources.md) are separate metadata references. They do not localize this tissue.
 
 ## Traced endings
 

@@ -1,0 +1,39 @@
+{
+  "counts": [
+    9167,
+    74994,
+    2274,
+    2,
+    1
+  ],
+  "examples": [
+    9,
+    1,
+    16,
+    13574,
+    23493
+  ],
+  "centerMatches": 77317,
+  "tupleMatches": 77271,
+  "centerOnly": 46,
+  "uniqueCenters": 86407,
+  "uniqueTuples": 86438,
+  "missingPre": 578,
+  "missingPost": 13,
+  "bothIds": 85847,
+  "duplicatedReferences": [
+    {
+      "row": 23493,
+      "reference": [
+        47450,
+        160356
+      ]
+    }
+  ],
+  "distinctPositiveIds": 80496,
+  "sourceBytes": 6731516,
+  "sourceSha256": "dea130a080be24fd4538022120d27ceabc4cd413e9300160dc0436d98f0597c2",
+  "checkedFields": 1383008,
+  "referenceRows": 264090,
+  "payloadSha256": "aa76497e68bbd8e57655549b3dfa93c8e70c6bb87629fa2462b3fb0da14e101b"
+}

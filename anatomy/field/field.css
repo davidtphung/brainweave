@@ -830,3 +830,330 @@ dialog section {
     gap: 4px;
   }
 }
+
+#audit {
+  width: 680px;
+  max-width: min(94vw, 680px);
+  max-height: 90dvh;
+  scrollbar-width: thin;
+  font-variant-numeric: tabular-nums;
+}
+#openAudit {
+  margin: 10px 0 0;
+  width: 100%;
+  min-height: 36px;
+  background: #22222b;
+  color: #f2f2fb;
+}
+#closeAudit {
+  font-size: 20px;
+  min-width: 38px;
+}
+#checkTitle {
+  font-size: 21px;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.checks .auditActions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 13px 0;
+}
+.checks button {
+  font-size: 13px;
+  min-height: 34px;
+  line-height: 1.3;
+  padding: 7px 11px;
+}
+.checks [data-study] {
+  flex: 1;
+  white-space: nowrap;
+}
+.checks button[aria-current='true'] {
+  border-color: #a9b5ff;
+}
+.checks button[aria-pressed='true'] {
+  background: #eeeef4;
+  color: #101014;
+}
+.checks table {
+  width: 100%;
+  font-size: 13px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 14px 0;
+}
+.checks td,
+.checks th {
+  padding: 8px 4px;
+  text-align: left;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid #fff2;
+}
+.checks th:first-child {
+  width: 21%;
+}
+.checks code {
+  font:
+    12px/1.5 ui-monospace,
+    monospace;
+}
+.checks small {
+  color: #bbbcc7;
+  font-size: 12px;
+}
+.checks form {
+  margin: 16px 0;
+}
+.checks input {
+  background: #0004;
+  color: #fff;
+  border: 1px solid #fff4;
+  border-radius: 8px;
+  padding: 8px;
+  width: 98px;
+  font: inherit;
+}
+.checks details,
+.checks h3 {
+  margin: 16px 0 6px;
+  font-weight: 550;
+  line-height: 1.3;
+}
+.checks h3 {
+  font-size: 21px;
+  letter-spacing: -0.038em;
+}
+.checks summary {
+  cursor: pointer;
+}
+.checks p {
+  margin: 9px 0 12px;
+  font-weight: 400;
+}
+.checks strong {
+  color: #fff;
+}
+.checks .auditMeta {
+  display: block;
+  position: static;
+  margin-top: 20px;
+  border-top: 1px solid #ffffff1f;
+  padding: 12px 0 0;
+  font-size: 12px;
+  white-space: normal;
+  height: auto;
+  line-height: 1.8;
+}
+.sliceChart {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(48, 1fr);
+  margin: 13px 0 5px;
+  height: 142px;
+  background: #0b0b0e;
+  border-radius: 9px;
+}
+.sliceChart:after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #fff5;
+  pointer-events: none;
+}
+.checks .sliceChart button {
+  background: none;
+  border: 0;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+}
+.sliceChart button[aria-pressed='true'],
+.sliceChart button:hover {
+  background: #ffffff18;
+  border-radius: 3px;
+}
+.sliceChart button:before {
+  position: absolute;
+  content: '';
+  height: var(--height);
+  left: 10%;
+  right: 10%;
+  background: #aaaebe;
+  border-radius: 1px;
+}
+.sliceChart .above:before {
+  bottom: 50%;
+}
+.sliceChart .below:before {
+  top: 50%;
+  background: #77798b;
+}
+.sliceChart button[aria-pressed='true']:before {
+  background: #93a7ff;
+}
+.scaleEnds {
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  color: #bbbcc5;
+}
+@media (max-width: 520px) {
+  #audit {
+    padding: 15px 11px;
+  }
+  .checks button {
+    font-size: 12px;
+    padding-inline: 7px;
+  }
+  .checks .auditActions {
+    gap: 4px;
+  }
+  .checks h3 {
+    font-size: 18px;
+  }
+  .checks p {
+    font-size: 13px;
+  }
+  .checks code {
+    font-size: 11px;
+  }
+}
+
+.marker-study {
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+.offset-layout {
+  display: grid;
+  align-items: start;
+  gap: 13px;
+  margin: 16px auto;
+  max-width: 355px;
+}
+.offset-map {
+  display: grid;
+  gap: 3px;
+  font-size: 11px;
+  text-align: center;
+  color: #bfbfca;
+}
+.offset-map [role='row'] {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 19px repeat(9, minmax(0, 1fr));
+  gap: 3px;
+}
+.offset-map [role='gridcell'] {
+  display: block;
+  min-width: 0;
+}
+.marker-study .offset-map button[data-offset] {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 24px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 5px;
+  aspect-ratio: 1;
+  font-size: clamp(11px, 4cqi, 13px);
+  font-weight: 620;
+  color: #effffc;
+  background-color: #192c31;
+}
+.marker-study .offset-map button[data-tone='1'] {
+  background-color: #22464c;
+}
+.marker-study .offset-map button[data-tone='2'] {
+  background-color: #285f63;
+}
+.marker-study .offset-map button[data-tone='3'] {
+  background-color: #368087;
+  color: white;
+}
+.marker-study .offset-map button[data-tone='4'] {
+  background-color: #50bbb3;
+  color: #071314;
+}
+.marker-study .offset-map button[data-tone='5'] {
+  background-color: #7defdb;
+  color: #071314;
+}
+.marker-study .offset-map button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #fff;
+  background: #eedfff;
+  color: #18131f;
+}
+.marker-study .offset-map button:hover,
+.marker-study .offset-map button:focus-visible {
+  outline: 2px solid #ffd2ef;
+  outline-offset: 1px;
+}
+.offset-key {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin: 8px 0 0 22px;
+  color: #bfbfca;
+  font-size: 11px;
+}
+.offset-key i {
+  flex: 1;
+  height: 5px;
+  background: linear-gradient(90deg, #192c31, #285f63, #50bbb3, #7defdb);
+  border-radius: 2px;
+}
+.offset-readout {
+  display: grid;
+  gap: 4px;
+  color: #c8c8d1;
+  font-size: 13px;
+}
+.offset-readout b {
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+.offset-readout b span {
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  font-weight: 450;
+}
+.offset-readout > strong {
+  color: #96eee1;
+}
+.offset-jumps,
+.offset-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 9px;
+  margin: 12px 0;
+}
+.offset-links {
+  gap: 7px 15px;
+  font-size: 13px;
+}
+.marker-study .offset-detail p {
+  font-size: 12px;
+  color: #b8b8c5;
+}
+@container (min-width: 520px) {
+  .offset-layout {
+    grid-template-columns: minmax(0, 335px) minmax(185px, 1fr);
+    align-items: center;
+    max-width: none;
+    gap: 20px;
+  }
+}
+@container (max-width: 280px) {
+  .offset-map,
+  .offset-map [role='row'] {
+    gap: 2px;
+  }
+}

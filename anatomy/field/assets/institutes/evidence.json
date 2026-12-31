@@ -1,0 +1,320 @@
+{
+  "schema": "brainwave.institutes/1",
+  "checkedUTC": "2026-12-31",
+  "method": "GitHub REST API. Read public documentation, code and site protocols at the revisions listed. Decode the contents and verify each Git blob ID before hashing the bytes with SHA-256. A null repository license means GitHub did not identify repository-level reuse terms. Dataset terms are separate.",
+  "scope": "Human studies. Source records and methods only. No participant files, images, clinical results or subject identifiers ingested. Participant counts are reported only when a template description supplies them. No cohort overlap or individual ages were inferred.",
+  "sources": [
+    {
+      "institution": "UC Berkeley",
+      "dataset": "Bunge Lab 7T Diffusion (NexGen 7T)",
+      "doi": "10.18112/openneuro.ds008599.v1.0.0",
+      "datasetLicense": "CC0",
+      "tree": {
+        "url": "https://api.github.com/repos/OpenNeuroDatasets/ds008599/git/trees/adaa09d45652fe17b9e8a0aac7bf455d642db3d9?recursive=1",
+        "truncated": false,
+        "matchedDwiTriplets": 51,
+        "t1wSymlinks": 12,
+        "dwiImagePaths": 0,
+        "counts": "Count _dwi.bval stems with matching .bvec and .json. Count _T1w.nii with mode 120000, and paths ending _dwi.nii or _dwi.nii.gz."
+      },
+      "files": [
+        {
+          "repository": "OpenNeuroDatasets/ds008599",
+          "revision": "adaa09d45652fe17b9e8a0aac7bf455d642db3d9",
+          "path": "README",
+          "oid": "d8012321102d7894c11298f15d2129d54b72fc71",
+          "bytes": 336,
+          "sha256": "b9a1e36e8f55b488cf4e66f40a8c60b5d74772a8251526b4cf102ddb74847a37",
+          "url": "https://github.com/OpenNeuroDatasets/ds008599/blob/adaa09d45652fe17b9e8a0aac7bf455d642db3d9/README",
+          "githubRepositoryLicense": null
+        },
+        {
+          "repository": "OpenNeuroDatasets/ds008599",
+          "revision": "adaa09d45652fe17b9e8a0aac7bf455d642db3d9",
+          "path": "dataset_description.json",
+          "oid": "499d556c0664a1cbd324f8d253d89c91b6edf6a5",
+          "bytes": 233,
+          "sha256": "9f8d6dc475d072be0071cdf6da35ad4a7a15bb9dd1985d28177e38e0c2b20512",
+          "url": "https://github.com/OpenNeuroDatasets/ds008599/blob/adaa09d45652fe17b9e8a0aac7bf455d642db3d9/dataset_description.json",
+          "githubRepositoryLicense": null
+        }
+      ]
+    },
+    {
+      "institution": "Stanford",
+      "labProfile": {
+        "url": "https://api.github.com/users/yeatmanlab",
+        "bio": "Brain Development & Education Lab at Stanford",
+        "blog": "https://www.brainandeducation.com/",
+        "login": "yeatmanlab",
+        "name": "Yeatman Lab"
+      },
+      "study": "Yeatman, Wandell and Mezer (2014). Lifespan maturation and degeneration of human brain white matter.",
+      "limits": "GPL v2 code. Dataset permissions not established. Defaults only, no model run.",
+      "defaults": {
+        "nodesInclusive": [
+          30,
+          70
+        ],
+        "nodeCount": 41,
+        "models": [
+          "quadratic",
+          "piecewise2",
+          "lowess20",
+          "piecewisenoflat",
+          "poisson"
+        ],
+        "bootstrapArgument": 500,
+        "crossValidation": true
+      },
+      "files": [
+        {
+          "repository": "yeatmanlab/lifespan",
+          "revision": "e6165d7176024d18f4f1c9513aa6d0dd1778672e",
+          "path": "README.txt",
+          "oid": "b3dd0d84b71ebcb278a8188189fb7c10f3aa80fe",
+          "bytes": 1312,
+          "sha256": "959da3d4ec20fdff808dd11d160e489c93894f281bb29247c6fb39c38c97b57c",
+          "url": "https://github.com/yeatmanlab/lifespan/blob/e6165d7176024d18f4f1c9513aa6d0dd1778672e/README.txt",
+          "githubRepositoryLicense": "GPL-2.0"
+        },
+        {
+          "repository": "yeatmanlab/lifespan",
+          "revision": "e6165d7176024d18f4f1c9513aa6d0dd1778672e",
+          "path": "LICENSE",
+          "oid": "22fbe5dbacbe58748f688cac277d917aebb467b4",
+          "bytes": 18025,
+          "sha256": "a01259a1b522cf0de95824f9860613b453153eebac468e96196d5d7dba84786c",
+          "url": "https://github.com/yeatmanlab/lifespan/blob/e6165d7176024d18f4f1c9513aa6d0dd1778672e/LICENSE",
+          "githubRepositoryLicense": "GPL-2.0"
+        },
+        {
+          "repository": "yeatmanlab/lifespan",
+          "revision": "e6165d7176024d18f4f1c9513aa6d0dd1778672e",
+          "path": "nc_ModelSelection.m",
+          "oid": "167b21b9b7e8f578346460fb47a646deed45be4f",
+          "bytes": 6440,
+          "sha256": "ab16731eb0325af9edfce795b7584b6dcad67aa5caefbea2d9774282ea24937b",
+          "url": "https://github.com/yeatmanlab/lifespan/blob/e6165d7176024d18f4f1c9513aa6d0dd1778672e/nc_ModelSelection.m",
+          "githubRepositoryLicense": "GPL-2.0"
+        },
+        {
+          "repository": "yeatmanlab/lifespan",
+          "revision": "e6165d7176024d18f4f1c9513aa6d0dd1778672e",
+          "path": "nc_FitAndEvaluateModels.m",
+          "oid": "b9a8903f1e92d1efb5f549179bf8b2a850cf45d2",
+          "bytes": 11746,
+          "sha256": "7ffae16221c51c6fb7e0d89eb80671586ca701a0834b71bcab8c7ddf200ed242",
+          "url": "https://github.com/yeatmanlab/lifespan/blob/e6165d7176024d18f4f1c9513aa6d0dd1778672e/nc_FitAndEvaluateModels.m",
+          "githubRepositoryLicense": "GPL-2.0"
+        },
+        {
+          "repository": "mezera/mrQ",
+          "revision": "6acb9c31825dea7ebb7fb567a988385521bfbb9b",
+          "path": "README.md",
+          "oid": "1dca02ce72bc89bfeb0e685d756100dd63acf642",
+          "bytes": 3327,
+          "sha256": "1005918f05b1b87764f5c5df78fa8db2b982bf65078027903de48bca02ad4333",
+          "githubRepositoryLicense": "MIT",
+          "url": "https://github.com/mezera/mrQ/blob/6acb9c31825dea7ebb7fb567a988385521bfbb9b/README.md"
+        }
+      ],
+      "paperLocator": "https://doi.org/10.1038/ncomms5932"
+    },
+    {
+      "institution": "Barrow Neurological Institute, Phoenix, Arizona",
+      "dataset": "ABIDE II",
+      "doi": "10.1038/sdata.2017.10",
+      "site": "BNI 1",
+      "limits": "ABIDE II site metadata from FCP-INDI. No permission inferred for redistribution of study data or code. Site name and dataset citations cross-checked using the linked secondary analysis README.",
+      "protocol": {
+        "scanner": "Philips Ingenia",
+        "tesla": 3,
+        "sequence": "MPRAGE",
+        "sagittalSlices": 170,
+        "acquisitionPixelSpacingMm": [
+          1.1,
+          1.1
+        ],
+        "reconstructedVoxelMm": [
+          1.05,
+          1.05,
+          1.2
+        ],
+        "restEpiMeasurements": 120,
+        "restRepetitionSeconds": 3,
+        "matchingDtiRows": 0
+      },
+      "files": [
+        {
+          "repository": "FCP-INDI/indi_bidsification",
+          "revision": "f45c831f78c58b4525222f8a9d6c0a6b0500792d",
+          "path": "ABIDE2/anat_abide2_scan_params.csv",
+          "oid": "6aed94aeb9b27093dc2e1e3a8826dd58423682d5",
+          "sha256": "46ee0025c6cbef1779d1901113e751d3bd2190f63b1f5d4e55563d776fbde174",
+          "bytes": 3872,
+          "url": "https://github.com/FCP-INDI/indi_bidsification/blob/f45c831f78c58b4525222f8a9d6c0a6b0500792d/ABIDE2/anat_abide2_scan_params.csv",
+          "githubRepositoryLicense": null
+        },
+        {
+          "repository": "FCP-INDI/indi_bidsification",
+          "revision": "f45c831f78c58b4525222f8a9d6c0a6b0500792d",
+          "path": "ABIDE2/rest_abide2_scan_params.csv",
+          "oid": "e73ad48fdc5e19984bafeb9a0716c8093e1ada05",
+          "sha256": "8e131ab8717da921f6d1377c59e16d98d2a8f546890d2849eed27b184937f405",
+          "bytes": 12697,
+          "url": "https://github.com/FCP-INDI/indi_bidsification/blob/f45c831f78c58b4525222f8a9d6c0a6b0500792d/ABIDE2/rest_abide2_scan_params.csv",
+          "githubRepositoryLicense": null
+        },
+        {
+          "repository": "FCP-INDI/indi_bidsification",
+          "revision": "f45c831f78c58b4525222f8a9d6c0a6b0500792d",
+          "path": "ABIDE2/dti_abide2_scan_params.csv",
+          "oid": "c4d954407036e3e1c2d830434566d40c12bc8477",
+          "sha256": "76065f0913a600f134941f7564dc11f20479e87d1ded64273e6cbe696b9fb6bb",
+          "bytes": 1336,
+          "url": "https://github.com/FCP-INDI/indi_bidsification/blob/f45c831f78c58b4525222f8a9d6c0a6b0500792d/ABIDE2/dti_abide2_scan_params.csv",
+          "githubRepositoryLicense": null
+        },
+        {
+          "repository": "laurabravo97/dynamic_functional_connectivity_analysis",
+          "revision": "18d7b464a95da53e1028b07b5f9f60bb98c66908",
+          "path": "README.md",
+          "oid": "b0dd51def817a6771a7fad9783be642fa3c793a5",
+          "bytes": 1710,
+          "sha256": "41a52f0c9dc7e612ffd90e9d355f51808104f396741543876f378301e73069e6",
+          "url": "https://github.com/laurabravo97/dynamic_functional_connectivity_analysis/blob/18d7b464a95da53e1028b07b5f9f60bb98c66908/README.md",
+          "githubRepositoryLicense": null
+        }
+      ]
+    }
+  ],
+  "developmentalTemplates": [
+    {
+      "id": "dhcpVol",
+      "credit": "Schuh A et al. (2018)",
+      "species": "Homo sapiens",
+      "ageUnits": "postmenstrual weeks",
+      "targetAges": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "evidence": "MODELED",
+      "templateflowVersion": "2.0.0",
+      "licenseDeclared": "CC-BY-4.0",
+      "paper": "https://doi.org/10.1101/251512",
+      "data": "https://doi.org/10.12751/g-node.d2b353",
+      "reportedParticipants": 275,
+      "method": "Age-weighted groupwise MRI registration and averaging",
+      "shape": [
+        202,
+        274,
+        217
+      ],
+      "voxelMm": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "structures": 87,
+      "tissueClasses": 9,
+      "licenseScope": "TemplateFlow reports matching terms in the source repository and DOI record.",
+      "files": [
+        {
+          "repository": "templateflow/tpl-dhcpVol",
+          "revision": "174b41fcbbab79fae3b329be7dcbfe313dee1352",
+          "path": "LICENSE",
+          "oid": "ff25433e45c3428f009f6b8bc3d529659070f9b1",
+          "bytes": 18692,
+          "sha256": "fcd92fbf562899c7ef87ad18cdb8cc3439823d6d04d248022145895158e3e091",
+          "url": "https://github.com/templateflow/tpl-dhcpVol/blob/174b41fcbbab79fae3b329be7dcbfe313dee1352/LICENSE",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        },
+        {
+          "repository": "templateflow/tpl-dhcpVol",
+          "revision": "174b41fcbbab79fae3b329be7dcbfe313dee1352",
+          "path": "template_description.json",
+          "oid": "4a46c1bced0a72ab073dffbaed4bf0bd80a88005",
+          "bytes": 2321,
+          "sha256": "ab954a55971f5eaf54bbe6b8fa1820fd26f1645ea77a56a56a94cdbc328c9ef4",
+          "url": "https://github.com/templateflow/tpl-dhcpVol/blob/174b41fcbbab79fae3b329be7dcbfe313dee1352/template_description.json",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        },
+        {
+          "repository": "templateflow/tpl-dhcpVol",
+          "revision": "174b41fcbbab79fae3b329be7dcbfe313dee1352",
+          "path": "README.md",
+          "oid": "6ea68957fae1c2d70e8c36add7f80203503c3994",
+          "bytes": 11745,
+          "sha256": "99c20e4532e418c507d7c96d5ee84377e6948c2f0ddc1e6da1d4179d8cf2ba8b",
+          "url": "https://github.com/templateflow/tpl-dhcpVol/blob/174b41fcbbab79fae3b329be7dcbfe313dee1352/README.md",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "id": "dhcpAsym",
+      "credit": "Bozek J et al. (2018)",
+      "species": "Homo sapiens",
+      "ageUnits": "postmenstrual weeks",
+      "targetAges": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "evidence": "MODELED",
+      "templateflowVersion": "2.0.0",
+      "licenseDeclared": "CC-BY-4.0",
+      "paper": "https://doi.org/10.1016/j.neuroimage.2018.06.018",
+      "reportedParticipants": 270,
+      "method": "Multimodal Surface Matching, driven by curvature, with age-weighted averaging",
+      "regionsPerHemisphere": 16,
+      "licenseScope": "TemplateFlow asserts CC BY 4.0 but reports no explicit license from the original dHCP surface authors. Metadata only.",
+      "files": [
+        {
+          "repository": "templateflow/tpl-dhcpAsym",
+          "revision": "7bbcea034ce0ae86707eac55f473b2a14a933f18",
+          "path": "LICENSE",
+          "oid": "2b0e17121b13848d54404534ad05faefdc56421e",
+          "bytes": 18693,
+          "sha256": "7e489b80de6193d4a3faf591d28aaa9b69c786894a75c41e719e6b02c8ca68aa",
+          "url": "https://github.com/templateflow/tpl-dhcpAsym/blob/7bbcea034ce0ae86707eac55f473b2a14a933f18/LICENSE",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        },
+        {
+          "repository": "templateflow/tpl-dhcpAsym",
+          "revision": "7bbcea034ce0ae86707eac55f473b2a14a933f18",
+          "path": "template_description.json",
+          "oid": "a8bfd9ba6fb7bc3501b53e86a9f702b5d45ef877",
+          "bytes": 2220,
+          "sha256": "b5fe6f92474218b0f593fefbd44285e8fc41f186a9307af2df85f84568b0aab4",
+          "url": "https://github.com/templateflow/tpl-dhcpAsym/blob/7bbcea034ce0ae86707eac55f473b2a14a933f18/template_description.json",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        },
+        {
+          "repository": "templateflow/tpl-dhcpAsym",
+          "revision": "7bbcea034ce0ae86707eac55f473b2a14a933f18",
+          "path": "README.md",
+          "oid": "a0c391ed92d1d40a79bc0f92634643913dbe20b3",
+          "bytes": 12591,
+          "sha256": "f34e7b7085bcfe79f0cf009cdebdf5a870e411ca1d257175362abc25c75452d3",
+          "url": "https://github.com/templateflow/tpl-dhcpAsym/blob/7bbcea034ce0ae86707eac55f473b2a14a933f18/README.md",
+          "githubRepositoryLicense": "CC-BY-4.0"
+        }
+      ]
+    }
+  ]
+}

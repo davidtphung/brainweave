@@ -2,7 +2,7 @@ name: Brainwave Observatory
 on:
   workflow_dispatch:
   push:
-    paths: ['.github/workflows/observe.yml', 'monitor/*.py']
+    paths: ['.github/workflows/observe.yml', 'monitor/*.py', 'physics/model.js', 'physics/test-model.mjs']
   schedule:
     - cron: '17 */6 * * *'
 concurrency: observatory
@@ -15,7 +15,19 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          sparse-checkout: monitor
+          sparse-checkout: |
+            monitor
+            physics
+      - name: Check membrane, dipole, noise and proton equations
+        shell: bash
+        run: |
+          node --test --test-reporter=tap physics/test-model.mjs | tee "$RUNNER_TEMP/models.tap"
+          passed=$(awk '/^# pass /{print $3}' "$RUNNER_TEMP/models.tap")
+          total=$(awk '/^# tests /{print $3}' "$RUNNER_TEMP/models.tap")
+          test "$passed" -ge 9
+          test "$passed" = "$total"
+          echo "MODEL_TESTS=$passed" >> "$GITHUB_ENV"
+          echo "::notice::$passed numerical model checks passed"
       - name: Verify detector and transfer split
         run: cd monitor && python3 -B -m unittest test_quality test_expert
       - name: Replay public recordings
@@ -43,6 +55,7 @@ jobs:
           x=json.load(open('/tmp/result.json'))
           expected={f'S{i:03}' for i in range(1,21)} | {'UCI'}
           assert {i['id'] for i in x['records']} == expected and not x['errors'], x['errors']
+          assert x['modelChecks']['passed']>=9 and len(x['routes'])==x['routeCount']
           assert all(s['tls'] for s in x['routes'].values())
           if not all(s['redirect'] for s in x['routes'].values()):
               print('::warning::HTTP enforcement missing. See Pages settings.')

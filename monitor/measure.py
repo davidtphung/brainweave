@@ -37,7 +37,12 @@ def transfer(cohort):
 
 def probe():
     out=dict(run=os.environ['GITHUB_RUN_ID'],revision=os.environ['GITHUB_SHA'],records=[],errors=[],routes={})
-    for path in ['/','/signal.html','/monitor/']:
+    paths=['/','/signal.html','/monitor/','/physics/']
+    out['routeCount']=len(paths)
+    if os.getenv('MODEL_TESTS'):
+        out['modelChecks']={'passed':int(os.environ['MODEL_TESTS']),
+                            'sha256':hashlib.sha256(open('physics/model.js','rb').read()).hexdigest()}
+    for path in paths:
         url='brainwave.davidtphung.com'+path
         try:
             status=subprocess.check_output(['curl','-sS','--max-time','12','-o','/dev/null','-w','%{http_code} %{redirect_url}','http://'+url]).decode()

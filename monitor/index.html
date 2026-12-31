@@ -104,6 +104,11 @@ button:disabled{cursor:progress}
 <details><summary>Measure this tab</summary><p>120 frame intervals on the dashboard. This measures browser scheduling without Galaxy rendering.</p>
 <button id="test">Run locally</button> <output id="fps"></output></details>
 </section>
+<section id="models">
+<div class="line"><h2>Model checks</h2><a href="/physics/">Open Physics Lab →</a></div>
+<div id="modelStatus"><p>Waiting for a runner measurement…</p></div>
+<p>These tests check numerical predictions for a membrane, a current dipole, recorder noise and proton spin. Agreement with equations does not establish agreement with brain recordings.</p>
+</section>
 <section id="logs">
 <div class="line"><h2>Run history</h2><a href="https://github.com/davidtphung/brainweave/commits/observations/">Archive</a></div>
 <p>Scheduled every six hours. The dashboard checks every five minutes. Repeated runs reuse recordings.</p>
@@ -216,6 +221,10 @@ function archive(row){
   add(d,'a','GitHub run '+row.run+'').href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
   for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
   if(row.sleep)sleepEvidence(d,row)
+  if(row.modelChecks){
+   link(add(d,'p',''),row.modelChecks.passed+' numerical model checks passed',github+'blob/'+row.revision+'/physics/test-model.mjs')
+   digest(d,row.modelChecks.sha256)
+  }
   for(const item of row.records){
    const rec=add(d,'details','')
    add(rec,'summary',item.id+' · '+num(item.samples)+' samples · '+(item.cohort||'replay'))
@@ -240,8 +249,14 @@ async function update(){
  el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+stamp(x.utc)
  if(last===x.utc)return
  for(const id of ['metrics','results','historyList','qc'])el(id).replaceChildren()
- for(const [label,value] of [['Replay recordings',x.records.length],['Replay samples',num(sum(x.records,'samples'))],['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3']]){
+ for(const [label,value] of [['Replay recordings',x.records.length],['Replay samples',num(sum(x.records,'samples'))],['HTTPS content',routes.filter(a=>a.tls).length+' / '+(x.routeCount||3)],['HTTP redirects',routes.filter(a=>a.redirect).length+' / '+(x.routeCount||3)]]){
   const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
+ const models=el('modelStatus')
+ models.replaceChildren()
+ if(x.modelChecks){
+   add(models,'strong',x.modelChecks.passed+' passed')
+   link(models,'Inspect the tests · '+stamp(x.utc),github+'blob/'+x.revision+'/physics/test-model.mjs')
+ }else add(models,'p','No model test receipt in this run.')
  validation(x.records)
  rows.forEach(archive)
  sleep(x)

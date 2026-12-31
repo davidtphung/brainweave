@@ -1,0 +1,891 @@
+{
+  "schema": "brainwave.humanem/1",
+  "date": "2026-12-31",
+  "species": "Homo sapiens",
+  "n": 1,
+  "sample": "One temporal cortex fragment from one person. One selected field.",
+  "evidence": "MEASURED",
+  "method": "Serial electron microscopy, grayscale intensities from a secondary Matplotlib 3.5.1 PNG export.",
+  "credit": "Lichtman laboratory at Harvard University and Connectomics at Google. Shapson-Coe et al., Science (2024). PNG stack by Shawn Handran.",
+  "paper": "https://doi.org/10.1126/science.adk4858",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "https://h01-release.storage.googleapis.com/data.html",
+  "volume": "gs://h01-release/data/20210601/4nm_raw",
+  "repo": "https://github.com/shandran/h01-volume/tree/5c948d176490b24b4740cd833e88bcf088ae4d58",
+  "revision": "5c948d176490b24b4740cd833e88bcf088ae4d58",
+  "verification": "Pinned GitHub PNGs and secondary H01 reuse notices. Direct cloud access unavailable. Original intensity calibration and export recipe unknown.",
+  "changes": "Brainwave retained one channel after verifying opaque, equal RGB. No pixel edits, filtering or resampling.",
+  "interpretation": "Handran describes possible mitochondrial fission in a pyramidal dendrite. Fixed tissue cannot show a dynamic event.",
+  "contextSegment": "56435933442",
+  "contextLayer": "c3",
+  "contextPosition": [
+    401853.09375,
+    145458.5,
+    3760.5
+  ],
+  "contextPitchNm": [
+    8,
+    8,
+    33
+  ],
+  "nominalPitchNm": [
+    4,
+    4,
+    33
+  ],
+  "frame": "Local PNG columns right, rows down, filename section number ascending. Nominal pitch based on source and a single screenshot check. Context position is a viewer reference only.",
+  "registration": "GAP",
+  "limits": "No verified transform, vessel, axon endpoint, synapse, cell mask, partner or functional annotation in these images.",
+  "encoding": "uint8, row-major, x + width * y, zero-based",
+  "width": 1000,
+  "height": 1000,
+  "depth": 37,
+  "first": 3737,
+  "last": 3773,
+  "focus": 3760,
+  "references": {
+    "description.md": {
+      "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/README.md",
+      "bytes": 22820,
+      "gitBlob": "ccab288a1b96ab7a17ac2fc904b8905c797a713a",
+      "sha256": "75bc4393bea1e2657ebbe3248f6ed28e304dc44bd0a20814ceb3693e92b15fd6"
+    },
+    "context.png": {
+      "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/img/h01_mitochondria_fission_screenshot.png",
+      "bytes": 1238441,
+      "gitBlob": "bee21ea02a4a0939cc182b31264fc838ba1b1f97",
+      "sha256": "50a87141e83760b773e4f496b35c21ea92c37140f14eef19ce1fb3447d5e3f81"
+    },
+    "terms.md": {
+      "url": "https://raw.githubusercontent.com/shandran/em-stack-generator/82934c7e226e401c3384b74c728efc8d72a0e11a/README.md",
+      "bytes": 7079,
+      "gitBlob": "1d0a4b76f8d2cee9d8a750975d0d99566dbe85c1",
+      "sha256": "986e49e1030ae1d38827cfa19c548883c437a16e0cd57d478d5fb3f68e59afd3"
+    },
+    "resolution.txt": {
+      "url": "https://raw.githubusercontent.com/shandran/em-stack-generator/82934c7e226e401c3384b74c728efc8d72a0e11a/helpers/volume_registry.py",
+      "bytes": 20402,
+      "gitBlob": "440ebd4d2954cf62110ebabe6cbd49f5aba95066",
+      "sha256": "2f5d79591396feb5fb4197aa22d918f0b80f4d3634e6936627f22f2bd489e7cd"
+    }
+  },
+  "planes": [
+    {
+      "z": 3737,
+      "file": "3737.bin",
+      "bytes": 1000000,
+      "sha256": "7896b8e0077a6c0f9f7532975e053e7e3556407b491aeaf2abe53e5730839ec2",
+      "min": 0,
+      "max": 255,
+      "mean": 127.241627,
+      "levels": 232,
+      "black": 19358,
+      "white": 21616,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3737.png",
+        "bytes": 2747098,
+        "gitBlob": "3024b9dbcadc97fe0d9eca7469c9d72277b45f2c",
+        "sha256": "606340e441d1260b50c5baf542ad1876bf4c74876d33226db5bf6d619186a56b"
+      }
+    },
+    {
+      "z": 3738,
+      "file": "3738.bin",
+      "bytes": 1000000,
+      "sha256": "3654dd2750419a33193e0484f6ebef6c93743854a7444930a2f95429f75f84b5",
+      "min": 0,
+      "max": 255,
+      "mean": 127.50579,
+      "levels": 232,
+      "black": 18969,
+      "white": 21071,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3738.png",
+        "bytes": 2751316,
+        "gitBlob": "da9be4faf464e0fa4fbdb3755671bee5138e5130",
+        "sha256": "46d1a5c6680361f97f846fc7aa2e4aa887dd623855a8bf92174507a718853b00"
+      }
+    },
+    {
+      "z": 3739,
+      "file": "3739.bin",
+      "bytes": 1000000,
+      "sha256": "eb5d91d3231be1a7dbd5cd566805b724459103bd15f9bc73c1da507611885472",
+      "min": 0,
+      "max": 255,
+      "mean": 127.441275,
+      "levels": 232,
+      "black": 19002,
+      "white": 21283,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3739.png",
+        "bytes": 2715308,
+        "gitBlob": "58a418f05b5dc8fee073ce3c02e7651470f0d585",
+        "sha256": "780db1db9d7db230803120431649a29c9bcbc558e4383afac3cc5ee55ad3a86d"
+      }
+    },
+    {
+      "z": 3740,
+      "file": "3740.bin",
+      "bytes": 1000000,
+      "sha256": "42a6739482c0ebf079cda200fe84c685dbd4a2765be3cac07c72cbcf6a1fa91a",
+      "min": 0,
+      "max": 255,
+      "mean": 128.234064,
+      "levels": 232,
+      "black": 19296,
+      "white": 22203,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3740.png",
+        "bytes": 2747789,
+        "gitBlob": "dc6f2744904c1f4bb883b7cb35c925b637c34a1a",
+        "sha256": "afabb5d7cc867504faa588c1649eea01ce95bd7173e3a53a8b7046f62a251ce8"
+      }
+    },
+    {
+      "z": 3741,
+      "file": "3741.bin",
+      "bytes": 1000000,
+      "sha256": "f19c30ea2eaf4eb9eafba8ff9e525e46ef94c62d4ea19ec7dc4be8b5897e9c7f",
+      "min": 0,
+      "max": 255,
+      "mean": 127.828094,
+      "levels": 232,
+      "black": 18480,
+      "white": 21531,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3741.png",
+        "bytes": 2724355,
+        "gitBlob": "922c70514a7ebfad981f512a4a3d77dc69478574",
+        "sha256": "ad0402b2567b9d231329025829dc4c80df100c2a04a3e3aaa5eeb998a5f4b99f"
+      }
+    },
+    {
+      "z": 3742,
+      "file": "3742.bin",
+      "bytes": 1000000,
+      "sha256": "01f6ebeeb9267be718a568403867c9b565c0d2f40e91fb1a6bd483357b46c988",
+      "min": 0,
+      "max": 255,
+      "mean": 127.326722,
+      "levels": 232,
+      "black": 18907,
+      "white": 20889,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3742.png",
+        "bytes": 2718284,
+        "gitBlob": "a58cc1d687a0d86b73cdcc2f62704716547d1af5",
+        "sha256": "8c05015b60ae099ac6ddfe4ed0e7dc67cd769933af04f95cb82595cbe70caa40"
+      }
+    },
+    {
+      "z": 3743,
+      "file": "3743.bin",
+      "bytes": 1000000,
+      "sha256": "6239cf0ab13a36ea7756060311a6d3678acbf3abeaabed5a35f8af5bf98f8d90",
+      "min": 0,
+      "max": 255,
+      "mean": 128.1578,
+      "levels": 232,
+      "black": 18540,
+      "white": 21647,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3743.png",
+        "bytes": 2718867,
+        "gitBlob": "5ca1286bee1afc849082f63197ad8deb711bcefe",
+        "sha256": "3a19e699c08b232ec000b8320a9ee3452ab9d540f7b9d8e71e6331d206800ef6"
+      }
+    },
+    {
+      "z": 3744,
+      "file": "3744.bin",
+      "bytes": 1000000,
+      "sha256": "90f7d96f31260140b6871b4cb4bb0e46a8899fc47685ec13cbcb69fe3c6fddc7",
+      "min": 0,
+      "max": 255,
+      "mean": 128.737194,
+      "levels": 232,
+      "black": 19405,
+      "white": 21624,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3744.png",
+        "bytes": 2750313,
+        "gitBlob": "65f78d33af1329922ff8ded7628bca3756f2a5b0",
+        "sha256": "f1dffde2106acccb5289705333cca83d29392bab31860bdab50efc59b6289a35"
+      }
+    },
+    {
+      "z": 3745,
+      "file": "3745.bin",
+      "bytes": 1000000,
+      "sha256": "dbbbfeaaca6c4b27d6b4f4e1244b0abe92813d0c4f63e41357337108c539917f",
+      "min": 0,
+      "max": 255,
+      "mean": 128.958633,
+      "levels": 232,
+      "black": 18808,
+      "white": 22009,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3745.png",
+        "bytes": 2733880,
+        "gitBlob": "d1b9eb2eb37e58f28b9cefad61a8491baba9d586",
+        "sha256": "39b9342f23050b805da3c1e5b9d30b14a8da30a480c65ea49c7bc9a4dfc4963e"
+      }
+    },
+    {
+      "z": 3746,
+      "file": "3746.bin",
+      "bytes": 1000000,
+      "sha256": "e553317e338f1a39ef032aaba35c038d357812b1f4d4c7d141d840ff5b8db825",
+      "min": 0,
+      "max": 255,
+      "mean": 129.296407,
+      "levels": 232,
+      "black": 20182,
+      "white": 22599,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3746.png",
+        "bytes": 2759898,
+        "gitBlob": "2a8d01ef75cb0be15cfe1dc7def1ab74be3c1169",
+        "sha256": "eade9a34253f2c7b6ba3135bc6764ca0107d976038c12a2915f0f07bbc8783aa"
+      }
+    },
+    {
+      "z": 3747,
+      "file": "3747.bin",
+      "bytes": 1000000,
+      "sha256": "f0f522ab5c054cdfd833c19f7f45cc65e430948ba8361e33951625f8605f55e5",
+      "min": 0,
+      "max": 255,
+      "mean": 129.449725,
+      "levels": 232,
+      "black": 18952,
+      "white": 22058,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3747.png",
+        "bytes": 2742738,
+        "gitBlob": "c3e7654c620371536a15d94e7d8cd3302837fc50",
+        "sha256": "9db760c184b12158f2e03e29975a5a2ebbb51789f3049312da3af5e56d985a8d"
+      }
+    },
+    {
+      "z": 3748,
+      "file": "3748.bin",
+      "bytes": 1000000,
+      "sha256": "8cb16a359de3de2ba41f71cd886d0158276bea864ecb1a6419a3c4196004c55a",
+      "min": 0,
+      "max": 255,
+      "mean": 128.268258,
+      "levels": 232,
+      "black": 20154,
+      "white": 21643,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3748.png",
+        "bytes": 2742654,
+        "gitBlob": "f3ca044ed653b31055e2f429741060bc0d24e6ed",
+        "sha256": "473f8031780a8e10e0f587b964902540197843b4da48aadb3b1f928681c0e37a"
+      }
+    },
+    {
+      "z": 3749,
+      "file": "3749.bin",
+      "bytes": 1000000,
+      "sha256": "bf6f70d6b6e84ddfc4a42f5afa55a6ab2fa1d303f72220a9077981f6608c3a3c",
+      "min": 0,
+      "max": 255,
+      "mean": 128.046409,
+      "levels": 232,
+      "black": 19586,
+      "white": 22044,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3749.png",
+        "bytes": 2741739,
+        "gitBlob": "b382e222e739268a5747affe63c3d8e4078bfca2",
+        "sha256": "7bbb3bccdc428532c9b8c6c22fa9ae499c46a210eae6754bdd0ddc729bd5db97"
+      }
+    },
+    {
+      "z": 3750,
+      "file": "3750.bin",
+      "bytes": 1000000,
+      "sha256": "34595d71ace21484541104c8a76ecb722c37a3a5913d3f6a291ad79c73b433bc",
+      "min": 0,
+      "max": 255,
+      "mean": 128.799399,
+      "levels": 232,
+      "black": 19476,
+      "white": 22009,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3750.png",
+        "bytes": 2749233,
+        "gitBlob": "1171ab2ceb87a32b884b69b3f2f0be77afd59ad5",
+        "sha256": "c00bf7af406bdc4671c6493f1eb401097bb9429d9f4e42f3deb0deb57c65329a"
+      }
+    },
+    {
+      "z": 3751,
+      "file": "3751.bin",
+      "bytes": 1000000,
+      "sha256": "013d2a822638fc625445f75ef4a19c84f67c73315e13a921c62ee18db060251e",
+      "min": 0,
+      "max": 255,
+      "mean": 129.386968,
+      "levels": 232,
+      "black": 18535,
+      "white": 22329,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3751.png",
+        "bytes": 2749394,
+        "gitBlob": "9774c8b0055f2f8a987df4af0ebf81aac9441570",
+        "sha256": "8c71741d70198b5af98ba8db70e300a5cea66fb45902897c6356ad868e484b7c"
+      }
+    },
+    {
+      "z": 3752,
+      "file": "3752.bin",
+      "bytes": 1000000,
+      "sha256": "9d1a662c394e221daa09116295554a778b863f42cc9ba0a83bb1e19163534344",
+      "min": 0,
+      "max": 255,
+      "mean": 129.202421,
+      "levels": 232,
+      "black": 19481,
+      "white": 22410,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3752.png",
+        "bytes": 2754681,
+        "gitBlob": "945bbcd3dcd4547fa357335e8d7b0f617688667f",
+        "sha256": "2f3f84c150b8846b40421528cd8878a802121fbc0455ac38f81885d51b3e7c46"
+      }
+    },
+    {
+      "z": 3753,
+      "file": "3753.bin",
+      "bytes": 1000000,
+      "sha256": "3a99a451cf08939b20a351a1f6a5e0a8693b3b27b6e10a45a33e72ee9fc272fd",
+      "min": 0,
+      "max": 255,
+      "mean": 128.595382,
+      "levels": 232,
+      "black": 18631,
+      "white": 21959,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3753.png",
+        "bytes": 2738734,
+        "gitBlob": "6bfc7f9d931538ff7183fee92acfe3e28af65312",
+        "sha256": "ed966fabb9dc2de4f4d5843ca50a626fe34ac6b1d6cafdfeaee1817710a0ce3d"
+      }
+    },
+    {
+      "z": 3754,
+      "file": "3754.bin",
+      "bytes": 1000000,
+      "sha256": "6ecf3f62659cd3e08c38aa8c286b540f42aabdf00de4c5aa70b1964b13990ec9",
+      "min": 0,
+      "max": 255,
+      "mean": 128.525747,
+      "levels": 232,
+      "black": 19053,
+      "white": 21627,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3754.png",
+        "bytes": 2738278,
+        "gitBlob": "ae2b55485085f16469708448ed3d6e6d94d732ec",
+        "sha256": "6c7c70ee0ad6cf6e3fdd04ad9b2b42c5541f2ac0f79fb4b785c036b97d28b526"
+      }
+    },
+    {
+      "z": 3755,
+      "file": "3755.bin",
+      "bytes": 1000000,
+      "sha256": "a7958a1926db6e1841c07c8e3c3c34783802b4f2ec7273996aad312cdafcb47c",
+      "min": 0,
+      "max": 255,
+      "mean": 129.816062,
+      "levels": 232,
+      "black": 18615,
+      "white": 22602,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3755.png",
+        "bytes": 2747656,
+        "gitBlob": "738d85f5a178b6917c4a8ead2bc9c4fb94832cd6",
+        "sha256": "0cffdde75be264841bac376afb0606d53a5fd578d8bee10a57a7d3f8dfb01534"
+      }
+    },
+    {
+      "z": 3756,
+      "file": "3756.bin",
+      "bytes": 1000000,
+      "sha256": "13a54399fd7a654dd51a200f16633b488d477ad9a4bca49e9393928b74713631",
+      "min": 0,
+      "max": 255,
+      "mean": 128.356614,
+      "levels": 232,
+      "black": 19547,
+      "white": 22041,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3756.png",
+        "bytes": 2749470,
+        "gitBlob": "5443253f84cf4d8317447861988b196a4e1ab4c8",
+        "sha256": "d824270a2dcd1b8fc0f931e862b834bfd3308cb6164f8639a0a12e9156395940"
+      }
+    },
+    {
+      "z": 3757,
+      "file": "3757.bin",
+      "bytes": 1000000,
+      "sha256": "52b72c76b204ae5e1560a0c047c09876e1e436ab45be311ec0ee2a0edfdf60e4",
+      "min": 0,
+      "max": 255,
+      "mean": 128.360915,
+      "levels": 232,
+      "black": 17880,
+      "white": 20962,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3757.png",
+        "bytes": 2717445,
+        "gitBlob": "bec1ed15e5679f4c2fc948829f2dfabfee23f69f",
+        "sha256": "5c8d3555e10891050cf74ca8040d30e3e57acdf8327da2781a3e5cd4518ffe3f"
+      }
+    },
+    {
+      "z": 3758,
+      "file": "3758.bin",
+      "bytes": 1000000,
+      "sha256": "2223b034cae44cbbe9cb79c68608661836d938ae0e48b8e5e3acd96f5637c6ea",
+      "min": 0,
+      "max": 255,
+      "mean": 128.225131,
+      "levels": 232,
+      "black": 19676,
+      "white": 21764,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3758.png",
+        "bytes": 2732386,
+        "gitBlob": "7a1aecc820df2f93452b550de2e3226ee2a59dd6",
+        "sha256": "4457c87f933c8d8ccdc5fce1db046dcc8e90c9a82344a6d28777b383587f83e6"
+      }
+    },
+    {
+      "z": 3759,
+      "file": "3759.bin",
+      "bytes": 1000000,
+      "sha256": "99ca512199902f8a29c39b2712e7dfe9e0ac78b4a21a0740c5f1a74c4bca6ce8",
+      "min": 0,
+      "max": 255,
+      "mean": 127.80378,
+      "levels": 232,
+      "black": 19263,
+      "white": 21299,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3759.png",
+        "bytes": 2733686,
+        "gitBlob": "891b9c6a63aca93702cc1642b0891a9451936381",
+        "sha256": "ab1d4dfcbeb8fdd090ebcb64d14c4dc65fb6edd4c227e830e9d490fede5e7d1e"
+      }
+    },
+    {
+      "z": 3760,
+      "file": "3760.bin",
+      "bytes": 1000000,
+      "sha256": "3afcd602dec818ed0a0f29d884aabef11b7f227833cb462a0bc9b2f621dafdaf",
+      "min": 0,
+      "max": 255,
+      "mean": 128.619271,
+      "levels": 232,
+      "black": 19021,
+      "white": 21284,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3760.png",
+        "bytes": 2726594,
+        "gitBlob": "5258638e38327af82a2787f2b71274ece6e205e6",
+        "sha256": "7f0797b8243753eaa926425795f6a028965e43c7e79dacfa45567a7533d1bb36"
+      }
+    },
+    {
+      "z": 3761,
+      "file": "3761.bin",
+      "bytes": 1000000,
+      "sha256": "1abcffa9059bebb686f4bdbf24dd7c3aedaa32ea932b1050583ca463c9e44ea8",
+      "min": 0,
+      "max": 255,
+      "mean": 127.961322,
+      "levels": 232,
+      "black": 18654,
+      "white": 21422,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3761.png",
+        "bytes": 2705841,
+        "gitBlob": "037adbea56040e889c13c7c1f7a4f6a99127d640",
+        "sha256": "90e43464fc3bd43c0be9b30a850225d384fd3e0a21acfd58183d9fc596a276a6"
+      }
+    },
+    {
+      "z": 3762,
+      "file": "3762.bin",
+      "bytes": 1000000,
+      "sha256": "201332ccd1837c86e3a897b62273e515fa4fa266161ab33a1594fa51ed4884be",
+      "min": 0,
+      "max": 255,
+      "mean": 128.148299,
+      "levels": 232,
+      "black": 19039,
+      "white": 21786,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3762.png",
+        "bytes": 2695482,
+        "gitBlob": "0a89bec295cec26e96869258b7909fa85a2cb264",
+        "sha256": "ca484231a6f847095fca4de02667407163caa69e5f346681ac2a2b3c07bb78aa"
+      }
+    },
+    {
+      "z": 3763,
+      "file": "3763.bin",
+      "bytes": 1000000,
+      "sha256": "a93194bc7e2afe3f5cf5e9e711272010898b73a696d89231b85a921e0e37dc8d",
+      "min": 0,
+      "max": 255,
+      "mean": 128.574801,
+      "levels": 232,
+      "black": 18569,
+      "white": 21338,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3763.png",
+        "bytes": 2714993,
+        "gitBlob": "736e08c2ebe56945bc84dd54a20738e225c21aeb",
+        "sha256": "8bd57418d996f3b56ad21b45ee9458d1563511cec49394b4766f65c96a30bb67"
+      }
+    },
+    {
+      "z": 3764,
+      "file": "3764.bin",
+      "bytes": 1000000,
+      "sha256": "67bf0ee30ce68cfac72176e9b1c249d47d2a81ed922ec3bd69e20848649ce4e0",
+      "min": 0,
+      "max": 255,
+      "mean": 128.126685,
+      "levels": 232,
+      "black": 18676,
+      "white": 21523,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3764.png",
+        "bytes": 2726082,
+        "gitBlob": "92cb9af67bbcf1c3d12bd79e0f9280d3bdcb9847",
+        "sha256": "dd7c778c0ed3a7343db1517520ae99634eb953924e47b6693fa7392dd7b077db"
+      }
+    },
+    {
+      "z": 3765,
+      "file": "3765.bin",
+      "bytes": 1000000,
+      "sha256": "55b61ddda830fa3a1e24843e23088135445c5e30ecf06529789631f53c293ea7",
+      "min": 0,
+      "max": 255,
+      "mean": 128.298955,
+      "levels": 232,
+      "black": 20073,
+      "white": 22535,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3765.png",
+        "bytes": 2752194,
+        "gitBlob": "aefbed013b29c4deaec872109a3e6589b578bf73",
+        "sha256": "8db208c3bf0912e976026937e4d04039030eeca0fc1685ce3fdf039dfe646e55"
+      }
+    },
+    {
+      "z": 3766,
+      "file": "3766.bin",
+      "bytes": 1000000,
+      "sha256": "79125c2eb762e1329cad1a5059cb8ac24eff4ddfe16252fa7d6dec30eef6674e",
+      "min": 0,
+      "max": 255,
+      "mean": 127.210959,
+      "levels": 232,
+      "black": 18780,
+      "white": 21471,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3766.png",
+        "bytes": 2729584,
+        "gitBlob": "d955f2a4a63b7f5223d5e062a7fedb1b4dec4b42",
+        "sha256": "501c76011c9f508fcd1bcbf41cb97b647d9c001c9f574773237ce2530091d7d6"
+      }
+    },
+    {
+      "z": 3767,
+      "file": "3767.bin",
+      "bytes": 1000000,
+      "sha256": "c01ff2241975d264aedc14cd4bb50f778df975c79970cf38ac24b4e589d5e39a",
+      "min": 0,
+      "max": 255,
+      "mean": 127.887207,
+      "levels": 232,
+      "black": 19624,
+      "white": 21912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3767.png",
+        "bytes": 2752667,
+        "gitBlob": "9d024394707e9352c63733d2596848b629565cfd",
+        "sha256": "71ab5871a836388a7d3109d91fccb31a09bf795bd56bf91bf72e3b2ef212b56a"
+      }
+    },
+    {
+      "z": 3768,
+      "file": "3768.bin",
+      "bytes": 1000000,
+      "sha256": "424e2a1f20994591b5b9d9c21e21ca2ae85ef7b00e72ad02b68ef8d40fd345c3",
+      "min": 0,
+      "max": 255,
+      "mean": 128.601479,
+      "levels": 232,
+      "black": 20366,
+      "white": 22446,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3768.png",
+        "bytes": 2768092,
+        "gitBlob": "5e5edbdf74abc459deb8435eb6ab298f17409705",
+        "sha256": "024dee0948473cc08bd190ec169b52f78aaed6df9a1e70473ae8436b3b779bc9"
+      }
+    },
+    {
+      "z": 3769,
+      "file": "3769.bin",
+      "bytes": 1000000,
+      "sha256": "7c77743e000f58636cdc6032651a6510b58085461747fe67c1d3bd78b0d519ba",
+      "min": 0,
+      "max": 255,
+      "mean": 128.903132,
+      "levels": 232,
+      "black": 19972,
+      "white": 22086,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3769.png",
+        "bytes": 2758189,
+        "gitBlob": "a10bab218ec4fcf5c6d2662454e8b66d470a925b",
+        "sha256": "15d73b5b2fddc208215f38bc347334cad44449e451bce369bfdd9e44f6f5dea2"
+      }
+    },
+    {
+      "z": 3770,
+      "file": "3770.bin",
+      "bytes": 1000000,
+      "sha256": "889fbc3423b5ba6ab88c3da7586dec6dd24a7182d56733288d8f33b72e78677c",
+      "min": 0,
+      "max": 255,
+      "mean": 128.23601,
+      "levels": 232,
+      "black": 20033,
+      "white": 21999,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3770.png",
+        "bytes": 2752783,
+        "gitBlob": "bf3307c76c56d796f32bd7b2e9ff7f6cca20987b",
+        "sha256": "5f26d08e91911eb068b931a7493e067f4060813fdfcaca978744f5c7901d9afa"
+      }
+    },
+    {
+      "z": 3771,
+      "file": "3771.bin",
+      "bytes": 1000000,
+      "sha256": "8e0bdb5334f972085013355cae2bf1cb45d3f3f7cdb6d770f094b2914d8c0a46",
+      "min": 0,
+      "max": 255,
+      "mean": 128.531596,
+      "levels": 232,
+      "black": 20133,
+      "white": 21922,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3771.png",
+        "bytes": 2746536,
+        "gitBlob": "48331926cd8eac870aedae415ff5030443934bea",
+        "sha256": "3c368d7901677c3569ff499f70a620626b1aec5438782ceb646ac134dccb530c"
+      }
+    },
+    {
+      "z": 3772,
+      "file": "3772.bin",
+      "bytes": 1000000,
+      "sha256": "58df6601d65f11df847560d25afa47f805557477758f6876e8a2cfad3e45e199",
+      "min": 0,
+      "max": 255,
+      "mean": 129.002259,
+      "levels": 232,
+      "black": 19374,
+      "white": 21805,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3772.png",
+        "bytes": 2716243,
+        "gitBlob": "94c67ac64d0b8366e031ca3e56e1ffa78585b2e5",
+        "sha256": "26189e21234c3bf0b9b4f8d38bf24d97befb94692ea1da6c7fd7b46598bf50c1"
+      }
+    },
+    {
+      "z": 3773,
+      "file": "3773.bin",
+      "bytes": 1000000,
+      "sha256": "7bf0d79810769ea6fa9c5d71fd50ef342a060c4d78956fe6333ad622aec2a532",
+      "min": 0,
+      "max": 255,
+      "mean": 128.761094,
+      "levels": 232,
+      "black": 19664,
+      "white": 22252,
+      "source": {
+        "url": "https://raw.githubusercontent.com/shandran/h01-volume/5c948d176490b24b4740cd833e88bcf088ae4d58/notebooks/h01_interesting_features/image_stacks/56435933442/1000/56435933442_3773.png",
+        "bytes": 2738140,
+        "gitBlob": "2cd9c6b910a8e6aae060f1e2ce494f4af9eb66d8",
+        "sha256": "a6430f0b804ede204bb75df20e1fff7b4ed2616dbaa888448a0fbf4ffde1e9fb"
+      }
+    }
+  ],
+  "files": {
+    "3737.bin": {
+      "bytes": 1000000,
+      "sha256": "7896b8e0077a6c0f9f7532975e053e7e3556407b491aeaf2abe53e5730839ec2"
+    },
+    "3738.bin": {
+      "bytes": 1000000,
+      "sha256": "3654dd2750419a33193e0484f6ebef6c93743854a7444930a2f95429f75f84b5"
+    },
+    "3739.bin": {
+      "bytes": 1000000,
+      "sha256": "eb5d91d3231be1a7dbd5cd566805b724459103bd15f9bc73c1da507611885472"
+    },
+    "3740.bin": {
+      "bytes": 1000000,
+      "sha256": "42a6739482c0ebf079cda200fe84c685dbd4a2765be3cac07c72cbcf6a1fa91a"
+    },
+    "3741.bin": {
+      "bytes": 1000000,
+      "sha256": "f19c30ea2eaf4eb9eafba8ff9e525e46ef94c62d4ea19ec7dc4be8b5897e9c7f"
+    },
+    "3742.bin": {
+      "bytes": 1000000,
+      "sha256": "01f6ebeeb9267be718a568403867c9b565c0d2f40e91fb1a6bd483357b46c988"
+    },
+    "3743.bin": {
+      "bytes": 1000000,
+      "sha256": "6239cf0ab13a36ea7756060311a6d3678acbf3abeaabed5a35f8af5bf98f8d90"
+    },
+    "3744.bin": {
+      "bytes": 1000000,
+      "sha256": "90f7d96f31260140b6871b4cb4bb0e46a8899fc47685ec13cbcb69fe3c6fddc7"
+    },
+    "3745.bin": {
+      "bytes": 1000000,
+      "sha256": "dbbbfeaaca6c4b27d6b4f4e1244b0abe92813d0c4f63e41357337108c539917f"
+    },
+    "3746.bin": {
+      "bytes": 1000000,
+      "sha256": "e553317e338f1a39ef032aaba35c038d357812b1f4d4c7d141d840ff5b8db825"
+    },
+    "3747.bin": {
+      "bytes": 1000000,
+      "sha256": "f0f522ab5c054cdfd833c19f7f45cc65e430948ba8361e33951625f8605f55e5"
+    },
+    "3748.bin": {
+      "bytes": 1000000,
+      "sha256": "8cb16a359de3de2ba41f71cd886d0158276bea864ecb1a6419a3c4196004c55a"
+    },
+    "3749.bin": {
+      "bytes": 1000000,
+      "sha256": "bf6f70d6b6e84ddfc4a42f5afa55a6ab2fa1d303f72220a9077981f6608c3a3c"
+    },
+    "3750.bin": {
+      "bytes": 1000000,
+      "sha256": "34595d71ace21484541104c8a76ecb722c37a3a5913d3f6a291ad79c73b433bc"
+    },
+    "3751.bin": {
+      "bytes": 1000000,
+      "sha256": "013d2a822638fc625445f75ef4a19c84f67c73315e13a921c62ee18db060251e"
+    },
+    "3752.bin": {
+      "bytes": 1000000,
+      "sha256": "9d1a662c394e221daa09116295554a778b863f42cc9ba0a83bb1e19163534344"
+    },
+    "3753.bin": {
+      "bytes": 1000000,
+      "sha256": "3a99a451cf08939b20a351a1f6a5e0a8693b3b27b6e10a45a33e72ee9fc272fd"
+    },
+    "3754.bin": {
+      "bytes": 1000000,
+      "sha256": "6ecf3f62659cd3e08c38aa8c286b540f42aabdf00de4c5aa70b1964b13990ec9"
+    },
+    "3755.bin": {
+      "bytes": 1000000,
+      "sha256": "a7958a1926db6e1841c07c8e3c3c34783802b4f2ec7273996aad312cdafcb47c"
+    },
+    "3756.bin": {
+      "bytes": 1000000,
+      "sha256": "13a54399fd7a654dd51a200f16633b488d477ad9a4bca49e9393928b74713631"
+    },
+    "3757.bin": {
+      "bytes": 1000000,
+      "sha256": "52b72c76b204ae5e1560a0c047c09876e1e436ab45be311ec0ee2a0edfdf60e4"
+    },
+    "3758.bin": {
+      "bytes": 1000000,
+      "sha256": "2223b034cae44cbbe9cb79c68608661836d938ae0e48b8e5e3acd96f5637c6ea"
+    },
+    "3759.bin": {
+      "bytes": 1000000,
+      "sha256": "99ca512199902f8a29c39b2712e7dfe9e0ac78b4a21a0740c5f1a74c4bca6ce8"
+    },
+    "3760.bin": {
+      "bytes": 1000000,
+      "sha256": "3afcd602dec818ed0a0f29d884aabef11b7f227833cb462a0bc9b2f621dafdaf"
+    },
+    "3761.bin": {
+      "bytes": 1000000,
+      "sha256": "1abcffa9059bebb686f4bdbf24dd7c3aedaa32ea932b1050583ca463c9e44ea8"
+    },
+    "3762.bin": {
+      "bytes": 1000000,
+      "sha256": "201332ccd1837c86e3a897b62273e515fa4fa266161ab33a1594fa51ed4884be"
+    },
+    "3763.bin": {
+      "bytes": 1000000,
+      "sha256": "a93194bc7e2afe3f5cf5e9e711272010898b73a696d89231b85a921e0e37dc8d"
+    },
+    "3764.bin": {
+      "bytes": 1000000,
+      "sha256": "67bf0ee30ce68cfac72176e9b1c249d47d2a81ed922ec3bd69e20848649ce4e0"
+    },
+    "3765.bin": {
+      "bytes": 1000000,
+      "sha256": "55b61ddda830fa3a1e24843e23088135445c5e30ecf06529789631f53c293ea7"
+    },
+    "3766.bin": {
+      "bytes": 1000000,
+      "sha256": "79125c2eb762e1329cad1a5059cb8ac24eff4ddfe16252fa7d6dec30eef6674e"
+    },
+    "3767.bin": {
+      "bytes": 1000000,
+      "sha256": "c01ff2241975d264aedc14cd4bb50f778df975c79970cf38ac24b4e589d5e39a"
+    },
+    "3768.bin": {
+      "bytes": 1000000,
+      "sha256": "424e2a1f20994591b5b9d9c21e21ca2ae85ef7b00e72ad02b68ef8d40fd345c3"
+    },
+    "3769.bin": {
+      "bytes": 1000000,
+      "sha256": "7c77743e000f58636cdc6032651a6510b58085461747fe67c1d3bd78b0d519ba"
+    },
+    "3770.bin": {
+      "bytes": 1000000,
+      "sha256": "889fbc3423b5ba6ab88c3da7586dec6dd24a7182d56733288d8f33b72e78677c"
+    },
+    "3771.bin": {
+      "bytes": 1000000,
+      "sha256": "8e0bdb5334f972085013355cae2bf1cb45d3f3f7cdb6d770f094b2914d8c0a46"
+    },
+    "3772.bin": {
+      "bytes": 1000000,
+      "sha256": "58df6601d65f11df847560d25afa47f805557477758f6876e8a2cfad3e45e199"
+    },
+    "3773.bin": {
+      "bytes": 1000000,
+      "sha256": "7bf0d79810769ea6fa9c5d71fd50ef342a060c4d78956fe6333ad622aec2a532"
+    }
+  }
+}

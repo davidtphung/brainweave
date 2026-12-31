@@ -1,0 +1,59 @@
+{
+  "width": 320,
+  "height": 320,
+  "fieldMm": 3,
+  "encoding": "uint8, top left first, x increasing right, y down",
+  "species": "human",
+  "samples": "One field per study. Combined participant count and independence unknown.",
+  "scale": "Nominal source field only. Physical calibration and orientation are unverified.",
+  "termsSource": "https://github.com/zohrehganji/retinal-image-qc/blob/8e6b3340ed5fc15384910ea24e47bd380c6b85a8/README.md#octa-samples",
+  "termsSHA256": "5adc947d5efdf2fc72f175363f72061a23c68344a4a7c80f04c2af6816aa0042",
+  "termsScope": "DOIs and image licenses as reported by the distributor. Original archives unverified.",
+  "changes": "Extracted one of three identical PNG channels. No intensity or geometry changes.",
+  "fields": [
+    {
+      "id": "foctair",
+      "title": "Superficial plexus",
+      "source": "samples/octa_good.png",
+      "credit": "FOCTAIR · Martínez-Río et al. · via Zohreh Ganji",
+      "record": "FINAL 3X3 SUPERF SANO",
+      "doi": "10.5281/zenodo.24341396",
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "note": "The source describes a healthy eye and the superficial capillary plexus. Vessel identities and depth are unknown.",
+      "file": "foctair.bin",
+      "sourceUrl": "https://github.com/zohrehganji/retinal-image-qc/blob/8e6b3340ed5fc15384910ea24e47bd380c6b85a8/samples/octa_good.png",
+      "sourceSHA256": "6f196939e793df749106313fab562b0b7018aca476ec56c4c4fb8fda035aea48",
+      "peakRow": 275,
+      "peakDifference": 46.89375,
+      "medianDifference": 29.05
+    },
+    {
+      "id": "socta",
+      "title": "Motion artifact",
+      "source": "samples/octa_poor.png",
+      "credit": "OCTA-25K-IQA-SEG · Wang et al. · via Zohreh Ganji",
+      "record": "sOCTA-3x3-10k test split, 0/128.png",
+      "doi": "10.5281/zenodo.5075429",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "The source reports an ungradable scan. A horizontal shift interrupts the pattern near the top. Layer depth is unspecified.",
+      "file": "socta.bin",
+      "sourceUrl": "https://github.com/zohrehganji/retinal-image-qc/blob/8e6b3340ed5fc15384910ea24e47bd380c6b85a8/samples/octa_poor.png",
+      "sourceSHA256": "a05a91f21f3c704bf4c0879f2543814c47edda7b3b56dc8e948fce567020b659",
+      "peakRow": 84,
+      "peakDifference": 76.203125,
+      "medianDifference": 29.1875
+    }
+  ],
+  "files": {
+    "foctair.bin": {
+      "bytes": 102400,
+      "sha256": "f75be725033366033bdc82c94f498655b88a355d0762a2f5dfa59b246d169e4f"
+    },
+    "socta.bin": {
+      "bytes": 102400,
+      "sha256": "e022ebdae4fdcc819798d191d2fe5c51bcfc361c7a0988f306b63e5ac5c904a5"
+    }
+  }
+}

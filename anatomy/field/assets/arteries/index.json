@@ -1,0 +1,93 @@
+{
+  "schema": "brainwave.angio/1",
+  "derivedFrom": "OpenNeuro ds003949",
+  "subjects": 1,
+  "unit": "mm",
+  "release": "0b5beaf931a706b357b81da7c5072af09e7a7669",
+  "source": "https://github.com/Damseh/VascularGraph/blob/0b5beaf931a706b357b81da7c5072af09e7a7669/demo/data/mra.bin",
+  "terms": "https://github.com/Damseh/VascularGraph/blob/0b5beaf931a706b357b81da7c5072af09e7a7669/demo/SOURCES.md",
+  "input": {
+    "bytes": 2895697,
+    "sha256": "5c7a334901971cab9283a361e0c1d736fdf3fca4de8bee1d8f559cc1a987e831"
+  },
+  "blocks": {
+    "surface": {
+      "offset": 0,
+      "type": "<f4",
+      "count": 151278
+    },
+    "normals": {
+      "offset": 605112,
+      "type": "|i1",
+      "count": 151278
+    },
+    "light": {
+      "offset": 756392,
+      "type": "|u1",
+      "count": 50426
+    },
+    "triangles": {
+      "offset": 806820,
+      "type": "<u2",
+      "count": 302208
+    },
+    "nearest": {
+      "offset": 1411236,
+      "type": "<u2",
+      "count": 50426
+    },
+    "centers": {
+      "offset": 1512088,
+      "type": "<f4",
+      "count": 10065
+    },
+    "radius": {
+      "offset": 1552348,
+      "type": "<f4",
+      "count": 3355
+    },
+    "edges": {
+      "offset": 1565768,
+      "type": "<u2",
+      "count": 6652
+    },
+    "group": {
+      "offset": 1579072,
+      "type": "|u1",
+      "count": 3355
+    }
+  },
+  "raw": {
+    "bytes": 1582427,
+    "sha256": "36954fd8872c4e48f4712f6029a55951f02449d6d40db6f50678d4183c5efb50"
+  },
+  "files": {
+    "angiogram.bin": {
+      "bytes": 1136560,
+      "sha256": "23bb4e8484ed34e57fe9fb4a5af434b373f4664489c4b745ad319bcff8e6f585"
+    },
+    "LICENSE-MIT.txt": {
+      "bytes": 1071,
+      "sha256": "c6af4156fa9ba0397d2e6c81e34f04fb0856f83f3342d60ed3b9aabf8b639ae3"
+    }
+  },
+  "vesselSegments": 164,
+  "vertices": 50426,
+  "faces": 100736,
+  "count": 3355,
+  "links": 3326,
+  "segmentsMm": 2376.7213,
+  "components": 41,
+  "minRadius": 0.23936,
+  "maxRadius": 5.04544,
+  "tips": 128,
+  "junctions": 65,
+  "start": 1145,
+  "end": 3284,
+  "distanceMm": 223.36251,
+  "pitchMm": [
+    0.0021364261658920925,
+    0.002576635158006501,
+    0.0016226178622767847
+  ]
+}

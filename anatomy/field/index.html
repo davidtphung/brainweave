@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';img-src 'self' data: blob:;style-src 'self' 'unsafe-inline';object-src 'none';base-uri 'none'"
+    />
+    <title>Brainwave · Human tissue</title>
+    <meta
+      name="description"
+      content="Inspect synaptic marker fluorescence, serial electron microscopy, arteries and retinal capillaries from separate human studies."
+    />
+    <script src="../secure.js"></script>
+    <link rel="icon" href="../../brainwave-tab.svg" />
+    <link rel="stylesheet" href="field.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="../../"
+          ><img src="../../brainwave-tab.svg" alt="" />Brainwave</a
+        ><i>/</i><a href="../">Anatomy</a>
+      </div>
+      <nav aria-label="Human samples">
+        <button data-view="markers">Markers</button>
+        <button data-view="em">H01 EM</button>
+        <button data-view="capillary">Capillary</button>
+        <button data-view="fork">Fork</button>
+        <button data-view="arteries">Arteries</button>
+        <button data-view="retina">Retina</button>
+      </nav>
+      <div class="headActions">
+        <button
+          id="openTips"
+          title="Browse traced human nerve endings"
+          aria-label="Browse traced endings"
+        >
+          Tips</button
+        ><button id="share">Share</button><button id="proof">Evidence</button>
+      </div>
+    </header>
+    <main>
+      <div id="display">
+        <div
+          id="stage"
+          tabindex="0"
+          role="group"
+          aria-label="Image viewer. Click to inspect, drag to move and scroll to zoom. Arrow keys navigate, plus and minus zoom."
+        >
+          <canvas id="image" aria-label="Sample"></canvas>
+          <div id="spatial" hidden></div>
+          <div id="status" role="status">Reading the source…</div>
+          <div class="float idPlate" id="badge"></div>
+          <div class="float tools">
+            <button
+              id="fit"
+              title="Fit to frame (Home)"
+              aria-label="Fit to frame"
+            >
+              <svg width="20" height="20" viewBox="0 0 20 20">
+                <path
+                  d="M3 8V3H8 M12 3h5v5 M17 12v5h-5 M8 17H3v-5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+              </svg>
+            </button>
+            <button id="plus" aria-label="Zoom in">+</button
+            ><button id="minus" aria-label="Zoom out">−</button>
+            <button id="undo" title="Undo (Z)" aria-label="Undo last action">
+              ↶
+            </button>
+          </div>
+          <div class="float scale" id="scale"><i></i><span></span></div>
+          <div class="float" id="zoom"></div>
+        </div>
+        <div id="tray">
+          <div
+            class="toggle"
+            id="modes"
+            role="group"
+            aria-label="Display"
+          ></div>
+          <label id="exposure"
+            ><span>Light</span
+            ><input
+              id="gain"
+              type="range"
+              min="0.3"
+              max="3"
+              value="1"
+              step="0.05"
+            /><output id="factor">1.0×</output></label
+          >
+        </div>
+      </div>
+      <aside aria-label="Source and measurements">
+        <div id="heading">
+          <div class="micro" id="scope"></div>
+          <h1 id="title"></h1>
+          <p id="lede"></p>
+        </div>
+        <div id="control"></div>
+        <div id="inspector"></div>
+        <p id="limit"></p>
+        <div id="explore"></div>
+      </aside>
+    </main>
+    <footer>
+      <span id="credit"></span
+      ><a href="../../lattice/#view=gaps"
+        >Research use only &nbsp;·&nbsp; Data gaps ↗</a
+      >
+    </footer>
+    <dialog id="sheet" aria-labelledby="evidenceTitle">
+      <div class="bar">
+        <h2 id="evidenceTitle">Sources and limits</h2>
+        <button id="close" aria-label="Close evidence">×</button>
+      </div>
+      <div id="facts"></div>
+    </dialog>
+    <dialog id="tips" aria-labelledby="tipTitle">
+      <div class="bar">
+        <h2 id="tipTitle">Traced endings</h2>
+        <button id="leaveTips" aria-label="Close endings">×</button>
+      </div>
+      <div class="micro">Modeled · Human · 14 cortical cells</div>
+      <p>
+        Choose a tip to inspect its path in 3D. Length runs from the tip to its
+        first fork or root. A gap means there is no traced path to the cell
+        body.
+      </p>
+      <div class="tipFilters">
+        <select id="kind" aria-label="Ending type"></select
+        ><select id="spec" aria-label="Cell specimen"></select>
+      </div>
+      <div id="tipCount" role="status"></div>
+      <div id="tipRows"></div>
+      <p>
+        Each cell has its own coordinates. Donor count and synaptic partners are
+        unknown. A trace can end at a cut or missing branch. Bars scale to the
+        longest path in this selection.
+      </p>
+      <p>
+        <a href="../assets/index.json">Allen Institute · Source files</a> ·
+        <a href="../assets/cell/LICENSE-Allen.txt">Noncommercial terms</a>
+      </p>
+    </dialog>
+    <div id="notice" role="status"></div>
+    <script type="module" src="field.js"></script>
+  </body>
+</html>

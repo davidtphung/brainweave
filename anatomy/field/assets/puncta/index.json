@@ -1,0 +1,109 @@
+{
+  "schema": "brainwave.puncta/1",
+  "source": {
+    "url": "https://github.com/nes-b/AstSyns/blob/d392e15c58c3054b2115dd0ac7d5227944e81062/guide_files/%23ctrl_homer1_vglut1.lsm",
+    "bytes": 4356709,
+    "oid": "846a2148ad028e6c1baf120002bee284be11bd5e",
+    "sha256": "07ad2af63e7d9a5b3781ac2017bbb9aea767c6e89be630f92790369d35b8a8a3",
+    "revision": "d392e15c58c3054b2115dd0ac7d5227944e81062",
+    "repository": "https://github.com/nes-b/AstSyns",
+    "citation": "Briel N, Pratsch K, Roeber S, Arzberger T, Herms J. Brain Pathology.",
+    "doi": "10.1111/bpa.12914",
+    "guide": {
+      "url": "https://github.com/nes-b/AstSyns/blob/d392e15c58c3054b2115dd0ac7d5227944e81062/README.md",
+      "bytes": 9027,
+      "oid": "56ddef9b909e00f8f40ea6c49b7d4053a361cc8d",
+      "sha256": "3616bc3c5d9ad3e6670075f0319130692178447de2052b6c6f9cb7b0acdd6c6b"
+    },
+    "settings": {
+      "url": "https://github.com/nes-b/AstSyns/blob/d392e15c58c3054b2115dd0ac7d5227944e81062/images_readme/syncount_excit_paramsPNG.PNG",
+      "bytes": 21724,
+      "oid": "ccf9fc6a86e3e354d0144e115e714a4eb710a632",
+      "sha256": "04f5e7ded300279c6516f36d8b1eb64b3dfaac15fd417a453ac982c4175234f7"
+    },
+    "preprocessing": {
+      "url": "https://github.com/nes-b/AstSyns/blob/d392e15c58c3054b2115dd0ac7d5227944e81062/macros_bipartite/ExcitPreprocess.ijm",
+      "bytes": 940,
+      "oid": "2359e7960efec7882baa2c818451058d30f16ff3",
+      "sha256": "0665ea23785c897b09d3a755e9635da66e8b1df1adec75ed5e86b29dbc826aba"
+    }
+  },
+  "license": {
+    "id": "Apache-2.0",
+    "file": "LICENSE.txt",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "changes": "Brainwave extracted the two 16-bit planes, omitted the thumbnail and other metadata, and gzip-compressed the unchanged sample values. Channel statistics added.",
+  "species": "Homo sapiens",
+  "donors": 1,
+  "tissue": "Postmortem frontal cortex, control example",
+  "method": "Two-channel confocal immunofluorescence",
+  "evidence": "MEASURED fluorescence intensities",
+  "assignment": "The authors' marker table and Figure 2 settings assign C1 and C2. The microscope labels alone do not identify proteins.",
+  "limits": "GAP for channel registration error, partner identity, terminal morphology, synaptic function and coordinates outside this plane.",
+  "frame": "Local pixel centers at (x + 0.5, y + 0.5) times the pitch from the upper left edge, x right and y down.",
+  "width": 1024,
+  "height": 1024,
+  "pitchNm": 49.42058556260654,
+  "channels": [
+    {
+      "index": 0,
+      "name": "Ch1-T1",
+      "marker": "vGLUT1",
+      "role": "presynaptic",
+      "wavelengthNm": [
+        493,
+        577
+      ],
+      "min": 0,
+      "max": 65535,
+      "sum": 4500399139,
+      "zeros": 11742,
+      "at65535": 56,
+      "p999": 24345.85,
+      "p9999": 59602.9825,
+      "bytes": 2097152,
+      "sha256": "8609a82e248f61980730765c864bd32a5d91855e4a0ff526d06e788accbb0c80"
+    },
+    {
+      "index": 1,
+      "name": "Ch2-T2",
+      "marker": "HOMER1",
+      "role": "postsynaptic",
+      "wavelengthNm": [
+        638,
+        755
+      ],
+      "min": 0,
+      "max": 65535,
+      "sum": 5747400398,
+      "zeros": 95,
+      "at65535": 1,
+      "p999": 36961.1,
+      "p9999": 53123.82,
+      "bytes": 2097152,
+      "sha256": "f52a23d239b3a1b18d4a6ce43cffceb5b6994cfa4afc76645722cdc6f8b48eeb"
+    }
+  ],
+  "field": {
+    "file": "field.bin",
+    "bytes": 3871761,
+    "sha256": "5a8fb007514ce5391ceb6d9d9569a86e386ac77b6d3acd09b61387f7d7c187f7",
+    "compression": "gzip",
+    "dtype": "<u2",
+    "axes": "CYX",
+    "rawBytes": 4194304,
+    "rawSha256": "2cec3f13f9c2cf0be97b7f021a05f6911f6e6a07cc470252768dbcef0ec44091"
+  },
+  "files": {
+    "field.bin": {
+      "bytes": 3871761,
+      "sha256": "5a8fb007514ce5391ceb6d9d9569a86e386ac77b6d3acd09b61387f7d7c187f7"
+    },
+    "LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  }
+}

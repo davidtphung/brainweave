@@ -1,0 +1,117 @@
+{
+  "schema": "brainwave.capillary/1",
+  "species": "Homo sapiens",
+  "sample": "H01, one temporal cortex fragment from one person. Two selected fields.",
+  "n": 1,
+  "credit": "Lichtman laboratory at Harvard University and Connectomics at Google. Shapson-Coe et al. (2024). Crops and processed fork prediction via Section Atlas by adriandarian.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "paper": "https://doi.org/10.1126/science.adk4858",
+  "publisher": "https://h01-release.storage.googleapis.com/data.html",
+  "volume": "gs://h01-release/data/20210601/4nm_raw",
+  "revision": "93486a6f9447569c9c77909c120589518183635d",
+  "sourceUrl": "https://github.com/adriandarian/3D-histological-reconstruction/tree/93486a6f9447569c9c77909c120589518183635d",
+  "encoding": "gzip uint8 ZYX, x fastest. Columns right, rows down, z increasing by digital section.",
+  "sourcePitchNm": [
+    4,
+    4,
+    33
+  ],
+  "frame": "sourceOrigin is the first included level-zero H01 sample index. Each EM pixel spans 16 by 16 level-zero XY pixels and one digital z plane.",
+  "changes": "Preserved the secondary area-averaged PNG pixels. Repacked fork labels 1/2 as 0/1 and collapsed repeated plane pairs.",
+  "limits": "Secondary crops verified against published buffer digests. Registration accuracy, physical section spacing, flow, junction topology and synaptic contacts remain unresolved.",
+  "fields": [
+    {
+      "id": "capillary",
+      "title": "Capillary V1",
+      "folder": "capillary",
+      "report": "docs/H01_CAPILLARY.md",
+      "sourceOrigin": [
+        499600,
+        350000,
+        600
+      ],
+      "width": 275,
+      "height": 275,
+      "first": 600,
+      "last": 631,
+      "rawSha256": "4a000879e38c126579dc0c3f821e58ac11ec37f748b86f1f504643d8d7809874",
+      "note": "One short segment identified in the V1 vessel study. The crop has no supplied lumen mask in this reader.",
+      "file": "capillary.bin",
+      "rawBytes": 2420000,
+      "evidence": "MEASURED",
+      "depth": 32,
+      "pitchNm": [
+        64,
+        64,
+        33
+      ],
+      "sourceUrl": "https://github.com/adriandarian/3D-histological-reconstruction/blob/93486a6f9447569c9c77909c120589518183635d/docs/H01_CAPILLARY.md",
+      "sectionsUrl": "https://github.com/adriandarian/3D-histological-reconstruction/blob/93486a6f9447569c9c77909c120589518183635d/public/capillary/sections/",
+      "reportSHA256": "9c55786297c071d731038c7bf9ddc3512c5f86d5ca26f1b43c40390adb135cff"
+    },
+    {
+      "id": "fork",
+      "title": "Possible vascular fork",
+      "folder": "vascular-fork",
+      "report": "docs/H01_VASCULAR_FORK.md",
+      "sourceOrigin": [
+        617984,
+        295040,
+        2930
+      ],
+      "width": 400,
+      "height": 400,
+      "first": 2930,
+      "last": 2977,
+      "rawSha256": "1fd48fe435ceb0558ad571e693852c7ec30a6d643dac27ca691d9a681cd19253",
+      "note": "The apparent transition is unresolved on sections 2943–2957. Closely apposed vessels could resemble a branch.",
+      "file": "fork.bin",
+      "rawBytes": 7680000,
+      "evidence": "MEASURED",
+      "depth": 48,
+      "pitchNm": [
+        64,
+        64,
+        33
+      ],
+      "sourceUrl": "https://github.com/adriandarian/3D-histological-reconstruction/blob/93486a6f9447569c9c77909c120589518183635d/docs/H01_VASCULAR_FORK.md",
+      "sectionsUrl": "https://github.com/adriandarian/3D-histological-reconstruction/blob/93486a6f9447569c9c77909c120589518183635d/public/vascular-fork/sections/",
+      "reportSHA256": "3f301ff0b72e9a9d126c51eacc1744c4403df95b0d678d14731aff3a8c0062e5",
+      "mask": {
+        "file": "fork-mask.bin",
+        "rawBytes": 960000,
+        "rawSha256": "dc3bde4e0ff667047c5b76e162ad92ca5945da18925315249ad392270a2daadb",
+        "evidence": "PREDICTED",
+        "width": 200,
+        "height": 200,
+        "depth": 24,
+        "pitchNm": [
+          128,
+          128,
+          66
+        ],
+        "positive": 133614,
+        "sourceUrl": "https://github.com/adriandarian/3D-histological-reconstruction/blob/93486a6f9447569c9c77909c120589518183635d/public/vascular-fork/labels.bin",
+        "sourceSHA256": "7efbb2be59d2e67d16846668005c57eb36890d7d084737c184d06f2d33d044f3",
+        "encoding": "0 outside the selected prediction, 1 whole vessel profile including contents",
+        "lookup": "For local zero-based EM indices, floor each x, y and z index divided by 2.",
+        "method": "Filled class 4, strict XY majority, 3D component anchored to the largest first profile."
+      }
+    }
+  ],
+  "files": {
+    "capillary.bin": {
+      "bytes": 2232264,
+      "sha256": "032043d691c88eb25df02d1cce91e946ea8b1d4c159bc263d9b03f5724192c08"
+    },
+    "fork.bin": {
+      "bytes": 7026905,
+      "sha256": "1c80b1cb5f0380a3075c875efe340f9ad1c9ddf5da0466aa12e4d0ac4ce95ef2"
+    },
+    "fork-mask.bin": {
+      "bytes": 13525,
+      "sha256": "ffc512158b866b6a2e85775dde4f239536f95955237e7c9fed7ba30ce4f060c8"
+    }
+  }
+}

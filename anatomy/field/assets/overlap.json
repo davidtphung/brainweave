@@ -1,0 +1,313 @@
+{
+  "schema": "brainwave.h01-overlap/1",
+  "field": "fork",
+  "species": "Homo sapiens",
+  "n": 1,
+  "sample": "One H01 temporal cortex fragment. Nominal grid containment only.",
+  "evidence": "PREDICTED",
+  "registration": "GAP",
+  "registrationErrorNm": null,
+  "limits": "No independent local alignment, partner assignment or evidence of contact with a vessel.",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Lichtman Laboratory, Harvard University and Connectomics at Google",
+  "article": "https://doi.org/10.1126/science.adk4858",
+  "contactSource": "https://github.com/InquilineKea/spine-neck-tortuosity/tree/e861486f08baed8663dcb1c02dab3a841cc199c2",
+  "tableSha256": "640ccb12c75b930f96373c7273bbf9688aa111b97b425ee22d8ef6db19f496be",
+  "volume": "gs://h01-release/data/20210601/4nm_raw",
+  "imageSource": "https://github.com/adriandarian/3D-histological-reconstruction/tree/93486a6f9447569c9c77909c120589518183635d",
+  "rawSha256": "1fd48fe435ceb0558ad571e693852c7ec30a6d643dac27ca691d9a681cd19253",
+  "maskSha256": "dc3bde4e0ff667047c5b76e162ad92ca5945da18925315249ad392270a2daadb",
+  "xyzPitchNm": [
+    8,
+    8,
+    33
+  ],
+  "displayPitchNm": [
+    64,
+    64,
+    33
+  ],
+  "convention": "XYZ uses original voxel indices. Local x and y are zero-based pixels. z is the source section. Offset is from the display voxel low corner to the contact voxel center. Gray is the area mean export. Mask is the coarser predicted whole-vessel class, 1 inside and 0 outside.",
+  "rows": [
+    {
+      "row": 678,
+      "x": 382,
+      "y": 123,
+      "z": 2950,
+      "cell": "3329117097",
+      "side": "post",
+      "center": {
+        "x": 382,
+        "y": 123,
+        "z": 2950,
+        "xyz": [
+          312052,
+          148510,
+          2950
+        ],
+        "offsetNm": [
+          36.0,
+          52.0,
+          16.5
+        ],
+        "gray": 76,
+        "mask": 0
+      },
+      "pre": {
+        "x": 383,
+        "y": 123,
+        "z": 2950,
+        "xyz": [
+          312058,
+          148509,
+          2950
+        ],
+        "offsetNm": [
+          20.0,
+          44.0,
+          16.5
+        ],
+        "gray": 94,
+        "mask": 0
+      },
+      "post": {
+        "x": 382,
+        "y": 124,
+        "z": 2950,
+        "xyz": [
+          312048,
+          148513,
+          2950
+        ],
+        "offsetNm": [
+          4.0,
+          12.0,
+          16.5
+        ],
+        "gray": 65,
+        "mask": 0
+      }
+    },
+    {
+      "row": 32290,
+      "x": 349,
+      "y": 96,
+      "z": 2969,
+      "cell": "3329117097",
+      "side": "post",
+      "center": {
+        "x": 349,
+        "y": 96,
+        "z": 2969,
+        "xyz": [
+          311784,
+          148289,
+          2969
+        ],
+        "offsetNm": [
+          4.0,
+          12.0,
+          16.5
+        ],
+        "gray": 34,
+        "mask": 0
+      },
+      "pre": {
+        "x": 349,
+        "y": 95,
+        "z": 2969,
+        "xyz": [
+          311784,
+          148282,
+          2969
+        ],
+        "offsetNm": [
+          4.0,
+          20.0,
+          16.5
+        ],
+        "gray": 71,
+        "mask": 0
+      },
+      "post": {
+        "x": 348,
+        "y": 96,
+        "z": 2969,
+        "xyz": [
+          311783,
+          148295,
+          2969
+        ],
+        "offsetNm": [
+          60.0,
+          60.0,
+          16.5
+        ],
+        "gray": 40,
+        "mask": 0
+      }
+    },
+    {
+      "row": 232329,
+      "x": 393,
+      "y": 162,
+      "z": 2962,
+      "cell": "3329117097",
+      "side": "post",
+      "center": {
+        "x": 393,
+        "y": 162,
+        "z": 2962,
+        "xyz": [
+          312142,
+          148822,
+          2962
+        ],
+        "offsetNm": [
+          52.0,
+          52.0,
+          16.5
+        ],
+        "gray": 63,
+        "mask": 0
+      },
+      "pre": {
+        "x": 394,
+        "y": 163,
+        "z": 2962,
+        "xyz": [
+          312146,
+          148826,
+          2962
+        ],
+        "offsetNm": [
+          20.0,
+          20.0,
+          16.5
+        ],
+        "gray": 86,
+        "mask": 0
+      },
+      "post": {
+        "x": 393,
+        "y": 162,
+        "z": 2962,
+        "xyz": [
+          312137,
+          148817,
+          2962
+        ],
+        "offsetNm": [
+          12.0,
+          12.0,
+          16.5
+        ],
+        "gray": 63,
+        "mask": 0
+      }
+    }
+  ],
+  "summary": {
+    "capillary": {
+      "lowerNm": [
+        1998400,
+        1400000,
+        19800
+      ],
+      "upperExclusiveNm": [
+        2016000,
+        1417600,
+        20856
+      ],
+      "proofread104": {
+        "center": {
+          "total": 264090,
+          "inside": 0,
+          "minDistanceNm": 1138.5
+        },
+        "pre": {
+          "total": 264090,
+          "inside": 0,
+          "minDistanceNm": 1138.5
+        },
+        "post": {
+          "total": 264090,
+          "inside": 0,
+          "minDistanceNm": 1138.5
+        }
+      },
+      "c3": {
+        "20210729": {
+          "total": 4797,
+          "inside": 0,
+          "minDistanceNm": 358309.657
+        },
+        "20210601": {
+          "total": 6131,
+          "inside": 0,
+          "minDistanceNm": 357969.11
+        },
+        "galaxyPreview": {
+          "total": 1000,
+          "inside": 0,
+          "minDistanceNm": 5030.321
+        }
+      },
+      "maskWindows": {
+        "total": 1560,
+        "intersect": 0
+      }
+    },
+    "fork": {
+      "lowerNm": [
+        2471936,
+        1180160,
+        96690
+      ],
+      "upperExclusiveNm": [
+        2497536,
+        1205760,
+        98274
+      ],
+      "proofread104": {
+        "center": {
+          "total": 264090,
+          "inside": 3,
+          "minDistanceNm": 0.0
+        },
+        "pre": {
+          "total": 264090,
+          "inside": 3,
+          "minDistanceNm": 0.0
+        },
+        "post": {
+          "total": 264090,
+          "inside": 3,
+          "minDistanceNm": 0.0
+        }
+      },
+      "c3": {
+        "20210729": {
+          "total": 4797,
+          "inside": 0,
+          "minDistanceNm": 529612.71
+        },
+        "20210601": {
+          "total": 6131,
+          "inside": 0,
+          "minDistanceNm": 529612.71
+        },
+        "galaxyPreview": {
+          "total": 1000,
+          "inside": 0,
+          "minDistanceNm": 60776.661
+        }
+      },
+      "maskWindows": {
+        "total": 1560,
+        "intersect": 0
+      }
+    }
+  }
+}

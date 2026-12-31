@@ -1,0 +1,225 @@
+{
+  "schema": "brainwave.fields/1",
+  "files": {
+    "puncta/index.json": {
+      "bytes": 4017,
+      "sha256": "e5f497c8affb77a694a0ae07ff091c3b3a1e7dcd4e7f8c58bd48bf510f525c37"
+    },
+    "puncta/field.bin": {
+      "bytes": 3871761,
+      "sha256": "5a8fb007514ce5391ceb6d9d9569a86e386ac77b6d3acd09b61387f7d7c187f7"
+    },
+    "puncta/LICENSE.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "retina/index.json": {
+      "bytes": 2754,
+      "sha256": "cd427700f5c53e7ca9457345dd7893ae428e6f4ca8cbbc4b950d163d2a4cc5b7"
+    },
+    "retina/foctair.bin": {
+      "bytes": 102400,
+      "sha256": "f75be725033366033bdc82c94f498655b88a355d0762a2f5dfa59b246d169e4f"
+    },
+    "retina/socta.bin": {
+      "bytes": 102400,
+      "sha256": "e022ebdae4fdcc819798d191d2fe5c51bcfc361c7a0988f306b63e5ac5c904a5"
+    },
+    "humanem/index.json": {
+      "bytes": 33781,
+      "sha256": "6507afe219aea84ba1a3b83f20640f21925a97f68de69233f5cf7fddd0d212bc"
+    },
+    "humanem/3737.bin": {
+      "bytes": 1000000,
+      "sha256": "7896b8e0077a6c0f9f7532975e053e7e3556407b491aeaf2abe53e5730839ec2"
+    },
+    "humanem/3738.bin": {
+      "bytes": 1000000,
+      "sha256": "3654dd2750419a33193e0484f6ebef6c93743854a7444930a2f95429f75f84b5"
+    },
+    "humanem/3739.bin": {
+      "bytes": 1000000,
+      "sha256": "eb5d91d3231be1a7dbd5cd566805b724459103bd15f9bc73c1da507611885472"
+    },
+    "humanem/3740.bin": {
+      "bytes": 1000000,
+      "sha256": "42a6739482c0ebf079cda200fe84c685dbd4a2765be3cac07c72cbcf6a1fa91a"
+    },
+    "humanem/3741.bin": {
+      "bytes": 1000000,
+      "sha256": "f19c30ea2eaf4eb9eafba8ff9e525e46ef94c62d4ea19ec7dc4be8b5897e9c7f"
+    },
+    "humanem/3742.bin": {
+      "bytes": 1000000,
+      "sha256": "01f6ebeeb9267be718a568403867c9b565c0d2f40e91fb1a6bd483357b46c988"
+    },
+    "humanem/3743.bin": {
+      "bytes": 1000000,
+      "sha256": "6239cf0ab13a36ea7756060311a6d3678acbf3abeaabed5a35f8af5bf98f8d90"
+    },
+    "humanem/3744.bin": {
+      "bytes": 1000000,
+      "sha256": "90f7d96f31260140b6871b4cb4bb0e46a8899fc47685ec13cbcb69fe3c6fddc7"
+    },
+    "humanem/3745.bin": {
+      "bytes": 1000000,
+      "sha256": "dbbbfeaaca6c4b27d6b4f4e1244b0abe92813d0c4f63e41357337108c539917f"
+    },
+    "humanem/3746.bin": {
+      "bytes": 1000000,
+      "sha256": "e553317e338f1a39ef032aaba35c038d357812b1f4d4c7d141d840ff5b8db825"
+    },
+    "humanem/3747.bin": {
+      "bytes": 1000000,
+      "sha256": "f0f522ab5c054cdfd833c19f7f45cc65e430948ba8361e33951625f8605f55e5"
+    },
+    "humanem/3748.bin": {
+      "bytes": 1000000,
+      "sha256": "8cb16a359de3de2ba41f71cd886d0158276bea864ecb1a6419a3c4196004c55a"
+    },
+    "humanem/3749.bin": {
+      "bytes": 1000000,
+      "sha256": "bf6f70d6b6e84ddfc4a42f5afa55a6ab2fa1d303f72220a9077981f6608c3a3c"
+    },
+    "humanem/3750.bin": {
+      "bytes": 1000000,
+      "sha256": "34595d71ace21484541104c8a76ecb722c37a3a5913d3f6a291ad79c73b433bc"
+    },
+    "humanem/3751.bin": {
+      "bytes": 1000000,
+      "sha256": "013d2a822638fc625445f75ef4a19c84f67c73315e13a921c62ee18db060251e"
+    },
+    "humanem/3752.bin": {
+      "bytes": 1000000,
+      "sha256": "9d1a662c394e221daa09116295554a778b863f42cc9ba0a83bb1e19163534344"
+    },
+    "humanem/3753.bin": {
+      "bytes": 1000000,
+      "sha256": "3a99a451cf08939b20a351a1f6a5e0a8693b3b27b6e10a45a33e72ee9fc272fd"
+    },
+    "humanem/3754.bin": {
+      "bytes": 1000000,
+      "sha256": "6ecf3f62659cd3e08c38aa8c286b540f42aabdf00de4c5aa70b1964b13990ec9"
+    },
+    "humanem/3755.bin": {
+      "bytes": 1000000,
+      "sha256": "a7958a1926db6e1841c07c8e3c3c34783802b4f2ec7273996aad312cdafcb47c"
+    },
+    "humanem/3756.bin": {
+      "bytes": 1000000,
+      "sha256": "13a54399fd7a654dd51a200f16633b488d477ad9a4bca49e9393928b74713631"
+    },
+    "humanem/3757.bin": {
+      "bytes": 1000000,
+      "sha256": "52b72c76b204ae5e1560a0c047c09876e1e436ab45be311ec0ee2a0edfdf60e4"
+    },
+    "humanem/3758.bin": {
+      "bytes": 1000000,
+      "sha256": "2223b034cae44cbbe9cb79c68608661836d938ae0e48b8e5e3acd96f5637c6ea"
+    },
+    "humanem/3759.bin": {
+      "bytes": 1000000,
+      "sha256": "99ca512199902f8a29c39b2712e7dfe9e0ac78b4a21a0740c5f1a74c4bca6ce8"
+    },
+    "humanem/3760.bin": {
+      "bytes": 1000000,
+      "sha256": "3afcd602dec818ed0a0f29d884aabef11b7f227833cb462a0bc9b2f621dafdaf"
+    },
+    "humanem/3761.bin": {
+      "bytes": 1000000,
+      "sha256": "1abcffa9059bebb686f4bdbf24dd7c3aedaa32ea932b1050583ca463c9e44ea8"
+    },
+    "humanem/3762.bin": {
+      "bytes": 1000000,
+      "sha256": "201332ccd1837c86e3a897b62273e515fa4fa266161ab33a1594fa51ed4884be"
+    },
+    "humanem/3763.bin": {
+      "bytes": 1000000,
+      "sha256": "a93194bc7e2afe3f5cf5e9e711272010898b73a696d89231b85a921e0e37dc8d"
+    },
+    "humanem/3764.bin": {
+      "bytes": 1000000,
+      "sha256": "67bf0ee30ce68cfac72176e9b1c249d47d2a81ed922ec3bd69e20848649ce4e0"
+    },
+    "humanem/3765.bin": {
+      "bytes": 1000000,
+      "sha256": "55b61ddda830fa3a1e24843e23088135445c5e30ecf06529789631f53c293ea7"
+    },
+    "humanem/3766.bin": {
+      "bytes": 1000000,
+      "sha256": "79125c2eb762e1329cad1a5059cb8ac24eff4ddfe16252fa7d6dec30eef6674e"
+    },
+    "humanem/3767.bin": {
+      "bytes": 1000000,
+      "sha256": "c01ff2241975d264aedc14cd4bb50f778df975c79970cf38ac24b4e589d5e39a"
+    },
+    "humanem/3768.bin": {
+      "bytes": 1000000,
+      "sha256": "424e2a1f20994591b5b9d9c21e21ca2ae85ef7b00e72ad02b68ef8d40fd345c3"
+    },
+    "humanem/3769.bin": {
+      "bytes": 1000000,
+      "sha256": "7c77743e000f58636cdc6032651a6510b58085461747fe67c1d3bd78b0d519ba"
+    },
+    "humanem/3770.bin": {
+      "bytes": 1000000,
+      "sha256": "889fbc3423b5ba6ab88c3da7586dec6dd24a7182d56733288d8f33b72e78677c"
+    },
+    "humanem/3771.bin": {
+      "bytes": 1000000,
+      "sha256": "8e0bdb5334f972085013355cae2bf1cb45d3f3f7cdb6d770f094b2914d8c0a46"
+    },
+    "humanem/3772.bin": {
+      "bytes": 1000000,
+      "sha256": "58df6601d65f11df847560d25afa47f805557477758f6876e8a2cfad3e45e199"
+    },
+    "humanem/3773.bin": {
+      "bytes": 1000000,
+      "sha256": "7bf0d79810769ea6fa9c5d71fd50ef342a060c4d78956fe6333ad622aec2a532"
+    },
+    "capillary/index.json": {
+      "bytes": 4985,
+      "sha256": "03fc45fdf8c1fccc82b8abf5a28c6cea797f535d79f2d3bcf81efb5994f95b8a"
+    },
+    "capillary/capillary.bin": {
+      "bytes": 2232264,
+      "sha256": "032043d691c88eb25df02d1cce91e946ea8b1d4c159bc263d9b03f5724192c08"
+    },
+    "capillary/fork.bin": {
+      "bytes": 7026905,
+      "sha256": "1c80b1cb5f0380a3075c875efe340f9ad1c9ddf5da0466aa12e4d0ac4ce95ef2"
+    },
+    "capillary/fork-mask.bin": {
+      "bytes": 13525,
+      "sha256": "ffc512158b866b6a2e85775dde4f239536f95955237e7c9fed7ba30ce4f060c8"
+    },
+    "arteries/index.json": {
+      "bytes": 2139,
+      "sha256": "c5c09a83ae984c4bba79d9b733407757ab4a0e384ce905852d16d5583cecf446"
+    },
+    "arteries/angiogram.bin": {
+      "bytes": 1136560,
+      "sha256": "23bb4e8484ed34e57fe9fb4a5af434b373f4664489c4b745ad319bcff8e6f585"
+    },
+    "arteries/LICENSE-MIT.txt": {
+      "bytes": 1071,
+      "sha256": "c6af4156fa9ba0397d2e6c81e34f04fb0856f83f3342d60ed3b9aabf8b639ae3"
+    },
+    "peaks.json": {
+      "bytes": 15071,
+      "sha256": "ecd5029feb27e9bd15a2554dc6e0f059925a03958caf7a224d78c1d33fe54488"
+    },
+    "surface.json": {
+      "bytes": 2366,
+      "sha256": "e75e68ea005c092749d0a070cbe77f3d19c0efffd52f74bc185bdb4b514a87c2"
+    },
+    "surface.bin": {
+      "bytes": 593946,
+      "sha256": "8799a22563375876a5b4d08af850c519b721863ed0e3b5e1c37eb7eabeffd32f"
+    },
+    "overlap.json": {
+      "bytes": 6468,
+      "sha256": "63d90c4ef6d1272e5445ed36d0641956c43ff464b567083f6153bed21c478c11"
+    }
+  }
+}

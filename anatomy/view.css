@@ -126,7 +126,7 @@ nav,
   padding: 4px;
   gap: 2px;
 }
-nav button,
+nav :is(button, a),
 .right,
 .chooser,
 .row,
@@ -134,11 +134,31 @@ button {
   font-size: 13px;
   font-weight: 520;
 }
-nav button {
+nav :is(button, a) {
   min-width: 85px;
   min-height: 36px;
   color: var(--quiet);
   border-radius: 12px;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 9px 12px;
+  white-space: nowrap;
+  line-height: 1.22;
+}
+nav a span:last-child {
+  display: none;
+}
+nav a,
+#act a {
+  color: #c0ceff;
+}
+nav a:hover,
+#act a:hover {
+  color: white;
+  background: #758dff2e;
 }
 nav button[aria-pressed='true'],
 .chooser button[aria-pressed='true'],
@@ -362,13 +382,18 @@ h1 {
   max-width: 100%;
   flex-wrap: wrap;
 }
-#act button,
+#act :is(button, a),
 .soft {
   background: #ffffff10;
   border: 1px solid #ffffff20;
   font-size: 12px;
   padding: 7px 10px;
   white-space: nowrap;
+}
+#act a {
+  line-height: 1.22;
+  border-radius: 10px;
+  font-weight: 520;
 }
 #act:empty {
   display: none;
@@ -576,6 +601,13 @@ dialog a {
     bottom: 19px;
   }
 }
+@media (max-width: 900px) {
+  nav :is(button, a) {
+    min-width: 0;
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+}
 @media (max-width: 750px) {
   :root {
     --gap: 16px;
@@ -596,7 +628,7 @@ dialog a {
   nav {
     top: 60px;
   }
-  nav button {
+  nav :is(button, a) {
     min-width: 0;
     white-space: nowrap;
     font-size: 12px;
@@ -711,7 +743,7 @@ dialog a {
     margin-top: 6px;
     gap: 4px;
   }
-  #act button {
+  #act :is(button, a) {
     padding: 6px 7px;
     font-size: 11px;
   }
@@ -759,6 +791,17 @@ dialog a {
     z-index: 5;
   }
 }
+@media (max-width: 440px) {
+  nav a span:first-child {
+    display: none;
+  }
+  nav a span:last-child {
+    display: inline;
+  }
+  nav :is(button, a) {
+    padding-inline: clamp(5px, 10vw - 26px, 14px);
+  }
+}
 @media (max-width: 355px) {
   #tools {
     width: 84px;
@@ -768,9 +811,6 @@ dialog a {
   }
   .right {
     gap: 9px;
-  }
-  nav button {
-    padding: 7px 11px;
   }
 }
 @media (max-height: 600px) and (orientation: landscape) {
@@ -837,6 +877,29 @@ dialog a {
   }
   #planes canvas {
     display: none;
+  }
+}
+@media (max-height: 600px) and (orientation: landscape) and (max-width: 750px) {
+  header {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+  nav {
+    position: static;
+    transform: none;
+    justify-self: center;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav :is(button, a) {
+    flex: none;
+    padding-inline: 7px;
+  }
+  .brand {
+    font-size: 0;
+    gap: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {

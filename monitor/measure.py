@@ -13,13 +13,13 @@ def edf(data):
     assert sizes[:64]==[160]*64 and len(data)==start+count*sum(sizes)*2
     return [v for i in range(count) for v in struct.unpack_from('<160h',data,start+i*sum(sizes)*2)]
 
-def evaluate(x):
+def evaluate(x, fixed=None):
     # One-step digital-count forecast using only samples up through t-1.
     def err(a,b,w):
         return statistics.mean(abs(x[t]-sum(x[t-w:t])/w) for t in range(a,b))
     m=len(x)//2
     assert m>=1600
-    w=min([1,2,4,8,16],key=lambda w:err(16,m,w))
+    w=fixed or min([1,2,4,8,16],key=lambda w:err(16,m,w))
     return dict(samples=len(x),width=w,baseline=err(m,len(x),1),mae=err(m,len(x),w))
 
 def probe():
@@ -37,10 +37,18 @@ def probe():
         out['records'].append(dict(id=name,sha256=hashlib.sha256(data).hexdigest(),**evaluate(series)))
     try:
         assert b'Open Data Commons Attribution License' in fetch('https://physionet.org/content/eegmmidb/1.0.0/')
+        cohort=[]
         for num in range(1,4):
             name=f'S{num:03}'
             data=fetch(f'https://physionet.org/files/eegmmidb/1.0.0/{name}/{name}R01.edf')
-            record(name,data,edf(data))
+            series=edf(data)
+            cohort.append(series)
+            record(name,data,series)
+        # Participant-level transfer. Select only on the two other recordings.
+        for i,series in enumerate(cohort):
+            train=[s for j,s in enumerate(cohort) if i!=j]
+            w=min((1,2,4,8,16), key=lambda k:sum(evaluate(s,k)['mae'] for s in train))
+            out['records'][i]['transfer']=evaluate(series,w)
     except Exception as e:
         out['errors'].append('PhysioNet '+type(e).__name__)
     try:

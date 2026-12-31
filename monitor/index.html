@@ -12,7 +12,7 @@
 <h2>Run history</h2><div id="historyList"></div>
 <p><a href="https://github.com/davidtphung/brainweave/commits/observations/">Receipt archive ↗</a> · Scheduled every six hours. This page checks every five minutes.</p>
 <h2>What the scores mean</h2>
-<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Replays reuse the same data.</p>
+<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Transfer selects a width on the other two PhysioNet participants and tests the held-out participant’s second half. This comparison is exploratory. Replays reuse the same data.</p>
 <p>Sources checked · Schalk et al., <a href="https://physionet.org/content/eegmmidb/1.0.0/">EEG Motor Movement/Imagery, 1.0.0</a>, ODC-By, R01 first electrode, 160 Hz. Rösler &amp; Suendermann, <a href="https://doi.org/10.24432/C57G7J">UCI EEG Eye State</a>, CC BY 4.0, AF3. Only successful files count below each timestamp. No diagnostic inference.</p>
 <script>
 const el=id=>document.getElementById(id)
@@ -31,7 +31,8 @@ async function update(){
  const link=add(d,'a','GitHub run '+row.run);link.href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
  for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
  for(const item of row.records){
- const t=item.id+' · '+item.samples+' samples · '+item.width+' point mean · MAE '+item.mae.toFixed(3)+' vs '+item.baseline.toFixed(3)+' baseline'
+ let t=item.id+' · '+item.samples+' samples · '+item.width+' point mean · MAE '+item.mae.toFixed(3)+' vs '+item.baseline.toFixed(3)+' baseline'
+ if(item.transfer)t+=' · transfer '+item.transfer.mae.toFixed(3)+' ('+item.transfer.width+' point)'
  if(row===x)add(el('results'),'p',t)
  add(d,'p',t+' · SHA256 '+item.sha256)}
  if(row.errors.length)add(d,'p',row.errors.join(' · '))

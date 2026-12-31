@@ -1,0 +1,65 @@
+"""Runner-local public EEG replay. Only aggregate scores leave the runner."""
+import hashlib, json, struct, subprocess, datetime, os, io, zipfile, statistics
+
+def fetch(url):
+    return subprocess.check_output(['curl','-fsSL','--proto','=https','--max-time','25','--max-filesize','5000000',url])
+
+def edf(data):
+    n=int(data[252:256])
+    start=int(data[184:192])
+    count=int(data[236:244])
+    assert n==65 and start==256*(1+n) and count>=50 and float(data[244:252])==1
+    sizes=[int(data[256+216*n+i*8:264+216*n+i*8]) for i in range(n)]
+    assert sizes[:64]==[160]*64 and len(data)==start+count*sum(sizes)*2
+    return [v for i in range(count) for v in struct.unpack_from('<160h',data,start+i*sum(sizes)*2)]
+
+def evaluate(x):
+    # One-step digital-count forecast using only samples up through t-1.
+    def err(a,b,w):
+        return statistics.mean(abs(x[t]-sum(x[t-w:t])/w) for t in range(a,b))
+    m=len(x)//2
+    assert m>=1600
+    w=min([1,2,4,8,16],key=lambda w:err(16,m,w))
+    return dict(samples=len(x),width=w,baseline=err(m,len(x),1),mae=err(m,len(x),w))
+
+def probe():
+    out=dict(run=os.environ['GITHUB_RUN_ID'],revision=os.environ['GITHUB_SHA'],records=[],errors=[],routes={})
+    for path in ['/','/signal.html','/monitor/']:
+        url='brainwave.davidtphung.com'+path
+        try:
+            status=subprocess.check_output(['curl','-sS','--max-time','12','-o','/dev/null','-w','%{http_code} %{redirect_url}','http://'+url]).decode()
+            code,loc=status.split(' ',1)
+            body=fetch_html('https://'+url)
+            out['routes'][path]=dict(http=code,redirect=code in ('301','302','307','308') and loc=='https://'+url,tls=body)
+        except Exception:
+            out['errors'].append(path)
+    def record(name,data,series):
+        out['records'].append(dict(id=name,sha256=hashlib.sha256(data).hexdigest(),**evaluate(series)))
+    try:
+        assert b'Open Data Commons Attribution License' in fetch('https://physionet.org/content/eegmmidb/1.0.0/')
+        for num in range(1,4):
+            name=f'S{num:03}'
+            data=fetch(f'https://physionet.org/files/eegmmidb/1.0.0/{name}/{name}R01.edf')
+            record(name,data,edf(data))
+    except Exception as e:
+        out['errors'].append('PhysioNet '+type(e).__name__)
+    try:
+        assert b'creativecommons.org/licenses/by/4.0' in fetch('https://archive.ics.uci.edu/dataset/264/eeg+eye+state')
+        data=fetch('https://archive.ics.uci.edu/static/public/264/eeg+eye+state.zip')
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            rows=z.read(next(n for n in z.namelist() if n.lower().endswith('.arff'))).decode('latin1').lower().split('@data')[1]
+        x=[float(row.split(',')[0]) for row in rows.splitlines() if row.strip()]
+        assert len(x)==14980
+        record('UCI',data,x)
+    except Exception as e:
+        out['errors'].append('UCI '+type(e).__name__)
+    out['utc']=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
+    print('::notice::'+json.dumps(out))
+    open('/tmp/result.json','w').write(json.dumps(out))
+
+def fetch_html(url):
+    body=subprocess.check_output(['curl','-fsS','--max-time','20',url])
+    return b'Brainwave' in body and b'<title' in body.lower()
+
+if __name__=='__main__':
+    probe()

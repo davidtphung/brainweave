@@ -1,0 +1,44 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Brainwave · Observatory</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:960px;padding:5vw;background:#050507;color:white;font:16px/1.55 system-ui}nav,section{display:flex;flex-wrap:wrap;gap:22px}nav{justify-content:space-between}h1{font-size:clamp(38px,7vw,78px);letter-spacing:-.065em;margin:70px 0 0;line-height:1.1}a{color:inherit;text-underline-offset:5px}p,small,time{color:#afb1bc}article{flex:1;min-width:220px;border-top:1px solid #373740;padding:20px 0}strong{display:block;font-size:25px;letter-spacing:-.04em}button{background:white;color:black;padding:10px 18px;border:none;border-radius:24px;cursor:pointer}details{border-bottom:1px solid #25252b;padding:14px 0;overflow-wrap:anywhere}summary{cursor:pointer}#status{font-variant-numeric:tabular-nums}h2{margin-top:44px;letter-spacing:-.035em}
+</style>
+<nav><a href="/">Brainwave</a><a href="/signal.html">Signal Lab</a><a href="/#harness/pulse">Spatial benchmark</a><a href="https://github.com/davidtphung/brainweave/actions/workflows/observe.yml">Runner ↗</a></nav>
+<h1>Observatory</h1>
+<p id="status" role="status">Checking the latest run…</p>
+<section id="metrics"></section>
+<div id="results"></div>
+<h2>Frame timing</h2><p>Measure 120 animation intervals in this tab. This checks browser cadence on this page only. Galaxy rendering load is separate.</p>
+<button id="test">Run on this device</button> <output id="fps"></output>
+<h2>Run history</h2><div id="historyList"></div>
+<p><a href="https://github.com/davidtphung/brainweave/commits/observations/">Receipt archive ↗</a> · Scheduled every six hours. This page checks every five minutes.</p>
+<h2>What the scores mean</h2>
+<p>MEASURED · Public human scalp EEG, one channel per recording. PREDICTED · The first half selects a trailing mean of 1, 2, 4, 8 or 16 samples. The second half tests next-sample mean absolute error against repeating the last sample. Lower is better. Units are source values. Compare within a recording only. Replays reuse the same data.</p>
+<p>Sources checked · Schalk et al., <a href="https://physionet.org/content/eegmmidb/1.0.0/">EEG Motor Movement/Imagery, 1.0.0</a>, ODC-By, R01 first electrode, 160 Hz. Rösler &amp; Suendermann, <a href="https://doi.org/10.24432/C57G7J">UCI EEG Eye State</a>, CC BY 4.0, AF3. Only successful files count below each timestamp. No diagnostic inference.</p>
+<script>
+const el=id=>document.getElementById(id)
+function add(root,tag,str){let n=document.createElement(tag);n.textContent=str;root.append(n);return n}
+async function update(){
+ try{
+ const r=await fetch('https://raw.githubusercontent.com/davidtphung/brainweave/observations/history.json',{cache:'no-store'})
+ if(!r.ok)throw Error()
+ const rows=await r.json(),x=rows[0],routes=Object.values(x.routes)
+ el('status').textContent=(Date.now()-Date.parse(x.utc)>28800000?'Delayed · ':'Last run · ')+x.utc
+ for(const id of ['metrics','results','historyList'])el(id).replaceChildren()
+ for(const [label,value] of [['HTTPS content',routes.filter(a=>a.tls).length+' / 3'],['HTTP redirects',routes.filter(a=>a.redirect).length+' / 3'],['EEG recordings',x.records.length]]){
+ const a=add(el('metrics'),'article','');add(a,'small',label);add(a,'strong',value)}
+ for(const row of rows){
+ const d=add(el('historyList'),'details','');add(d,'summary',row.utc+' · '+row.records.length+' EEG · '+row.errors.length+' errors')
+ const link=add(d,'a','GitHub run '+row.run);link.href='https://github.com/davidtphung/brainweave/actions/runs/'+row.run
+ for(const [key,v] of Object.entries(row.routes))add(d,'p',key+' · HTTP '+v.http+' · HTTPS content '+(v.tls?'passed':'failed'))
+ for(const item of row.records){
+ const t=item.id+' · '+item.samples+' samples · '+item.width+' point mean · MAE '+item.mae.toFixed(3)+' vs '+item.baseline.toFixed(3)+' baseline'
+ if(row===x)add(el('results'),'p',t)
+ add(d,'p',t+' · SHA256 '+item.sha256)}
+ if(row.errors.length)add(d,'p',row.errors.join(' · '))
+ d.open=row===x}
+ }catch{el('status').textContent='Feed unavailable. Check the runner for current status.'}}
+update();setInterval(update,300000)
+el('test').onclick=()=>{const times=[];el('test').disabled=true;function frame(t){times.push(t);if(times.length<=120)return requestAnimationFrame(frame)
+const ms=times.slice(1).map((v,i)=>v-times[i]).sort((a,b)=>a-b)
+el('fps').textContent='Median '+ms[59].toFixed(1)+' ms · p95 '+ms[113].toFixed(1)+' ms';el('test').disabled=false}requestAnimationFrame(frame)}
+</script></html>

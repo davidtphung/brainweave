@@ -5,22 +5,31 @@ on:
     paths: ['.github/workflows/observe.yml', 'monitor/*.py']
   schedule:
     - cron: '17 */6 * * *'
+concurrency: observatory
 permissions:
-  contents: read
+  contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 9
     steps:
-      - run: |
-          for path in / /signal.html; do
-            url="brainwave.davidtphung.com$path"
-            curl -fsS "https://$url" -o /dev/null
-            echo "::notice::$path $(curl -sS "http://$url" -o /dev/null -w '%{http_code} %{redirect_url}')"
-          done
-          curl -fsS https://physionet.org/content/eegmmidb/1.0.0/ > license
-          grep -i 'attribution' license | head | while read line; do echo "::notice::$line"; done
-          curl -LfSs https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf -o sample
-          echo "::notice::$(sha256sum sample)"
-          test -s sample
-          echo "::notice::$(head -c 256 sample|tail -c72)"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: monitor
+      - run: python3 -IB monitor/measure.py
+      - name: Record timestamped evidence
+        run: |
+          git config user.name 'Brainwave Observatory'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin observations && git switch -C observations FETCH_HEAD || git switch --orphan observations
+          python3 - <<'PY'
+          import json,pathlib
+          path=pathlib.Path('history.json')
+          history=json.loads(path.read_text()) if path.exists() else []
+          history.insert(0,json.load(open('/tmp/result.json')))
+          path.write_text(json.dumps(history[:120],indent=2))
+          PY
+          git add history.json
+          git commit -m "Record run $GITHUB_RUN_ID"
+          git push origin HEAD:observations
+      - run: python3 -c 'import json; assert json.load(open("/tmp/result.json"))["records"]'

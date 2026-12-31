@@ -1,5 +1,741 @@
 [
   {
+    "run": "53029798741",
+    "revision": "8cc52b91eab9513bbee31ab7ad1f1c46bb629274",
+    "records": [
+      {
+        "id": "S001",
+        "sha256": "4743b736131a7e147c150e8b37711029b6cda5e356c4b3e8261a03cdcaaf8b0c",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 14.310655737704918,
+        "mae": 14.310655737704918,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 14.310655737704918,
+          "filtered": 14.310655737704918,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 11,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.6418350168350169
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 8,
+          "baseline": 14.310655737704918,
+          "mae": 23.14984631147541
+        }
+      },
+      {
+        "id": "S002",
+        "sha256": "d542689b31c977838f20b1a2062865b98ecf10a7e9702f56f101000d47f2ec68",
+        "samples": 9760,
+        "width": 4,
+        "baseline": 13.562909836065574,
+        "mae": 13.972745901639344,
+        "quality": {
+          "flags": 1,
+          "flat": 64,
+          "raw": 13.562909836065574,
+          "filtered": 13.580122950819671,
+          "tested": 4880,
+          "tail": 144,
+          "injection": {
+            "injected": 20,
+            "detected": 16,
+            "extra": 1,
+            "tested": 4736,
+            "raw": 1.2668918918918919,
+            "filtered": 0.34923986486486486
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 8,
+          "baseline": 13.562909836065574,
+          "mae": 15.066675204918033
+        }
+      },
+      {
+        "id": "S003",
+        "sha256": "2af68afa8d4f158a7ae7f3903b66f0947925880639b7a8b5b6bb13b0c6c50f96",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 16.665573770491804,
+        "mae": 16.665573770491804,
+        "quality": {
+          "flags": 14,
+          "flat": 48,
+          "raw": 16.665573770491804,
+          "filtered": 16.75092213114754,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 3,
+            "extra": 2,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.2011784511784511
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 8,
+          "baseline": 16.665573770491804,
+          "mae": 24.91941598360656
+        }
+      },
+      {
+        "id": "S004",
+        "sha256": "23e9645f492488d2376ac3a606d177043efc6e5fb00281c2d6648e4b06a6ce62",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 6.876434426229508,
+        "mae": 6.876434426229508,
+        "quality": {
+          "flags": 34,
+          "flat": 48,
+          "raw": 6.876434426229508,
+          "filtered": 7.691598360655738,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 19,
+            "extra": 28,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.038510101010101
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 8,
+          "baseline": 6.876434426229508,
+          "mae": 9.782633196721312
+        }
+      },
+      {
+        "id": "S005",
+        "sha256": "f84f58d7d96bce1700af8b2c9e333d66e4b2183e34b3ed5634840fff37845af0",
+        "samples": 9760,
+        "width": 8,
+        "baseline": 72.04815573770492,
+        "mae": 43.719595286885244,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 72.04815573770492,
+          "filtered": 72.04815573770492,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 0,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.2626262626262625
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 72.04815573770492,
+          "mae": 53.970799180327866
+        }
+      },
+      {
+        "id": "S006",
+        "sha256": "bfe32b925fdd469c90ce6913f7409cf85e4492b40d36c77b83511592d6e4c647",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 13.131762295081968,
+        "mae": 13.131762295081968,
+        "quality": {
+          "flags": 6,
+          "flat": 32,
+          "raw": 13.131762295081968,
+          "filtered": 13.131762295081968,
+          "tested": 4880,
+          "tail": 112,
+          "injection": {
+            "injected": 20,
+            "detected": 20,
+            "extra": 0,
+            "tested": 4768,
+            "raw": 1.2583892617449663,
+            "filtered": 0.055264261744966445
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 13.131762295081968,
+          "mae": 14.205225409836066
+        }
+      },
+      {
+        "id": "S007",
+        "sha256": "2ca422c6076860f12bce174799c5d7e85cae46b7b09a8e8519681d0f82168b22",
+        "samples": 9760,
+        "width": 8,
+        "baseline": 46.75635245901639,
+        "mae": 30.2875,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 46.75635245901639,
+          "filtered": 46.75635245901639,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 4,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.0534511784511784
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 46.75635245901639,
+          "mae": 35.487909836065576
+        }
+      },
+      {
+        "id": "S008",
+        "sha256": "678e47541d9903c300ba7811554ad1f8bfbe2bff086407cb4ff489d2d0e507bc",
+        "samples": 9760,
+        "width": 8,
+        "baseline": 20.542213114754098,
+        "mae": 19.97776639344262,
+        "quality": {
+          "flags": 5,
+          "flat": 48,
+          "raw": 20.542213114754098,
+          "filtered": 20.577254098360655,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 12,
+            "extra": 2,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.6678240740740741
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 20.542213114754098,
+          "mae": 21.87264344262295
+        }
+      },
+      {
+        "id": "S009",
+        "sha256": "37f117b69060f2c784d74fe973d6af30b3b978f9c7c127324273f5741749bb2e",
+        "samples": 9760,
+        "width": 8,
+        "baseline": 58.3405737704918,
+        "mae": 44.74467213114754,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 58.3405737704918,
+          "filtered": 58.3405737704918,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 1,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.254208754208754
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 58.3405737704918,
+          "mae": 48.86690573770492
+        }
+      },
+      {
+        "id": "S010",
+        "sha256": "0d694b503e5ea0f6088a790f09390efb1be2688ad92213f5e82fa2f343cd18c4",
+        "samples": 9760,
+        "width": 2,
+        "baseline": 18.190983606557378,
+        "mae": 18.19456967213115,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 18.190983606557378,
+          "filtered": 18.190983606557378,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 6,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.9272937710437711
+          }
+        },
+        "cohort": "development",
+        "transfer": {
+          "samples": 9760,
+          "width": 8,
+          "baseline": 18.190983606557378,
+          "mae": 23.79454405737705
+        }
+      },
+      {
+        "id": "S011",
+        "sha256": "374dfa06c6df18e3bd324f4c8aefa462bacb6bf9dcbfe8d58ae6e84ed2bbc443",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 5.803073770491803,
+        "mae": 5.803073770491803,
+        "quality": {
+          "flags": 2,
+          "flat": 48,
+          "raw": 5.803073770491803,
+          "filtered": 5.8281762295081965,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 19,
+            "extra": 1,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.15635521885521886
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 5.803073770491803,
+          "mae": 6.508709016393443
+        }
+      },
+      {
+        "id": "S012",
+        "sha256": "ad02ce8943d45f07bcf6f69714a61005e570f3fd26f0e8e1bac38c7ad80fcc73",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 13.22704918032787,
+        "mae": 13.22704918032787,
+        "quality": {
+          "flags": 10,
+          "flat": 48,
+          "raw": 13.22704918032787,
+          "filtered": 13.44282786885246,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 20,
+            "extra": 8,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.375
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 13.22704918032787,
+          "mae": 15.15983606557377
+        }
+      },
+      {
+        "id": "S013",
+        "sha256": "6f41486d61f25ea3c38608b650f4e9a19d5e6782113fa184408049267fd75310",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 17.645286885245902,
+        "mae": 17.645286885245902,
+        "quality": {
+          "flags": 11,
+          "flat": 48,
+          "raw": 17.645286885245902,
+          "filtered": 17.970389344262294,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 14,
+            "extra": 7,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.8846801346801347
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 17.645286885245902,
+          "mae": 18.325409836065575
+        }
+      },
+      {
+        "id": "S014",
+        "sha256": "9ff971d9225e764428182bf4833ce5a60e620b7b157df9798ea6266070442433",
+        "samples": 9600,
+        "width": 2,
+        "baseline": 15.457083333333333,
+        "mae": 14.740729166666666,
+        "quality": {
+          "flags": 0,
+          "flat": 0,
+          "raw": 15.457083333333333,
+          "filtered": 15.457083333333333,
+          "tested": 4800,
+          "tail": 0,
+          "injection": {
+            "injected": 20,
+            "detected": 20,
+            "extra": 0,
+            "tested": 4800,
+            "raw": 1.25,
+            "filtered": 0.08520833333333333
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9600,
+          "width": 2,
+          "baseline": 15.457083333333333,
+          "mae": 14.740729166666666
+        }
+      },
+      {
+        "id": "S015",
+        "sha256": "79564c46036cd6c3d1371811f2cc426c9ac14d09d7da3dcf935a65d1a633c9c6",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 31.919467213114753,
+        "mae": 31.919467213114753,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 31.919467213114753,
+          "filtered": 31.919467213114753,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 6,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.9232954545454546
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 31.919467213114753,
+          "mae": 33.50573770491803
+        }
+      },
+      {
+        "id": "S016",
+        "sha256": "a0396eaa7765e822a9520e78321044f7296888442e6258f3e33c550228d84576",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 7.6592213114754095,
+        "mae": 7.6592213114754095,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 7.6592213114754095,
+          "filtered": 7.6592213114754095,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 20,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.061132154882154885
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 7.6592213114754095,
+          "mae": 8.185553278688525
+        }
+      },
+      {
+        "id": "S017",
+        "sha256": "051e38a4601ef46f4e5be488f06e3a6c0cf53263d6166075dd94cbddec38624c",
+        "samples": 9760,
+        "width": 16,
+        "baseline": 109.26618852459016,
+        "mae": 68.04815573770492,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 109.26618852459016,
+          "filtered": 109.26618852459016,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 0,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 1.2626262626262625
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 109.26618852459016,
+          "mae": 84.39262295081967
+        }
+      },
+      {
+        "id": "S018",
+        "sha256": "664012489cbc59928d2bbd665e4f3d557421e9ecec7a8ff6f46faa64ea9e7028",
+        "samples": 9760,
+        "width": 1,
+        "baseline": 12.14733606557377,
+        "mae": 12.14733606557377,
+        "quality": {
+          "flags": 167,
+          "flat": 48,
+          "raw": 12.14733606557377,
+          "filtered": 14.355532786885245,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 15,
+            "extra": 53,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 2.8616372053872055
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 12.14733606557377,
+          "mae": 12.708401639344263
+        }
+      },
+      {
+        "id": "S019",
+        "sha256": "2c542b11398dfe863ffdfa3e94aa8ee3fe6414b5ca384c7a242b018dd9e9df12",
+        "samples": 9760,
+        "width": 2,
+        "baseline": 17.73872950819672,
+        "mae": 17.538831967213113,
+        "quality": {
+          "flags": 14,
+          "flat": 48,
+          "raw": 17.73872950819672,
+          "filtered": 17.754815573770493,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 17,
+            "extra": 1,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.34290824915824913
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 17.73872950819672,
+          "mae": 17.538831967213113
+        }
+      },
+      {
+        "id": "S020",
+        "sha256": "da48b7d4ed805218e12c70c775b47a3a111670901e06e7de843916c579278693",
+        "samples": 9760,
+        "width": 8,
+        "baseline": 18.8422131147541,
+        "mae": 15.642238729508197,
+        "quality": {
+          "flags": 0,
+          "flat": 48,
+          "raw": 18.8422131147541,
+          "filtered": 18.8422131147541,
+          "tested": 4880,
+          "tail": 128,
+          "injection": {
+            "injected": 20,
+            "detected": 19,
+            "extra": 0,
+            "tested": 4752,
+            "raw": 1.2626262626262625,
+            "filtered": 0.1388888888888889
+          }
+        },
+        "cohort": "validation",
+        "transfer": {
+          "samples": 9760,
+          "width": 2,
+          "baseline": 18.8422131147541,
+          "mae": 17.50450819672131
+        }
+      },
+      {
+        "id": "UCI",
+        "sha256": "49e7cbd14d303d63e772c7fcffa6b063bc52b97a7fa01b1135a9907b7715f415",
+        "samples": 14980,
+        "width": 1,
+        "baseline": 87.23728437917224,
+        "mae": 87.23728437917224
+      }
+    ],
+    "errors": [],
+    "routes": {
+      "/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/signal.html": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/monitor/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/physics/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/anatomy/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/lattice/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/anatomy/micro/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      },
+      "/anatomy/contacts/": {
+        "http": "200",
+        "redirect": false,
+        "tls": true
+      }
+    },
+    "routeCount": 8,
+    "modelChecks": {
+      "passed": 9,
+      "sha256": "69227a398e5f1d3177b3d6cb7b47191d09a8d1dae29de6d07fb11cbff9ff12fa"
+    },
+    "sleep": {
+      "source": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "license": "ODC-By-1.0",
+      "version": "1.0.0",
+      "n": 1,
+      "species": "human",
+      "id": "SC4001",
+      "channel": "Fpz-Cz",
+      "hz": 100,
+      "epoch_seconds": 30,
+      "files": [
+        {
+          "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001E0-PSG.edf",
+          "sha256": "2b40a18adf76af69a42d6db1f30f31d26b369f6d27ca0050ef30147ef892b131",
+          "bytes": 48338048
+        },
+        {
+          "url": "https://physionet.org/files/sleep-edfx/1.0.0/sleep-cassette/SC4001EC-Hypnogram.edf",
+          "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996",
+          "bytes": 4620
+        }
+      ],
+      "inventory": "https://github.com/mne-tools/mne-python/blob/90b91a313f2f96fcec046f4a254e4d2f8981a50f/mne/datasets/sleep_physionet/age_records.csv",
+      "utc": "2026-12-31T20:02:02+00:00",
+      "epochs": 2650,
+      "excluded": 0,
+      "stages": {
+        "1": {
+          "epochs": 58,
+          "rms_uv": 9.808
+        },
+        "2": {
+          "epochs": 250,
+          "rms_uv": 16.6
+        },
+        "3": {
+          "epochs": 101,
+          "rms_uv": 25.846
+        },
+        "4": {
+          "epochs": 119,
+          "rms_uv": 36.848
+        },
+        "R": {
+          "epochs": 125,
+          "rms_uv": 9.51
+        },
+        "W": {
+          "epochs": 1997,
+          "rms_uv": 25.88
+        }
+      }
+    },
+    "utc": "2026-12-31T20:02:03+00:00"
+  },
+  {
     "run": "53029165772",
     "revision": "e28082bd1c00ccdd2bc29b0d15ac49bfc46fe775",
     "records": [

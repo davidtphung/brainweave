@@ -1,0 +1,3312 @@
+{
+  "acquired": "2026-12-31",
+  "doi": "10.6084/m9.figshare.856713",
+  "fields": [
+    "raw",
+    "labels",
+    "membranes",
+    "synapses",
+    "mitochondria",
+    "forest (only 16\u201319)"
+  ],
+  "files": {
+    "contact.bin": {
+      "bytes": 302290,
+      "decodedBytes": 327680,
+      "decodedSha256": "c321d03adc92dc36872590e77290a7ee8d588e8d30f4537e3a7130397303a95b",
+      "sha256": "331a257fd0add7be8283d5a348da6543be98af7b60391d0a8ef9ad15fcca482a"
+    },
+    "s00.bin": {
+      "bytes": 1109312,
+      "decodedBytes": 5242880,
+      "decodedSha256": "dcaba11156a9a9abe58c48afbf7147e8ff28e27d3f657547ca01b0b1c125513e",
+      "sha256": "0611a7fda4f9d1981a3c8d8500db0105170c524f1d259da8d0a6cf577df2bfcd"
+    },
+    "s01.bin": {
+      "bytes": 1108300,
+      "decodedBytes": 5242880,
+      "decodedSha256": "36aeb384f95a3dac64bca3b3e72c2397b859e530967aacd2a1f5ef1f625f2dcd",
+      "sha256": "5cf6f24708fbf912412dd03945b82a4d1efbb905ca8481f29cb37fa7ff5130a2"
+    },
+    "s02.bin": {
+      "bytes": 1110866,
+      "decodedBytes": 5242880,
+      "decodedSha256": "5ff8f29221aa19208507d6d1130da0487b7865d5d187aba705719b0653e51fbc",
+      "sha256": "55537f49f155aa6c6b3eefda40dc5864740f1e00d4b60702153c5768999687ef"
+    },
+    "s03.bin": {
+      "bytes": 1107251,
+      "decodedBytes": 5242880,
+      "decodedSha256": "7280c256655b0332a80793fc7b6ea356f621ce63fc7bb8739a83a93e0f40bc54",
+      "sha256": "a0b829648e8692325871c7571c39120d6d979d23777bc077da461c6a73a76f68"
+    },
+    "s04.bin": {
+      "bytes": 1115466,
+      "decodedBytes": 5242880,
+      "decodedSha256": "10ef81a70596668b9c8df4b11158cae126c61ada00647bbee70e149e68df5709",
+      "sha256": "7dd363ff326f862024318d35f2dbda4defccf604eb7992351863a58989842feb"
+    },
+    "s05.bin": {
+      "bytes": 1113912,
+      "decodedBytes": 5242880,
+      "decodedSha256": "d7c59304611066ff4a795ff47d8b8f0e7e634ee34a12d167094f89d61d1b1b5c",
+      "sha256": "e5a2dbc0b7e79d846f92750c9c3aea2c3734bed7cd869fef79e2d65d17b82ef9"
+    },
+    "s06.bin": {
+      "bytes": 1113603,
+      "decodedBytes": 5242880,
+      "decodedSha256": "4afacf4cbbcab989472f6e52420b8f9186b02cc4697667b86750da8652306b53",
+      "sha256": "51111cf6375e13e53e64725bc401a1207e91406b2e97ca3b87cf322ac3137301"
+    },
+    "s07.bin": {
+      "bytes": 1105994,
+      "decodedBytes": 5242880,
+      "decodedSha256": "8afecf58933573bd5bfceb3dccf88b1357b69fd7e47efa00d849c07a37753b9f",
+      "sha256": "24d588135c134c66a186914c6df144cd0dee39a911c5268ffe8824c0de6731f5"
+    },
+    "s08.bin": {
+      "bytes": 1115426,
+      "decodedBytes": 5242880,
+      "decodedSha256": "08571f21acc2a68b56373e746a3a109d72e81da33e31b73a0223899c0a3d952f",
+      "sha256": "1666b36f9224ca274a896188ff3b150f7c6bd8f93732c6e7d646a34dc1a357a5"
+    },
+    "s09.bin": {
+      "bytes": 1116878,
+      "decodedBytes": 5242880,
+      "decodedSha256": "74d571fa1b5c4c709d6c06eafbae0cc2dab25190efa7f0cf779a91f1be58ae13",
+      "sha256": "1e7e82d08c6de0c1e6169b24d593e1c4606a7a5f90c53ddb21723c9886f23281"
+    },
+    "s10.bin": {
+      "bytes": 1121407,
+      "decodedBytes": 5242880,
+      "decodedSha256": "c4b96091bb34e12ffe6ea595a87760766c0f1fd25b72e9b5cd4a9e106e2247e2",
+      "sha256": "411ab37ea64a3e489b33e46cac9fff33597a224493791b3a3d595319eb08efc6"
+    },
+    "s11.bin": {
+      "bytes": 1119569,
+      "decodedBytes": 5242880,
+      "decodedSha256": "2df2d071781e06b6a38bd843c531644c5ac5b54f780107cc457479ec4a3ea05d",
+      "sha256": "cec0f38455b8067a68ae23805ea4434c525c7537f65cbe31c0e03f273757c2f1"
+    },
+    "s12.bin": {
+      "bytes": 1120456,
+      "decodedBytes": 5242880,
+      "decodedSha256": "56a84f395ec8a4f2a2aa92bdf1001c44fdf2f5c2c2c9939d9d2e335a89dd1ba3",
+      "sha256": "74383ed4f021020b16900f5e52517e53acae1f5fbe60091bb375a9e41fc4e352"
+    },
+    "s13.bin": {
+      "bytes": 1119599,
+      "decodedBytes": 5242880,
+      "decodedSha256": "4b956fed82c2b2ed396d6ca2b7796f51a310e47598141f4b11f50e81da4799bc",
+      "sha256": "8037a952b6da9c947a7cabe09de18ead26d6c853d47ef4c77ba87fa5fe4ea215"
+    },
+    "s14.bin": {
+      "bytes": 1113618,
+      "decodedBytes": 5242880,
+      "decodedSha256": "130fbc4b60c9240ea72f2aefb28e01b60f513245da401d6462744426891d412b",
+      "sha256": "559cea3201a1e45607436b49d083e0f6a46d60fa38d7b1dfaca4eb33af85b465"
+    },
+    "s15.bin": {
+      "bytes": 1112155,
+      "decodedBytes": 5242880,
+      "decodedSha256": "ac782d07e1bb7c0ff6b195448ac40d15ec9efb0278711811eb59c1ad865159a9",
+      "sha256": "a738ae473106e5584b48a71bb68647fd344bc231e5f0e052794979e37f53097c"
+    },
+    "s16.bin": {
+      "bytes": 1158606,
+      "decodedBytes": 6291456,
+      "decodedSha256": "bc8c4c180d7b566eeeda2ec0aba33167f70417658163b30a51546510678f3d2b",
+      "sha256": "eb25316b9a5dd34c081372130c77d77a8db0eb16149d36090a881b79375bc82f"
+    },
+    "s17.bin": {
+      "bytes": 1160151,
+      "decodedBytes": 6291456,
+      "decodedSha256": "ef887087d7a4440077b818efc836f7993507f7a2dc302453cb2bd98155124e47",
+      "sha256": "467f5117dd996369207a0c4a20f4016cc7d20104a0ec49d102f4a49285e64931"
+    },
+    "s18.bin": {
+      "bytes": 1165743,
+      "decodedBytes": 6291456,
+      "decodedSha256": "cbe885d12bb1755fa74370459bf34359977a601df98ccc430ba3d99a329df778",
+      "sha256": "38d4c6a74255822af502ac8bbde716b6e045e27827d620deab35fd1f14c0ba33"
+    },
+    "s19.bin": {
+      "bytes": 1164635,
+      "decodedBytes": 6291456,
+      "decodedSha256": "33429c3e5047edbee717737bc7eb79f5c397926afbb615b4188109d72b5fa6fe",
+      "sha256": "5d053542487dbf6b8d9c411366d7d20edeebc26df0db324afe4c000b05f55bc4"
+    },
+    "source.txt": {
+      "bytes": 2566,
+      "decodedBytes": 2566,
+      "decodedSha256": "c51511a32a4a99ab6374838b999919a0f4da67881cf42275a03353d1d0acb150",
+      "sha256": "c51511a32a4a99ab6374838b999919a0f4da67881cf42275a03353d1d0acb150"
+    },
+    "support.bin": {
+      "bytes": 27546,
+      "decodedBytes": 58032,
+      "decodedSha256": "6e84cf5cd962f8850430bf1b546012e923db717bc699598463b6e12c0280f841",
+      "sha256": "e15c530df093df5c2fdc88cc64389f23c624b575208f2c1ba83bea7150ac62a2"
+    }
+  },
+  "flags": {
+    "forest": "PREDICTED",
+    "labels": "MODELED",
+    "membranes": "MODELED",
+    "mitochondria": "MODELED",
+    "raw": "MEASURED",
+    "synapses": "MODELED",
+    "synapticFunction": "GAP"
+  },
+  "license": "CC-BY-NC-SA-3.0",
+  "membraneOverlap": {
+    "159": 597185,
+    "191": 0,
+    "223": 77799,
+    "255": 0
+  },
+  "n": null,
+  "release": "4a5f051466d24d8dc1e855ab55658bb1b1dcd6bf",
+  "reports": {
+    "PLAN.md": "fb5849f24599265bc7f71d6e86d24255d93d324bee69dd81d22099b0dbd5b8c8",
+    "evaluation.json": "e4610d4edf23e75b38879433469b74a86446b1624cd3652d3999fa230aedf15a",
+    "pin.json": "ef103cc6eb5c57e10790701176b65683cfacd182899c64482873f0270b2329bc",
+    "training.json": "de466f0e35fb0ae71d55e3fe6c46a08d8bb10d2e7f7c8dc9a9590d2681646d7d"
+  },
+  "sampleOrder": "x fastest, y down. Each field occupies a full plane in listed order.",
+  "sectionThicknessNM": [
+    45,
+    50
+  ],
+  "sections": [
+    {
+      "audit": {
+        "membranes": {
+          "black": 847503,
+          "blackCode": 0,
+          "code": 173264,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 201073,
+          "whiteCode": 173264
+        },
+        "mitochondria": {
+          "black": 971068,
+          "blackCode": 0,
+          "code": 77462,
+          "gray": 36,
+          "grayCode": 36,
+          "white": 77472,
+          "whiteCode": 77426
+        },
+        "synapses": {
+          "black": 1045811,
+          "blackCode": 0,
+          "code": 2765,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 2765,
+          "whiteCode": 2765
+        }
+      },
+      "field": "train",
+      "file": "s00.bin",
+      "index": 0,
+      "membraneOverlap": {
+        "159": 26603,
+        "191": 0,
+        "223": 1206,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            216,
+            443,
+            257,
+            558
+          ],
+          "size": 1574,
+          "x": 234,
+          "y": 502
+        },
+        {
+          "box": [
+            91,
+            275,
+            129,
+            308
+          ],
+          "size": 741,
+          "x": 108,
+          "y": 291
+        },
+        {
+          "box": [
+            850,
+            653,
+            874,
+            677
+          ],
+          "size": 450,
+          "x": 861,
+          "y": 665
+        }
+      ],
+      "range": [
+        0,
+        254
+      ],
+      "sourceHashes": {
+        "labels": "ac5effe12dd4ba1be1ba7a65606cca52d75f227b8342b1375a6c9c6f1b1d2d46",
+        "membranes": "69b32be7703e1d857ed6286cb10d14324ffd75e26a80c9b5be86fdde8ce869dd",
+        "mitochondria": "511bbbe9ce687a0422728fcc5921f5e5cb553aa9601518bf193325df19a0841f",
+        "raw": "b76df299a184d9a8616aa7867a1b0f577313e97cc9fef826a0f76f65f9676383",
+        "synapses": "53ed0b7d4e149caa8ede4bfa652389fbbccf3c6c0d238d8bf09cea9d2e8a6221"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 831914,
+          "blackCode": 0,
+          "code": 176820,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 216662,
+          "whiteCode": 176820
+        },
+        "mitochondria": {
+          "black": 974374,
+          "blackCode": 0,
+          "code": 74181,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 74202,
+          "whiteCode": 74181
+        },
+        "synapses": {
+          "black": 1044040,
+          "blackCode": 0,
+          "code": 4536,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 4536,
+          "whiteCode": 4536
+        }
+      },
+      "field": "train",
+      "file": "s01.bin",
+      "index": 1,
+      "membraneOverlap": {
+        "159": 36581,
+        "191": 0,
+        "223": 3261,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            267,
+            718,
+            298,
+            760
+          ],
+          "size": 917,
+          "x": 284,
+          "y": 737
+        },
+        {
+          "box": [
+            766,
+            461,
+            811,
+            516
+          ],
+          "size": 798,
+          "x": 792,
+          "y": 486
+        },
+        {
+          "box": [
+            91,
+            261,
+            119,
+            297
+          ],
+          "size": 584,
+          "x": 103,
+          "y": 280
+        },
+        {
+          "box": [
+            808,
+            524,
+            830,
+            560
+          ],
+          "size": 536,
+          "x": 818,
+          "y": 540
+        },
+        {
+          "box": [
+            241,
+            344,
+            262,
+            375
+          ],
+          "size": 488,
+          "x": 251,
+          "y": 359
+        },
+        {
+          "box": [
+            911,
+            797,
+            938,
+            822
+          ],
+          "size": 481,
+          "x": 925,
+          "y": 808
+        },
+        {
+          "box": [
+            226,
+            520,
+            255,
+            554
+          ],
+          "size": 446,
+          "x": 238,
+          "y": 538
+        },
+        {
+          "box": [
+            74,
+            585,
+            92,
+            606
+          ],
+          "size": 286,
+          "x": 83,
+          "y": 594
+        }
+      ],
+      "range": [
+        0,
+        252
+      ],
+      "sourceHashes": {
+        "labels": "04310c96efc2456b98f50320d55c25e0a73448b9e761d9c0f675d561484e112f",
+        "membranes": "237c0c6c58f0b213d5319415b4a794e3703ffeff70b4af77c023f2c7e566359f",
+        "mitochondria": "2e8a00b9d45eb0731cea31d0bdb3f001591c3a7bd4c29566437a65add85dfa90",
+        "raw": "718808c0149d6e24ee7b12085695c1ff8e3afb8e5dd13e18ca291fc9b60fcd09",
+        "synapses": "961c7b37dd7abc80e43b916683b5ca72ecd2646e5966d737051134f730b622bf"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 823008,
+          "blackCode": 0,
+          "code": 182950,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 225568,
+          "whiteCode": 182950
+        },
+        "mitochondria": {
+          "black": 985783,
+          "blackCode": 0,
+          "code": 62505,
+          "gray": 10,
+          "grayCode": 10,
+          "white": 62783,
+          "whiteCode": 62495
+        },
+        "synapses": {
+          "black": 1039564,
+          "blackCode": 0,
+          "code": 9012,
+          "gray": 2,
+          "grayCode": 2,
+          "white": 9010,
+          "whiteCode": 9010
+        }
+      },
+      "field": "train",
+      "file": "s02.bin",
+      "index": 2,
+      "membraneOverlap": {
+        "159": 36141,
+        "191": 0,
+        "223": 6477,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            778,
+            468,
+            823,
+            540
+          ],
+          "size": 1278,
+          "x": 802,
+          "y": 504
+        },
+        {
+          "box": [
+            82,
+            227,
+            125,
+            313
+          ],
+          "size": 1267,
+          "x": 100,
+          "y": 273
+        },
+        {
+          "box": [
+            3,
+            255,
+            57,
+            292
+          ],
+          "size": 1194,
+          "x": 35,
+          "y": 277
+        },
+        {
+          "box": [
+            901,
+            798,
+            956,
+            830
+          ],
+          "size": 685,
+          "x": 925,
+          "y": 809
+        },
+        {
+          "box": [
+            268,
+            740,
+            304,
+            769
+          ],
+          "size": 642,
+          "x": 283,
+          "y": 751
+        },
+        {
+          "box": [
+            816,
+            579,
+            843,
+            614
+          ],
+          "size": 637,
+          "x": 831,
+          "y": 595
+        },
+        {
+          "box": [
+            763,
+            792,
+            795,
+            839
+          ],
+          "size": 637,
+          "x": 777,
+          "y": 813
+        },
+        {
+          "box": [
+            63,
+            586,
+            96,
+            617
+          ],
+          "size": 622,
+          "x": 77,
+          "y": 603
+        },
+        {
+          "box": [
+            300,
+            683,
+            329,
+            710
+          ],
+          "size": 514,
+          "x": 314,
+          "y": 697
+        },
+        {
+          "box": [
+            235,
+            347,
+            252,
+            383
+          ],
+          "size": 458,
+          "x": 242,
+          "y": 365
+        },
+        {
+          "box": [
+            715,
+            396,
+            737,
+            422
+          ],
+          "size": 420,
+          "x": 725,
+          "y": 408
+        },
+        {
+          "box": [
+            232,
+            536,
+            255,
+            557
+          ],
+          "size": 341,
+          "x": 243,
+          "y": 545
+        },
+        {
+          "box": [
+            259,
+            577,
+            278,
+            598
+          ],
+          "size": 315,
+          "x": 268,
+          "y": 587
+        }
+      ],
+      "range": [
+        0,
+        254
+      ],
+      "sourceHashes": {
+        "labels": "9caa63a024514b628e017d5df87b6e97304cdb33c77dedddf3b05af0094f8cfd",
+        "membranes": "d7a5e1351d99d250bda5765b5573b2b66aa3bad39d518a62173301b532e1b1a3",
+        "mitochondria": "73d3fefd0be7846ff27debbae41c52630913aa79233151b19f7cb6b4cf69e48f",
+        "raw": "0e2480e0164bcbc2704d76232919f5fcc0540988c6f91a8a78b8f514718717a4",
+        "synapses": "5615a9b85646fd6af4925ec10f234a2185df0ce44d3aed4a88a867a0b0ee2792"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 836896,
+          "blackCode": 0,
+          "code": 177463,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 211680,
+          "whiteCode": 177463
+        },
+        "mitochondria": {
+          "black": 996559,
+          "blackCode": 0,
+          "code": 52015,
+          "gray": 32,
+          "grayCode": 32,
+          "white": 51985,
+          "whiteCode": 51983
+        },
+        "synapses": {
+          "black": 1038232,
+          "blackCode": 0,
+          "code": 10344,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 10344,
+          "whiteCode": 10344
+        }
+      },
+      "field": "train",
+      "file": "s03.bin",
+      "index": 3,
+      "membraneOverlap": {
+        "159": 27611,
+        "191": 0,
+        "223": 6606,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            23,
+            262,
+            71,
+            292
+          ],
+          "size": 1057,
+          "x": 49,
+          "y": 275
+        },
+        {
+          "box": [
+            235,
+            334,
+            265,
+            407
+          ],
+          "size": 977,
+          "x": 248,
+          "y": 369
+        },
+        {
+          "box": [
+            897,
+            798,
+            965,
+            830
+          ],
+          "size": 951,
+          "x": 932,
+          "y": 810
+        },
+        {
+          "box": [
+            718,
+            382,
+            751,
+            440
+          ],
+          "size": 913,
+          "x": 737,
+          "y": 407
+        },
+        {
+          "box": [
+            971,
+            319,
+            1024,
+            339
+          ],
+          "size": 686,
+          "x": 998,
+          "y": 328
+        },
+        {
+          "box": [
+            308,
+            681,
+            337,
+            711
+          ],
+          "size": 653,
+          "x": 322,
+          "y": 695
+        },
+        {
+          "box": [
+            845,
+            669,
+            871,
+            710
+          ],
+          "size": 640,
+          "x": 859,
+          "y": 688
+        },
+        {
+          "box": [
+            761,
+            793,
+            785,
+            834
+          ],
+          "size": 640,
+          "x": 773,
+          "y": 812
+        },
+        {
+          "box": [
+            726,
+            729,
+            765,
+            758
+          ],
+          "size": 637,
+          "x": 743,
+          "y": 744
+        },
+        {
+          "box": [
+            75,
+            587,
+            107,
+            610
+          ],
+          "size": 575,
+          "x": 89,
+          "y": 598
+        },
+        {
+          "box": [
+            20,
+            834,
+            46,
+            869
+          ],
+          "size": 575,
+          "x": 33,
+          "y": 851
+        },
+        {
+          "box": [
+            800,
+            563,
+            827,
+            594
+          ],
+          "size": 572,
+          "x": 811,
+          "y": 578
+        },
+        {
+          "box": [
+            286,
+            733,
+            319,
+            756
+          ],
+          "size": 540,
+          "x": 303,
+          "y": 745
+        },
+        {
+          "box": [
+            799,
+            487,
+            824,
+            524
+          ],
+          "size": 502,
+          "x": 813,
+          "y": 504
+        },
+        {
+          "box": [
+            112,
+            281,
+            143,
+            303
+          ],
+          "size": 426,
+          "x": 126,
+          "y": 292
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "e6c0deddfdbc19bc50ebef75f23800ab75ab233e4bb7e37a7a0f9f0d4ffcbc3d",
+        "membranes": "48b145fb2dc5e5c01a44ab97c8deb0371ad549d8abba36e9e26bec5c0c3d935b",
+        "mitochondria": "e0377cb8e617ff8dda0dfcc920eb4d513d7809bfd7ccc13f059c651afe224f93",
+        "raw": "1d6ca42fad097c8647b5e077ade1e7cb124d09aa11ef51b22c74367a44b04af6",
+        "synapses": "8fff021eb41ab2a1f360e5ca635fd1000392fccfbd31923ce0201140d58948d5"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 814804,
+          "blackCode": 0,
+          "code": 186884,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 233772,
+          "whiteCode": 186884
+        },
+        "mitochondria": {
+          "black": 1007090,
+          "blackCode": 0,
+          "code": 41478,
+          "gray": 51,
+          "grayCode": 51,
+          "white": 41435,
+          "whiteCode": 41427
+        },
+        "synapses": {
+          "black": 1039684,
+          "blackCode": 0,
+          "code": 8892,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 8892,
+          "whiteCode": 8892
+        }
+      },
+      "field": "train",
+      "file": "s04.bin",
+      "index": 4,
+      "membraneOverlap": {
+        "159": 40656,
+        "191": 0,
+        "223": 6232,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            904,
+            803,
+            990,
+            828
+          ],
+          "size": 1125,
+          "x": 945,
+          "y": 813
+        },
+        {
+          "box": [
+            729,
+            380,
+            756,
+            453
+          ],
+          "size": 1118,
+          "x": 743,
+          "y": 413
+        },
+        {
+          "box": [
+            284,
+            666,
+            334,
+            724
+          ],
+          "size": 888,
+          "x": 310,
+          "y": 692
+        },
+        {
+          "box": [
+            8,
+            576,
+            58,
+            599
+          ],
+          "size": 790,
+          "x": 33,
+          "y": 588
+        },
+        {
+          "box": [
+            228,
+            345,
+            254,
+            401
+          ],
+          "size": 776,
+          "x": 239,
+          "y": 372
+        },
+        {
+          "box": [
+            728,
+            736,
+            768,
+            767
+          ],
+          "size": 710,
+          "x": 747,
+          "y": 750
+        },
+        {
+          "box": [
+            29,
+            270,
+            64,
+            308
+          ],
+          "size": 690,
+          "x": 47,
+          "y": 288
+        },
+        {
+          "box": [
+            757,
+            795,
+            783,
+            831
+          ],
+          "size": 584,
+          "x": 769,
+          "y": 812
+        },
+        {
+          "box": [
+            125,
+            291,
+            158,
+            324
+          ],
+          "size": 565,
+          "x": 139,
+          "y": 309
+        },
+        {
+          "box": [
+            792,
+            569,
+            824,
+            590
+          ],
+          "size": 429,
+          "x": 808,
+          "y": 578
+        },
+        {
+          "box": [
+            252,
+            536,
+            282,
+            572
+          ],
+          "size": 421,
+          "x": 265,
+          "y": 554
+        },
+        {
+          "box": [
+            814,
+            499,
+            836,
+            519
+          ],
+          "size": 317,
+          "x": 824,
+          "y": 508
+        },
+        {
+          "box": [
+            66,
+            622,
+            86,
+            639
+          ],
+          "size": 240,
+          "x": 76,
+          "y": 630
+        },
+        {
+          "box": [
+            21,
+            845,
+            42,
+            862
+          ],
+          "size": 239,
+          "x": 31,
+          "y": 852
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "5cc5cab300fa49ed707dce371ce117fe2ef2e3d5ad1b7ade7e6a912dac627c21",
+        "membranes": "fabd6ed75c1ab1129d25b82d7b05b6e3e47ecd4fded5e8c50bebc79e52d338a2",
+        "mitochondria": "766dba641e9f15443e154b1c58f12e1a63aa526102329b42f2934430e0195919",
+        "raw": "6be1ca5151edf4ffbe79745ce3a1cad784a83fc5843120820ba4133474c41bab",
+        "synapses": "05b4419acd1d06db7f689914fefaaa5778bde355fba94b77cd4fb62c84599aa6"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 829261,
+          "blackCode": 0,
+          "code": 181946,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 219315,
+          "whiteCode": 181946
+        },
+        "mitochondria": {
+          "black": 1004973,
+          "blackCode": 0,
+          "code": 43583,
+          "gray": 3,
+          "grayCode": 3,
+          "white": 43600,
+          "whiteCode": 43580
+        },
+        "synapses": {
+          "black": 1039840,
+          "blackCode": 0,
+          "code": 8736,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 8736,
+          "whiteCode": 8736
+        }
+      },
+      "field": "train",
+      "file": "s05.bin",
+      "index": 5,
+      "membraneOverlap": {
+        "159": 31410,
+        "191": 0,
+        "223": 5959,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            729,
+            364,
+            760,
+            449
+          ],
+          "size": 1455,
+          "x": 745,
+          "y": 406
+        },
+        {
+          "box": [
+            239,
+            893,
+            278,
+            943
+          ],
+          "size": 1255,
+          "x": 257,
+          "y": 919
+        },
+        {
+          "box": [
+            308,
+            669,
+            340,
+            745
+          ],
+          "size": 965,
+          "x": 321,
+          "y": 709
+        },
+        {
+          "box": [
+            226,
+            352,
+            254,
+            403
+          ],
+          "size": 694,
+          "x": 238,
+          "y": 381
+        },
+        {
+          "box": [
+            744,
+            788,
+            770,
+            825
+          ],
+          "size": 651,
+          "x": 758,
+          "y": 804
+        },
+        {
+          "box": [
+            723,
+            741,
+            757,
+            766
+          ],
+          "size": 607,
+          "x": 739,
+          "y": 752
+        },
+        {
+          "box": [
+            963,
+            808,
+            1002,
+            829
+          ],
+          "size": 572,
+          "x": 980,
+          "y": 818
+        },
+        {
+          "box": [
+            344,
+            450,
+            377,
+            473
+          ],
+          "size": 471,
+          "x": 359,
+          "y": 461
+        },
+        {
+          "box": [
+            898,
+            808,
+            931,
+            832
+          ],
+          "size": 468,
+          "x": 914,
+          "y": 820
+        },
+        {
+          "box": [
+            71,
+            626,
+            96,
+            649
+          ],
+          "size": 445,
+          "x": 83,
+          "y": 637
+        },
+        {
+          "box": [
+            25,
+            838,
+            46,
+            864
+          ],
+          "size": 388,
+          "x": 36,
+          "y": 851
+        },
+        {
+          "box": [
+            154,
+            322,
+            178,
+            347
+          ],
+          "size": 387,
+          "x": 166,
+          "y": 335
+        },
+        {
+          "box": [
+            24,
+            578,
+            59,
+            597
+          ],
+          "size": 378,
+          "x": 41,
+          "y": 588
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "e79b0bbc7db40879cc3b3e548f04ce36c08268188cef48cd36acc0fc117fc89f",
+        "membranes": "cf2a0cf4d359511eec00465c79320081202e1a9e0ef7acf646ac868ef01f864e",
+        "mitochondria": "3afce96c2e5586153f3f3f94916688ee049c1dea8af42d5b66f72a19612be91d",
+        "raw": "5c208cd81d2bebe969e07f5c6717514e8c5c2e9967bac3685ddb71add9142b94",
+        "synapses": "8ab560b613eac7927fb4fd685ee257ca8f030d2d3e82422557e8ee0e5daf2859"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 819517,
+          "blackCode": 0,
+          "code": 183302,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 229059,
+          "whiteCode": 183302
+        },
+        "mitochondria": {
+          "black": 1000325,
+          "blackCode": 0,
+          "code": 48240,
+          "gray": 19,
+          "grayCode": 19,
+          "white": 48232,
+          "whiteCode": 48221
+        },
+        "synapses": {
+          "black": 1040718,
+          "blackCode": 0,
+          "code": 7858,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 7858,
+          "whiteCode": 7858
+        }
+      },
+      "field": "train",
+      "file": "s06.bin",
+      "index": 6,
+      "membraneOverlap": {
+        "159": 40489,
+        "191": 0,
+        "223": 5268,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            6,
+            833,
+            52,
+            897
+          ],
+          "size": 1192,
+          "x": 33,
+          "y": 865
+        },
+        {
+          "box": [
+            740,
+            353,
+            760,
+            436
+          ],
+          "size": 1009,
+          "x": 750,
+          "y": 396
+        },
+        {
+          "box": [
+            229,
+            856,
+            266,
+            914
+          ],
+          "size": 887,
+          "x": 249,
+          "y": 883
+        },
+        {
+          "box": [
+            0,
+            301,
+            32,
+            347
+          ],
+          "size": 746,
+          "x": 15,
+          "y": 323
+        },
+        {
+          "box": [
+            307,
+            686,
+            333,
+            736
+          ],
+          "size": 710,
+          "x": 317,
+          "y": 712
+        },
+        {
+          "box": [
+            744,
+            787,
+            772,
+            825
+          ],
+          "size": 603,
+          "x": 758,
+          "y": 806
+        },
+        {
+          "box": [
+            340,
+            445,
+            374,
+            472
+          ],
+          "size": 580,
+          "x": 356,
+          "y": 459
+        },
+        {
+          "box": [
+            68,
+            626,
+            95,
+            655
+          ],
+          "size": 508,
+          "x": 81,
+          "y": 642
+        },
+        {
+          "box": [
+            847,
+            704,
+            867,
+            734
+          ],
+          "size": 420,
+          "x": 855,
+          "y": 717
+        },
+        {
+          "box": [
+            41,
+            570,
+            66,
+            591
+          ],
+          "size": 353,
+          "x": 51,
+          "y": 580
+        },
+        {
+          "box": [
+            261,
+            545,
+            283,
+            571
+          ],
+          "size": 298,
+          "x": 272,
+          "y": 558
+        },
+        {
+          "box": [
+            728,
+            747,
+            752,
+            762
+          ],
+          "size": 279,
+          "x": 739,
+          "y": 753
+        },
+        {
+          "box": [
+            905,
+            813,
+            929,
+            829
+          ],
+          "size": 273,
+          "x": 917,
+          "y": 821
+        }
+      ],
+      "range": [
+        0,
+        254
+      ],
+      "sourceHashes": {
+        "labels": "7a0d0a0b5068747f30f2db273fd7b9add8370c324a073eb1bb8b642df162157d",
+        "membranes": "f7671946c367eb6da32eeb8dc3650736fc3a5bc598e03867195b28d5ba04e169",
+        "mitochondria": "b9522d90da07f087418af695ab557cc5691548edcff8ca71143a6a0dd1694230",
+        "raw": "db5ad4774950f7b0656853328bd8ef1e43f7b0790bf417c760a0cf1a1ac9999e",
+        "synapses": "866a9ad726f90602a36fc79249240bbd9610b872a351413b09bec771d86229f0"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 846173,
+          "blackCode": 0,
+          "code": 167169,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 202403,
+          "whiteCode": 167169
+        },
+        "mitochondria": {
+          "black": 995867,
+          "blackCode": 0,
+          "code": 52709,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 52709,
+          "whiteCode": 52709
+        },
+        "synapses": {
+          "black": 1039834,
+          "blackCode": 0,
+          "code": 8742,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 8742,
+          "whiteCode": 8742
+        }
+      },
+      "field": "train",
+      "file": "s07.bin",
+      "index": 7,
+      "membraneOverlap": {
+        "159": 29611,
+        "191": 0,
+        "223": 5623,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            0,
+            856,
+            42,
+            906
+          ],
+          "size": 884,
+          "x": 19,
+          "y": 879
+        },
+        {
+          "box": [
+            86,
+            352,
+            129,
+            392
+          ],
+          "size": 831,
+          "x": 107,
+          "y": 370
+        },
+        {
+          "box": [
+            7,
+            570,
+            69,
+            605
+          ],
+          "size": 807,
+          "x": 40,
+          "y": 590
+        },
+        {
+          "box": [
+            0,
+            311,
+            43,
+            376
+          ],
+          "size": 742,
+          "x": 22,
+          "y": 340
+        },
+        {
+          "box": [
+            264,
+            551,
+            289,
+            588
+          ],
+          "size": 654,
+          "x": 276,
+          "y": 571
+        },
+        {
+          "box": [
+            230,
+            956,
+            258,
+            1001
+          ],
+          "size": 648,
+          "x": 241,
+          "y": 981
+        },
+        {
+          "box": [
+            306,
+            691,
+            329,
+            737
+          ],
+          "size": 567,
+          "x": 315,
+          "y": 717
+        },
+        {
+          "box": [
+            245,
+            845,
+            269,
+            880
+          ],
+          "size": 469,
+          "x": 256,
+          "y": 863
+        },
+        {
+          "box": [
+            736,
+            791,
+            761,
+            828
+          ],
+          "size": 460,
+          "x": 750,
+          "y": 810
+        },
+        {
+          "box": [
+            193,
+            978,
+            226,
+            1000
+          ],
+          "size": 437,
+          "x": 207,
+          "y": 988
+        },
+        {
+          "box": [
+            843,
+            573,
+            881,
+            595
+          ],
+          "size": 396,
+          "x": 863,
+          "y": 586
+        },
+        {
+          "box": [
+            346,
+            456,
+            378,
+            477
+          ],
+          "size": 371,
+          "x": 360,
+          "y": 466
+        },
+        {
+          "box": [
+            740,
+            360,
+            759,
+            393
+          ],
+          "size": 361,
+          "x": 750,
+          "y": 376
+        },
+        {
+          "box": [
+            746,
+            412,
+            762,
+            444
+          ],
+          "size": 315,
+          "x": 755,
+          "y": 428
+        },
+        {
+          "box": [
+            71,
+            630,
+            92,
+            651
+          ],
+          "size": 297,
+          "x": 80,
+          "y": 640
+        },
+        {
+          "box": [
+            156,
+            779,
+            176,
+            799
+          ],
+          "size": 255,
+          "x": 166,
+          "y": 787
+        },
+        {
+          "box": [
+            729,
+            750,
+            753,
+            765
+          ],
+          "size": 248,
+          "x": 740,
+          "y": 757
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "01f993e245165b2adce9a46306e0026e096112af93b5e031c6f0968463143e87",
+        "membranes": "12651668648abda93acfc7b1d9163f42de0db24dfaf0081cb2bc145c303b8859",
+        "mitochondria": "475b66b3a96970d17f2e8bfe466a61232582640fb91e62ba1643250451ce701b",
+        "raw": "5a0611902a45f3bf368ffc3312c74b0f2a8f923bba6f73d9041c727d3060bfbf",
+        "synapses": "43021b322c5e04eea79edbea94c329a7ca3fb413da445c827f63e1969464ca2c"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 831788,
+          "blackCode": 0,
+          "code": 182597,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 216788,
+          "whiteCode": 182597
+        },
+        "mitochondria": {
+          "black": 993259,
+          "blackCode": 0,
+          "code": 55314,
+          "gray": 6,
+          "grayCode": 6,
+          "white": 55311,
+          "whiteCode": 55308
+        },
+        "synapses": {
+          "black": 1042417,
+          "blackCode": 0,
+          "code": 6159,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 6159,
+          "whiteCode": 6159
+        }
+      },
+      "field": "train",
+      "file": "s08.bin",
+      "index": 8,
+      "membraneOverlap": {
+        "159": 30174,
+        "191": 0,
+        "223": 4017,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            413,
+            0,
+            469,
+            40
+          ],
+          "size": 1012,
+          "x": 438,
+          "y": 15
+        },
+        {
+          "box": [
+            1,
+            831,
+            52,
+            895
+          ],
+          "size": 852,
+          "x": 28,
+          "y": 866
+        },
+        {
+          "box": [
+            74,
+            355,
+            114,
+            390
+          ],
+          "size": 845,
+          "x": 97,
+          "y": 371
+        },
+        {
+          "box": [
+            918,
+            289,
+            959,
+            315
+          ],
+          "size": 572,
+          "x": 939,
+          "y": 300
+        },
+        {
+          "box": [
+            336,
+            454,
+            379,
+            475
+          ],
+          "size": 491,
+          "x": 357,
+          "y": 465
+        },
+        {
+          "box": [
+            838,
+            573,
+            877,
+            591
+          ],
+          "size": 452,
+          "x": 857,
+          "y": 583
+        },
+        {
+          "box": [
+            730,
+            788,
+            753,
+            826
+          ],
+          "size": 377,
+          "x": 742,
+          "y": 806
+        },
+        {
+          "box": [
+            264,
+            550,
+            286,
+            585
+          ],
+          "size": 376,
+          "x": 275,
+          "y": 566
+        },
+        {
+          "box": [
+            300,
+            694,
+            324,
+            736
+          ],
+          "size": 304,
+          "x": 311,
+          "y": 714
+        },
+        {
+          "box": [
+            801,
+            647,
+            833,
+            664
+          ],
+          "size": 266,
+          "x": 816,
+          "y": 655
+        },
+        {
+          "box": [
+            743,
+            415,
+            761,
+            437
+          ],
+          "size": 213,
+          "x": 752,
+          "y": 425
+        },
+        {
+          "box": [
+            70,
+            627,
+            87,
+            646
+          ],
+          "size": 213,
+          "x": 79,
+          "y": 635
+        },
+        {
+          "box": [
+            873,
+            838,
+            890,
+            858
+          ],
+          "size": 186,
+          "x": 881,
+          "y": 846
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "e412bd39fa5ccc797ba7a3ffdf450fa6dc5b0ff2412375e381cf22c580540b21",
+        "membranes": "0917cdaa7e0b657d6e4897bb0268d8a1019bad56d55488559c6b7476a81fc660",
+        "mitochondria": "7327b9c3627d6a57afecd95884b51160ae42823240e8a71c29d3d4c7c47f63e2",
+        "raw": "9cff4e390c3604152a2b7a70d99e96edc45d1e50b48ae64b042ed2220fbdfbb9",
+        "synapses": "8c7096612c2b40d709ea3163da12fecc4208affcc5b55b9a2160d46b6215187d"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 830055,
+          "blackCode": 0,
+          "code": 178435,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 218521,
+          "whiteCode": 178435
+        },
+        "mitochondria": {
+          "black": 1000794,
+          "blackCode": 0,
+          "code": 47782,
+          "gray": 39,
+          "grayCode": 39,
+          "white": 47743,
+          "whiteCode": 47743
+        },
+        "synapses": {
+          "black": 1041030,
+          "blackCode": 0,
+          "code": 7546,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 7546,
+          "whiteCode": 7546
+        }
+      },
+      "field": "train",
+      "file": "s09.bin",
+      "index": 9,
+      "membraneOverlap": {
+        "159": 35307,
+        "191": 0,
+        "223": 4779,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            163,
+            716,
+            241,
+            791
+          ],
+          "size": 1992,
+          "x": 204,
+          "y": 750
+        },
+        {
+          "box": [
+            152,
+            899,
+            193,
+            945
+          ],
+          "size": 1262,
+          "x": 171,
+          "y": 921
+        },
+        {
+          "box": [
+            915,
+            286,
+            950,
+            313
+          ],
+          "size": 690,
+          "x": 932,
+          "y": 299
+        },
+        {
+          "box": [
+            65,
+            623,
+            101,
+            656
+          ],
+          "size": 588,
+          "x": 82,
+          "y": 640
+        },
+        {
+          "box": [
+            323,
+            453,
+            387,
+            480
+          ],
+          "size": 524,
+          "x": 360,
+          "y": 471
+        },
+        {
+          "box": [
+            849,
+            571,
+            900,
+            596
+          ],
+          "size": 502,
+          "x": 873,
+          "y": 582
+        },
+        {
+          "box": [
+            416,
+            11,
+            444,
+            37
+          ],
+          "size": 446,
+          "x": 431,
+          "y": 24
+        },
+        {
+          "box": [
+            79,
+            382,
+            103,
+            405
+          ],
+          "size": 323,
+          "x": 91,
+          "y": 393
+        },
+        {
+          "box": [
+            734,
+            796,
+            751,
+            820
+          ],
+          "size": 307,
+          "x": 742,
+          "y": 808
+        },
+        {
+          "box": [
+            36,
+            836,
+            55,
+            867
+          ],
+          "size": 276,
+          "x": 46,
+          "y": 852
+        },
+        {
+          "box": [
+            876,
+            842,
+            895,
+            859
+          ],
+          "size": 215,
+          "x": 884,
+          "y": 849
+        },
+        {
+          "box": [
+            2,
+            871,
+            30,
+            890
+          ],
+          "size": 215,
+          "x": 16,
+          "y": 880
+        },
+        {
+          "box": [
+            269,
+            550,
+            289,
+            569
+          ],
+          "size": 206,
+          "x": 278,
+          "y": 559
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "c4932566c11bedd58333ab2fc60c1f211509ef5db9bdb841d0df086f4a3bb794",
+        "membranes": "1719691ffd18184091d32d993547e90787fea106a4d13049458f318c01369177",
+        "mitochondria": "d276b2913dbf0505e59a01e4c7616a8ab66c2fd87431af5fa32800990f02c377",
+        "raw": "eeb17b2971d467a96525d879037d69d5973c998f5e4bcafe6d9adec08b4457a5",
+        "synapses": "12794fe7af38c1c2c5fd53905210de69b9f2ce8e366cbab2db7991bd608b046c"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 823327,
+          "blackCode": 0,
+          "code": 186478,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 225249,
+          "whiteCode": 186478
+        },
+        "mitochondria": {
+          "black": 1001026,
+          "blackCode": 0,
+          "code": 47550,
+          "gray": 15,
+          "grayCode": 15,
+          "white": 47535,
+          "whiteCode": 47535
+        },
+        "synapses": {
+          "black": 1043462,
+          "blackCode": 0,
+          "code": 5114,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 5114,
+          "whiteCode": 5114
+        }
+      },
+      "field": "train",
+      "file": "s10.bin",
+      "index": 10,
+      "membraneOverlap": {
+        "159": 35319,
+        "191": 0,
+        "223": 3452,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            196,
+            728,
+            249,
+            770
+          ],
+          "size": 1232,
+          "x": 221,
+          "y": 749
+        },
+        {
+          "box": [
+            146,
+            873,
+            213,
+            917
+          ],
+          "size": 1161,
+          "x": 182,
+          "y": 892
+        },
+        {
+          "box": [
+            412,
+            0,
+            441,
+            40
+          ],
+          "size": 718,
+          "x": 427,
+          "y": 20
+        },
+        {
+          "box": [
+            294,
+            959,
+            333,
+            1009
+          ],
+          "size": 706,
+          "x": 314,
+          "y": 984
+        },
+        {
+          "box": [
+            326,
+            458,
+            371,
+            479
+          ],
+          "size": 499,
+          "x": 348,
+          "y": 470
+        },
+        {
+          "box": [
+            49,
+            372,
+            89,
+            404
+          ],
+          "size": 395,
+          "x": 70,
+          "y": 389
+        },
+        {
+          "box": [
+            857,
+            574,
+            877,
+            591
+          ],
+          "size": 222,
+          "x": 867,
+          "y": 583
+        },
+        {
+          "box": [
+            904,
+            282,
+            920,
+            302
+          ],
+          "size": 181,
+          "x": 912,
+          "y": 292
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "beecf7d14b69f0fe7e856fd45a3d49fa15c40a0e3efccc48ee3d7cba8018ceea",
+        "membranes": "abefd5269b3e432d043015e9e635e37cd210f63e036a115f325c38f29f70e7d3",
+        "mitochondria": "ad41c7ce9e4b44dacb509c861ab263f783fdd4624518dbdc5731a5dea171b973",
+        "raw": "6a9debebb6e78e0789b732d16ef4755011b5047299f9f1c22edb28a06c106a16",
+        "synapses": "2ea9bf4a80b348c4ddfdf3d2a3b42118c31ef6a8daed0de46d0087d7e4004dea"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 835098,
+          "blackCode": 0,
+          "code": 179500,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 213478,
+          "whiteCode": 179500
+        },
+        "mitochondria": {
+          "black": 995930,
+          "blackCode": 0,
+          "code": 52646,
+          "gray": 12,
+          "grayCode": 12,
+          "white": 52634,
+          "whiteCode": 52634
+        },
+        "synapses": {
+          "black": 1041409,
+          "blackCode": 0,
+          "code": 7167,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 7167,
+          "whiteCode": 7167
+        }
+      },
+      "field": "train",
+      "file": "s11.bin",
+      "index": 11,
+      "membraneOverlap": {
+        "159": 28791,
+        "191": 0,
+        "223": 5187,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            145,
+            865,
+            214,
+            909
+          ],
+          "size": 1467,
+          "x": 184,
+          "y": 881
+        },
+        {
+          "box": [
+            208,
+            743,
+            272,
+            782
+          ],
+          "size": 1435,
+          "x": 238,
+          "y": 760
+        },
+        {
+          "box": [
+            86,
+            664,
+            168,
+            722
+          ],
+          "size": 1292,
+          "x": 127,
+          "y": 693
+        },
+        {
+          "box": [
+            307,
+            939,
+            332,
+            998
+          ],
+          "size": 963,
+          "x": 318,
+          "y": 966
+        },
+        {
+          "box": [
+            415,
+            0,
+            438,
+            55
+          ],
+          "size": 745,
+          "x": 427,
+          "y": 25
+        },
+        {
+          "box": [
+            39,
+            910,
+            101,
+            975
+          ],
+          "size": 678,
+          "x": 68,
+          "y": 941
+        },
+        {
+          "box": [
+            246,
+            524,
+            275,
+            554
+          ],
+          "size": 431,
+          "x": 261,
+          "y": 538
+        },
+        {
+          "box": [
+            892,
+            279,
+            907,
+            292
+          ],
+          "size": 156,
+          "x": 899,
+          "y": 284
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "f9bec2fdddf5b502a3e74ae91769006b6d9b6de34dab3e2b16ed4a5a8d42156c",
+        "membranes": "ab3751ea05eecd5dfb0d8a538807fcdd384bf7b657be1ade9cfc1fbb0567a5d3",
+        "mitochondria": "c02adc9a9a9df771d7e798ad01f1048b46d404cbea9c5e7705d26b80a8edf180",
+        "raw": "318f17e45754e890ab7df384a1f3941bebeea4864fe4b49a34758a858de56bbe",
+        "synapses": "fd84efadd225f58b650ab8514dc074dc015f1a00da4441f36ad5a955a1816452"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 827183,
+          "blackCode": 0,
+          "code": 186501,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 221393,
+          "whiteCode": 186501
+        },
+        "mitochondria": {
+          "black": 992745,
+          "blackCode": 0,
+          "code": 55831,
+          "gray": 12,
+          "grayCode": 12,
+          "white": 55819,
+          "whiteCode": 55819
+        },
+        "synapses": {
+          "black": 1043940,
+          "blackCode": 0,
+          "code": 4636,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 4636,
+          "whiteCode": 4636
+        }
+      },
+      "field": "guard",
+      "file": "s12.bin",
+      "index": 12,
+      "membraneOverlap": {
+        "159": 31957,
+        "191": 0,
+        "223": 2935,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            151,
+            849,
+            214,
+            879
+          ],
+          "size": 989,
+          "x": 184,
+          "y": 862
+        },
+        {
+          "box": [
+            296,
+            926,
+            334,
+            979
+          ],
+          "size": 929,
+          "x": 319,
+          "y": 954
+        },
+        {
+          "box": [
+            36,
+            912,
+            98,
+            974
+          ],
+          "size": 800,
+          "x": 63,
+          "y": 944
+        },
+        {
+          "box": [
+            93,
+            684,
+            138,
+            712
+          ],
+          "size": 551,
+          "x": 116,
+          "y": 697
+        },
+        {
+          "box": [
+            270,
+            514,
+            291,
+            547
+          ],
+          "size": 425,
+          "x": 278,
+          "y": 531
+        },
+        {
+          "box": [
+            538,
+            38,
+            562,
+            62
+          ],
+          "size": 362,
+          "x": 551,
+          "y": 50
+        },
+        {
+          "box": [
+            302,
+            479,
+            332,
+            496
+          ],
+          "size": 303,
+          "x": 315,
+          "y": 486
+        },
+        {
+          "box": [
+            867,
+            781,
+            888,
+            804
+          ],
+          "size": 277,
+          "x": 878,
+          "y": 792
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "186c123ce2d61e48b0a8f5336a6d5e7ae6ee5ab7e2dc93c36d00f642f5584b3c",
+        "membranes": "de74415ed1d0a0c1f3f7e4321674fddde55afaf112abf56b16d4289f4516cb42",
+        "mitochondria": "66f7035ea748ebb96a73ce1b710fe129b2332b31106cb94615627e93c50e747f",
+        "raw": "6e1a8b23083641cb4a066d281ff4c5149056a0f17b32e68d04c57948ef6f5547",
+        "synapses": "5f847f545de6aa60e3c82ec71f2de092647481b530858ed568305b12a08c2dc5"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 828151,
+          "blackCode": 0,
+          "code": 184843,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 220425,
+          "whiteCode": 184843
+        },
+        "mitochondria": {
+          "black": 988087,
+          "blackCode": 0,
+          "code": 60472,
+          "gray": 1,
+          "grayCode": 1,
+          "white": 60488,
+          "whiteCode": 60471
+        },
+        "synapses": {
+          "black": 1042493,
+          "blackCode": 0,
+          "code": 6083,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 6083,
+          "whiteCode": 6083
+        }
+      },
+      "field": "guard",
+      "file": "s13.bin",
+      "index": 13,
+      "membraneOverlap": {
+        "159": 30657,
+        "191": 0,
+        "223": 4925,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            272,
+            500,
+            323,
+            548
+          ],
+          "size": 1250,
+          "x": 294,
+          "y": 520
+        },
+        {
+          "box": [
+            504,
+            0,
+            548,
+            70
+          ],
+          "size": 1188,
+          "x": 524,
+          "y": 36
+        },
+        {
+          "box": [
+            300,
+            921,
+            335,
+            978
+          ],
+          "size": 1073,
+          "x": 315,
+          "y": 949
+        },
+        {
+          "box": [
+            43,
+            902,
+            102,
+            962
+          ],
+          "size": 971,
+          "x": 71,
+          "y": 930
+        },
+        {
+          "box": [
+            67,
+            689,
+            136,
+            712
+          ],
+          "size": 806,
+          "x": 101,
+          "y": 699
+        },
+        {
+          "box": [
+            853,
+            786,
+            890,
+            814
+          ],
+          "size": 638,
+          "x": 872,
+          "y": 800
+        },
+        {
+          "box": [
+            998,
+            292,
+            1012,
+            309
+          ],
+          "size": 157,
+          "x": 1004,
+          "y": 300
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "5cc3e9f7a6be05e45dbcc84ae1238d828ab32ee9def5520f26cb689cb93110bb",
+        "membranes": "404138498926cfb45c756d4c693cb9e6b088afbd0237f48422253c9a89608458",
+        "mitochondria": "0bc359db0dc5ddc31e735136695ea88015bdeb37ddfc3e6e89f604918e4765c5",
+        "raw": "564970a899a67aab0ad899d22d19c43b68f6eeb01d893f5770ebc114cb4bd12c",
+        "synapses": "2a7bff90297c753dd6374eb8b318b36eeabb8c83acde48a924914ba768e8118a"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 839243,
+          "blackCode": 0,
+          "code": 179434,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 209333,
+          "whiteCode": 179434
+        },
+        "mitochondria": {
+          "black": 993115,
+          "blackCode": 0,
+          "code": 55461,
+          "gray": 17,
+          "grayCode": 17,
+          "white": 55444,
+          "whiteCode": 55444
+        },
+        "synapses": {
+          "black": 1043260,
+          "blackCode": 0,
+          "code": 5316,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 5316,
+          "whiteCode": 5316
+        }
+      },
+      "field": "guard",
+      "file": "s14.bin",
+      "index": 14,
+      "membraneOverlap": {
+        "159": 26721,
+        "191": 0,
+        "223": 3178,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            849,
+            777,
+            898,
+            824
+          ],
+          "size": 1109,
+          "x": 875,
+          "y": 802
+        },
+        {
+          "box": [
+            489,
+            0,
+            524,
+            49
+          ],
+          "size": 964,
+          "x": 505,
+          "y": 24
+        },
+        {
+          "box": [
+            300,
+            514,
+            325,
+            562
+          ],
+          "size": 897,
+          "x": 313,
+          "y": 535
+        },
+        {
+          "box": [
+            100,
+            649,
+            139,
+            700
+          ],
+          "size": 589,
+          "x": 111,
+          "y": 682
+        },
+        {
+          "box": [
+            53,
+            902,
+            98,
+            945
+          ],
+          "size": 575,
+          "x": 72,
+          "y": 924
+        },
+        {
+          "box": [
+            289,
+            940,
+            306,
+            982
+          ],
+          "size": 518,
+          "x": 298,
+          "y": 960
+        },
+        {
+          "box": [
+            995,
+            288,
+            1010,
+            311
+          ],
+          "size": 242,
+          "x": 1002,
+          "y": 299
+        },
+        {
+          "box": [
+            323,
+            914,
+            343,
+            933
+          ],
+          "size": 239,
+          "x": 332,
+          "y": 923
+        },
+        {
+          "box": [
+            317,
+            952,
+            337,
+            969
+          ],
+          "size": 183,
+          "x": 326,
+          "y": 960
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "a0dc0b705ac63863599ccd2b1c181ee9b2552a29693e4bee6851dd5d39d2cc7e",
+        "membranes": "22534cbddc8ab0c0ddbc88803a20c4982804d6e931af83ce92bce28e20edecb0",
+        "mitochondria": "44c833e85d8240e3e8bbc34d9fba07d29be9d9cdd71c18b12a4c70e597502c72",
+        "raw": "7a3bfd5951dbe637c764e51835a3d59c63de33b2dbcc9b0d70a0302a30dde904",
+        "synapses": "8ed0fb8c57339372e4d62614561804c752a0f0fee9a45ac085bf052671366435"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 840493,
+          "blackCode": 0,
+          "code": 182353,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 208083,
+          "whiteCode": 182353
+        },
+        "mitochondria": {
+          "black": 993224,
+          "blackCode": 0,
+          "code": 55347,
+          "gray": 1,
+          "grayCode": 1,
+          "white": 55351,
+          "whiteCode": 55346
+        },
+        "synapses": {
+          "black": 1045038,
+          "blackCode": 0,
+          "code": 3538,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 3538,
+          "whiteCode": 3538
+        }
+      },
+      "field": "guard",
+      "file": "s15.bin",
+      "index": 15,
+      "membraneOverlap": {
+        "159": 23687,
+        "191": 0,
+        "223": 2043,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            865,
+            722,
+            899,
+            821
+          ],
+          "size": 1323,
+          "x": 885,
+          "y": 772
+        },
+        {
+          "box": [
+            477,
+            0,
+            512,
+            43
+          ],
+          "size": 859,
+          "x": 492,
+          "y": 17
+        },
+        {
+          "box": [
+            49,
+            896,
+            95,
+            949
+          ],
+          "size": 743,
+          "x": 70,
+          "y": 920
+        },
+        {
+          "box": [
+            975,
+            278,
+            1002,
+            326
+          ],
+          "size": 613,
+          "x": 989,
+          "y": 301
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "fcf4d6dcda4a10bf1f93267041b555c5bb49429817a22cd10f3a7d98ff6e6583",
+        "membranes": "4ab2d40bc25422d835952807270c03cacae3ac698f8b9785437cc97f4f89aef3",
+        "mitochondria": "6823e4900e1457c7249b87876298f3cba5339d1a8e34c83f5a2766d024f7b54a",
+        "raw": "80ab55b19d877d791f2e008343ea1eb2315bd9dfe53bec141ea99c05a66b20c0",
+        "synapses": "d858cf9906a68e7d4fe8214147c0608f2f175e17a556e97548eecc6e6e044549"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 847595,
+          "blackCode": 0,
+          "code": 176061,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 200981,
+          "whiteCode": 176061
+        },
+        "mitochondria": {
+          "black": 992418,
+          "blackCode": 0,
+          "code": 56158,
+          "gray": 2,
+          "grayCode": 2,
+          "white": 56156,
+          "whiteCode": 56156
+        },
+        "synapses": {
+          "black": 1045440,
+          "blackCode": 0,
+          "code": 3136,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 3136,
+          "whiteCode": 3136
+        }
+      },
+      "field": "evaluation",
+      "file": "s16.bin",
+      "index": 16,
+      "membraneOverlap": {
+        "159": 22975,
+        "191": 0,
+        "223": 1945,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            450,
+            0,
+            497,
+            51
+          ],
+          "size": 1327,
+          "x": 470,
+          "y": 20
+        },
+        {
+          "box": [
+            877,
+            761,
+            899,
+            822
+          ],
+          "size": 830,
+          "x": 887,
+          "y": 790
+        },
+        {
+          "box": [
+            46,
+            925,
+            79,
+            960
+          ],
+          "size": 492,
+          "x": 61,
+          "y": 938
+        },
+        {
+          "box": [
+            978,
+            289,
+            1002,
+            330
+          ],
+          "size": 487,
+          "x": 992,
+          "y": 306
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "e5bdd253501b70c55e2ae06b2b1aa715a48ee5e2f943d8964cd78b8a75bec06c",
+        "membranes": "0a4565fb902354aa98e03eb8c4ccdae5784fbf8aa82cc1e84dad15226853cca3",
+        "mitochondria": "5ffe5edaa15ad53dee648736aeffc76fd1e256e13b40b7b34cb65e3a38fdaeef",
+        "raw": "ea86c994d2b9a2fe0764fcdbafd8b1fa21c091cb8ebac333e3c64ed6aa645647",
+        "synapses": "cc4c36c1130a59f491aab3f3a5c8d7b46553d9bbe79022cc0ea1e540f44f4466"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 851465,
+          "blackCode": 0,
+          "code": 175661,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 197111,
+          "whiteCode": 175661
+        },
+        "mitochondria": {
+          "black": 982481,
+          "blackCode": 0,
+          "code": 65484,
+          "gray": 2,
+          "grayCode": 2,
+          "white": 66093,
+          "whiteCode": 65482
+        },
+        "synapses": {
+          "black": 1046768,
+          "blackCode": 0,
+          "code": 1808,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 1808,
+          "whiteCode": 1808
+        }
+      },
+      "field": "evaluation",
+      "file": "s17.bin",
+      "index": 17,
+      "membraneOverlap": {
+        "159": 20415,
+        "191": 0,
+        "223": 1035,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            438,
+            0,
+            474,
+            34
+          ],
+          "size": 669,
+          "x": 457,
+          "y": 13
+        },
+        {
+          "box": [
+            984,
+            298,
+            1008,
+            331
+          ],
+          "size": 518,
+          "x": 995,
+          "y": 313
+        },
+        {
+          "box": [
+            49,
+            923,
+            70,
+            961
+          ],
+          "size": 397,
+          "x": 60,
+          "y": 941
+        },
+        {
+          "box": [
+            920,
+            897,
+            942,
+            914
+          ],
+          "size": 224,
+          "x": 930,
+          "y": 904
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "50c5d28232371017ae3faf83bdab988f43d7a87c131859a00b8e57bdc20409f4",
+        "membranes": "4b70f3bef110f6276fc8de6da43d4b7726e00d068ffa5b70107d08748adb07f8",
+        "mitochondria": "b812bb16171af4ea1bfde98401f0a7de6a4481cc475d9856affc2fbe7aad4e73",
+        "raw": "5cb536a565b57e6ccd47ef619d1f4e7cd4eae8d11eb5a1c7ea8bf6ac50d51eca",
+        "synapses": "7a9126cb7a977c246bbe310cccbad78f089290701eb55c08ae1844afbd6e7c72"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 843545,
+          "blackCode": 0,
+          "code": 182304,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 205031,
+          "whiteCode": 182304
+        },
+        "mitochondria": {
+          "black": 983880,
+          "blackCode": 0,
+          "code": 63868,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 64696,
+          "whiteCode": 63868
+        },
+        "synapses": {
+          "black": 1046049,
+          "blackCode": 0,
+          "code": 2527,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 2527,
+          "whiteCode": 2527
+        }
+      },
+      "field": "evaluation",
+      "file": "s18.bin",
+      "index": 18,
+      "membraneOverlap": {
+        "159": 21323,
+        "191": 0,
+        "223": 1404,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            51,
+            903,
+            91,
+            962
+          ],
+          "size": 693,
+          "x": 70,
+          "y": 931
+        },
+        {
+          "box": [
+            981,
+            295,
+            1010,
+            330
+          ],
+          "size": 593,
+          "x": 997,
+          "y": 312
+        },
+        {
+          "box": [
+            120,
+            520,
+            152,
+            554
+          ],
+          "size": 543,
+          "x": 137,
+          "y": 538
+        },
+        {
+          "box": [
+            447,
+            0,
+            478,
+            24
+          ],
+          "size": 509,
+          "x": 461,
+          "y": 9
+        },
+        {
+          "box": [
+            914,
+            899,
+            931,
+            918
+          ],
+          "size": 189,
+          "x": 922,
+          "y": 907
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "97621f0125964ed403b2d01430564ab35afd07a11aa1b6fcfebc8a5ff61c98bc",
+        "membranes": "1561c68934295328aab90477e5067bb033ec5ffd0c4a854e90facdabf5baf448",
+        "mitochondria": "d0eddd9355e95cb3aa0c438f831fcd8e884627e96beac4ae723d2e9c68f41176",
+        "raw": "bbe3f7b85d499899e7dec31ec9be1f75cd82fad710dc8a68bd24531fecf3e584",
+        "synapses": "5ef199271f5c3da60da71aca1476c4820ec5af4d90e4afe174e0bfe40621091a"
+      }
+    },
+    {
+      "audit": {
+        "membranes": {
+          "black": 851084,
+          "blackCode": 0,
+          "code": 174468,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 197492,
+          "whiteCode": 174468
+        },
+        "mitochondria": {
+          "black": 988438,
+          "blackCode": 0,
+          "code": 59593,
+          "gray": 21,
+          "grayCode": 21,
+          "white": 60117,
+          "whiteCode": 59572
+        },
+        "synapses": {
+          "black": 1045344,
+          "blackCode": 0,
+          "code": 3232,
+          "gray": 0,
+          "grayCode": 0,
+          "white": 3232,
+          "whiteCode": 3232
+        }
+      },
+      "field": "evaluation",
+      "file": "s19.bin",
+      "index": 19,
+      "membraneOverlap": {
+        "159": 20757,
+        "191": 0,
+        "223": 2267,
+        "255": 0
+      },
+      "patches": [
+        {
+          "box": [
+            52,
+            887,
+            100,
+            970
+          ],
+          "size": 1086,
+          "x": 81,
+          "y": 925
+        },
+        {
+          "box": [
+            442,
+            0,
+            475,
+            31
+          ],
+          "size": 715,
+          "x": 459,
+          "y": 12
+        },
+        {
+          "box": [
+            132,
+            524,
+            161,
+            558
+          ],
+          "size": 615,
+          "x": 147,
+          "y": 541
+        },
+        {
+          "box": [
+            297,
+            101,
+            338,
+            126
+          ],
+          "size": 549,
+          "x": 318,
+          "y": 114
+        },
+        {
+          "box": [
+            444,
+            121,
+            464,
+            143
+          ],
+          "size": 267,
+          "x": 454,
+          "y": 132
+        }
+      ],
+      "range": [
+        0,
+        255
+      ],
+      "sourceHashes": {
+        "labels": "06e38c05c48420af2d34b1baa1cbfc1effcbbe69c17a6410cccb899f48b59b37",
+        "membranes": "c13f72d5c4734750312469bd45f6a1c3191143faec96903623f9c725713a922a",
+        "mitochondria": "92d28e2c28b9068c3efae4e26dd9a31b64efb8082813097d097a4b3f9ad2001f",
+        "raw": "a9c2710133d4791cad456db91fdf03d2cf44f3c517514f55efda596f4a4cd642",
+        "synapses": "4efd22ff114cb74b005d82b0482f18da0ab6927c30ee29f2fec27ffc94fa34b0"
+      }
+    }
+  ],
+  "size": [
+    1024,
+    1024,
+    20
+  ],
+  "source": "https://raw.githubusercontent.com/unidesigner/groundtruth-drosophila-vnc/4a5f051466d24d8dc1e855ab55658bb1b1dcd6bf/",
+  "species": "Drosophila melanogaster",
+  "stack": 1,
+  "stage": "third-instar larva",
+  "stepNM": [
+    4.6,
+    4.6,
+    null
+  ],
+  "tissue": "ventral nerve cord",
+  "totals": {
+    "membranes": {
+      "black": 16698103,
+      "blackCode": 0,
+      "code": 3598433,
+      "gray": 0,
+      "grayCode": 0,
+      "white": 4273417,
+      "whiteCode": 3598433
+    },
+    "mitochondria": {
+      "black": 19841436,
+      "blackCode": 0,
+      "code": 1127679,
+      "gray": 279,
+      "grayCode": 279,
+      "white": 1129805,
+      "whiteCode": 1127400
+    },
+    "synapses": {
+      "black": 20854373,
+      "blackCode": 0,
+      "code": 117147,
+      "gray": 2,
+      "grayCode": 2,
+      "white": 117145,
+      "whiteCode": 117145
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,414 @@
+{
+  "doi": "10.6084/m9.figshare.856713",
+  "files": {
+    "README.md": {
+      "bytes": 2566,
+      "oid": "b49b2753979d44b4ef615620945bd75db8cd54ab"
+    },
+    "stack1/labels/labels00000000.png": {
+      "bytes": 70457,
+      "oid": "8f2b262917ffa689cae3085ceaf0fe0225909800"
+    },
+    "stack1/labels/labels00000001.png": {
+      "bytes": 70835,
+      "oid": "23da92816545e27655883ad2ac1b4014946b8b07"
+    },
+    "stack1/labels/labels00000002.png": {
+      "bytes": 73112,
+      "oid": "48eb7e8897fe2dc0f20391ee33e9ef165162c329"
+    },
+    "stack1/labels/labels00000003.png": {
+      "bytes": 71925,
+      "oid": "a3d9832704cc78c940d9b699d1920b03c03eed5f"
+    },
+    "stack1/labels/labels00000004.png": {
+      "bytes": 73509,
+      "oid": "8c4de5f0fa42544249b39039fb95872467073761"
+    },
+    "stack1/labels/labels00000005.png": {
+      "bytes": 73307,
+      "oid": "6b1cec295a5a0c86ba092c5b3564bf167d803077"
+    },
+    "stack1/labels/labels00000006.png": {
+      "bytes": 73114,
+      "oid": "7e6c11a7f8430c8e4e1986af5bc70c353b2123f8"
+    },
+    "stack1/labels/labels00000007.png": {
+      "bytes": 70694,
+      "oid": "6cca0caac427402b239703e131e056dc00cd6602"
+    },
+    "stack1/labels/labels00000008.png": {
+      "bytes": 71495,
+      "oid": "d9307bab51400beefbb120b761ee73f0e45a4aa2"
+    },
+    "stack1/labels/labels00000009.png": {
+      "bytes": 72768,
+      "oid": "f3082926916b39557149440ebaf544cffd65c54a"
+    },
+    "stack1/labels/labels00000010.png": {
+      "bytes": 72806,
+      "oid": "39499ed9fe643bb9f08294287a023609c540dad9"
+    },
+    "stack1/labels/labels00000011.png": {
+      "bytes": 72674,
+      "oid": "c8849a2fce8d5732b69f294f8ffd466edfd5daa0"
+    },
+    "stack1/labels/labels00000012.png": {
+      "bytes": 73561,
+      "oid": "f3daf3c96864664efe2baea003f0531a21659d36"
+    },
+    "stack1/labels/labels00000013.png": {
+      "bytes": 72238,
+      "oid": "bd7156337c063824db370d9799b04faff27c2b96"
+    },
+    "stack1/labels/labels00000014.png": {
+      "bytes": 70855,
+      "oid": "4136aba4b297734f46ce06cc482224a80bd34696"
+    },
+    "stack1/labels/labels00000015.png": {
+      "bytes": 70461,
+      "oid": "f9ab0057c0e8e079b2b26f344e219f1b37e7fd11"
+    },
+    "stack1/labels/labels00000016.png": {
+      "bytes": 69793,
+      "oid": "9b0cf0763273ab9a7d8467a39d3e5c94952781d9"
+    },
+    "stack1/labels/labels00000017.png": {
+      "bytes": 70547,
+      "oid": "b89eedee9b2ae747e05495d8b25c7744f1b99bf2"
+    },
+    "stack1/labels/labels00000018.png": {
+      "bytes": 71706,
+      "oid": "67715d4001f13ca7982ead828b231dd71ee8a21f"
+    },
+    "stack1/labels/labels00000019.png": {
+      "bytes": 70025,
+      "oid": "57c7290ea973f580993a1c6dc42f8f55e32d5e52"
+    },
+    "stack1/membranes/00.png": {
+      "bytes": 27973,
+      "oid": "499809c0426e5f313b489503c985cd3350000640"
+    },
+    "stack1/membranes/01.png": {
+      "bytes": 28158,
+      "oid": "edce5d95a5eac620fa8a7b872f76d5cca51cc403"
+    },
+    "stack1/membranes/02.png": {
+      "bytes": 28870,
+      "oid": "f28b5e3dad89dee2a48e033dff347c0901cb46dd"
+    },
+    "stack1/membranes/03.png": {
+      "bytes": 29757,
+      "oid": "81b21f97c8384cc5fd5a8cf94719e65be854a370"
+    },
+    "stack1/membranes/04.png": {
+      "bytes": 29497,
+      "oid": "71e55fd23845e10e72560b6b208929ca50c13fcc"
+    },
+    "stack1/membranes/05.png": {
+      "bytes": 29806,
+      "oid": "76493d0ded2fbce7a289e99b950221b962f25461"
+    },
+    "stack1/membranes/06.png": {
+      "bytes": 29512,
+      "oid": "abd56030fbfa44db734954f5a28da1c0e4225465"
+    },
+    "stack1/membranes/07.png": {
+      "bytes": 29157,
+      "oid": "921929fb70a94ef0bcf4447493b6ca43918d4ef3"
+    },
+    "stack1/membranes/08.png": {
+      "bytes": 29035,
+      "oid": "7d9af65b45629398f2f272d721b149e70bdd9102"
+    },
+    "stack1/membranes/09.png": {
+      "bytes": 29358,
+      "oid": "466bdf9b409d7056d0e5296230e110fc390f5a40"
+    },
+    "stack1/membranes/10.png": {
+      "bytes": 28978,
+      "oid": "1f53c8b491e486e8e6ee5e06afa37d9c98883f8d"
+    },
+    "stack1/membranes/11.png": {
+      "bytes": 29434,
+      "oid": "7aacfa83282c4da8b0225a87253eccc27f7dd84c"
+    },
+    "stack1/membranes/12.png": {
+      "bytes": 29163,
+      "oid": "b5826764a5503fde2bec14085c433e470e1c0608"
+    },
+    "stack1/membranes/13.png": {
+      "bytes": 28593,
+      "oid": "4764fcd7c1ccf3e0617cc9b3e5d4f9c227cf98e3"
+    },
+    "stack1/membranes/14.png": {
+      "bytes": 28264,
+      "oid": "e3373fdd1eb17d743fe1f429b2ca13ec683bb1d3"
+    },
+    "stack1/membranes/15.png": {
+      "bytes": 28044,
+      "oid": "3de6c82e6fc5373b97874e42e5cf62e3e62bb4af"
+    },
+    "stack1/membranes/16.png": {
+      "bytes": 27886,
+      "oid": "755c3481986bca85547019a7e903a27b5ce89f9a"
+    },
+    "stack1/membranes/17.png": {
+      "bytes": 28214,
+      "oid": "a55fee9b10cb202d392ea08b2e626c0d982f3ddf"
+    },
+    "stack1/membranes/18.png": {
+      "bytes": 28181,
+      "oid": "33bc9b40ea2266ddc0db57953850fea4669665cb"
+    },
+    "stack1/membranes/19.png": {
+      "bytes": 28088,
+      "oid": "f9b92fa563a457de7cea491d36b35b6d3d14dccb"
+    },
+    "stack1/mitochondria/00.png": {
+      "bytes": 5432,
+      "oid": "91e40d3a67de0c894e174a1934aa829632413273"
+    },
+    "stack1/mitochondria/01.png": {
+      "bytes": 3998,
+      "oid": "7772dc5c6ae2be2ed857fad6cb437597600431c4"
+    },
+    "stack1/mitochondria/02.png": {
+      "bytes": 4854,
+      "oid": "2e218e519d3b902135b847b15675ba8f00c03334"
+    },
+    "stack1/mitochondria/03.png": {
+      "bytes": 4719,
+      "oid": "ef12072a155bbff1301a93eeaff4b9d113641244"
+    },
+    "stack1/mitochondria/04.png": {
+      "bytes": 4161,
+      "oid": "2a07edd08ffcb51a67653db7ed128b2f60e7857b"
+    },
+    "stack1/mitochondria/05.png": {
+      "bytes": 4242,
+      "oid": "ba8cbdfbe30637489bd0f3ac0fa70a0efa843f3c"
+    },
+    "stack1/mitochondria/06.png": {
+      "bytes": 4576,
+      "oid": "235c174d83b771d42d23b85f88e371d8ec2e370c"
+    },
+    "stack1/mitochondria/07.png": {
+      "bytes": 3294,
+      "oid": "f69ce0a5622d981a2f1376ccf53ba7b7ba210ec0"
+    },
+    "stack1/mitochondria/08.png": {
+      "bytes": 4657,
+      "oid": "7f017b8b8d81bfaa83fded726b47549fe0bd2d0f"
+    },
+    "stack1/mitochondria/09.png": {
+      "bytes": 4542,
+      "oid": "8376cf31a9dfd5231441e1f0b6539c0169ad8761"
+    },
+    "stack1/mitochondria/10.png": {
+      "bytes": 4693,
+      "oid": "73e32216b57221c7eb65f04537ab11095fd19b11"
+    },
+    "stack1/mitochondria/11.png": {
+      "bytes": 4876,
+      "oid": "e4820a9ecfababbf03beae0e7e1523335da1cb17"
+    },
+    "stack1/mitochondria/12.png": {
+      "bytes": 4936,
+      "oid": "7dd8c37b72510e527850962eb833f2b88b1ce386"
+    },
+    "stack1/mitochondria/13.png": {
+      "bytes": 5025,
+      "oid": "4c1041f64e2947420de953a223d0722c54167449"
+    },
+    "stack1/mitochondria/14.png": {
+      "bytes": 4604,
+      "oid": "8fba327be183bff675991490edf019c73d1516a8"
+    },
+    "stack1/mitochondria/15.png": {
+      "bytes": 4572,
+      "oid": "9d12728946e287eb01a1025d22927ec08c9722cb"
+    },
+    "stack1/mitochondria/16.png": {
+      "bytes": 4661,
+      "oid": "c27756d5620828119cfab4100f660dcf3d021ecc"
+    },
+    "stack1/mitochondria/17.png": {
+      "bytes": 5297,
+      "oid": "4d7976b3edf7c6e9b178f351ec7a5fef5538c925"
+    },
+    "stack1/mitochondria/18.png": {
+      "bytes": 3888,
+      "oid": "7c3571531c751732f4247ccc2a1676312fffc452"
+    },
+    "stack1/mitochondria/19.png": {
+      "bytes": 4980,
+      "oid": "25fd8cb9b5d3ad742a309c3ad5c3b743fd8c9974"
+    },
+    "stack1/raw/00.tif": {
+      "bytes": 1048734,
+      "oid": "1b562c898bc5bc8df2e94595d03b06fb6ed8e637"
+    },
+    "stack1/raw/01.tif": {
+      "bytes": 1048734,
+      "oid": "9a46b96e689438ef9747525631e6b7fa9676ad53"
+    },
+    "stack1/raw/02.tif": {
+      "bytes": 1048734,
+      "oid": "8d09b62998b45bd0bafd73bed1ce1af673ec6022"
+    },
+    "stack1/raw/03.tif": {
+      "bytes": 1048734,
+      "oid": "eefbd68dc1f7c25123f109fd9e9fdfc4692f949d"
+    },
+    "stack1/raw/04.tif": {
+      "bytes": 1048734,
+      "oid": "af05d3f8dfe81f89e38bee5d2598190c626ed05f"
+    },
+    "stack1/raw/05.tif": {
+      "bytes": 1048734,
+      "oid": "2a4b8b44b0f942c86ce7f4669564ae4c1f660ffb"
+    },
+    "stack1/raw/06.tif": {
+      "bytes": 1048734,
+      "oid": "d65a3e5d57459e29c6c163e52ecc282373ea6733"
+    },
+    "stack1/raw/07.tif": {
+      "bytes": 1048734,
+      "oid": "0e413bd546d8239e11a2807481ecd397147f7917"
+    },
+    "stack1/raw/08.tif": {
+      "bytes": 1048734,
+      "oid": "2f92565645122c16f844b7cdb3fc6a63a48c9564"
+    },
+    "stack1/raw/09.tif": {
+      "bytes": 1048734,
+      "oid": "3c507f0cda7f68b79233621ce2170b1eb6555127"
+    },
+    "stack1/raw/10.tif": {
+      "bytes": 1048734,
+      "oid": "6fb1c1686223d7d55efe12a75a0aeb5fd1e9b398"
+    },
+    "stack1/raw/11.tif": {
+      "bytes": 1048734,
+      "oid": "cde3f63d2eed08527370e59dc47529432525f4da"
+    },
+    "stack1/raw/12.tif": {
+      "bytes": 1048734,
+      "oid": "b8c445bc4031e0074f54ba36a8bc454409801eb3"
+    },
+    "stack1/raw/13.tif": {
+      "bytes": 1048734,
+      "oid": "6da01d5323533ad3aff34a710f4943434eed42e6"
+    },
+    "stack1/raw/14.tif": {
+      "bytes": 1048734,
+      "oid": "a49795fa1c8c3b59a50c6e4daaefd4f76561511c"
+    },
+    "stack1/raw/15.tif": {
+      "bytes": 1048734,
+      "oid": "e59c748d004d82c9cc480d46b991681d8d52d49e"
+    },
+    "stack1/raw/16.tif": {
+      "bytes": 1048734,
+      "oid": "87b2526186b25502003d3cbeed8fcbef891402c0"
+    },
+    "stack1/raw/17.tif": {
+      "bytes": 1048734,
+      "oid": "e6a307596757931cb377bed07750085a198be50f"
+    },
+    "stack1/raw/18.tif": {
+      "bytes": 1048734,
+      "oid": "2402295a3340d654562ca5418b3f398b3cd4258a"
+    },
+    "stack1/raw/19.tif": {
+      "bytes": 1048734,
+      "oid": "f8617ebe7cb2d857076e08f9e37c0baec0221e28"
+    },
+    "stack1/synapses/00.png": {
+      "bytes": 1053,
+      "oid": "d6943b13c3ca442a6e5cf36138a360d41729d85c"
+    },
+    "stack1/synapses/01.png": {
+      "bytes": 1370,
+      "oid": "3f63e61121dfd5e943813def14581f291ac9f3ae"
+    },
+    "stack1/synapses/02.png": {
+      "bytes": 2979,
+      "oid": "564c56c19131ac6013c0fee26cff9ec81962585e"
+    },
+    "stack1/synapses/03.png": {
+      "bytes": 2196,
+      "oid": "7fd630579c0bddd02590214e3e1bd9782fe6399f"
+    },
+    "stack1/synapses/04.png": {
+      "bytes": 2086,
+      "oid": "634ba2a1a5ce51cd70c11440c929460ed824ea56"
+    },
+    "stack1/synapses/05.png": {
+      "bytes": 1938,
+      "oid": "24b22a95dbf971ff44deb997ec22bfbb5445437a"
+    },
+    "stack1/synapses/06.png": {
+      "bytes": 1919,
+      "oid": "bcbf6abac3e55310810bdc1a9a6f121f99e4c041"
+    },
+    "stack1/synapses/07.png": {
+      "bytes": 2323,
+      "oid": "28f8903a9911ae398cca110add4d98b9c1d41f3b"
+    },
+    "stack1/synapses/08.png": {
+      "bytes": 1876,
+      "oid": "278bad98e27c46dc5e4f6c78d251cd77269b68d7"
+    },
+    "stack1/synapses/09.png": {
+      "bytes": 1901,
+      "oid": "545c274bb8909857c0f73c4c71565a86a777975d"
+    },
+    "stack1/synapses/10.png": {
+      "bytes": 1429,
+      "oid": "0c980efa536542fa1ba384f499ba4b27dbe625e1"
+    },
+    "stack1/synapses/11.png": {
+      "bytes": 1706,
+      "oid": "dab253ac88356180c72984edfa1a7bdc0ae1a6e5"
+    },
+    "stack1/synapses/12.png": {
+      "bytes": 1463,
+      "oid": "a3367f4a57b811080ab0745af63208d3ae98a80e"
+    },
+    "stack1/synapses/13.png": {
+      "bytes": 1556,
+      "oid": "0013700dcd2cd997229b2ff9e6a28e9635c51877"
+    },
+    "stack1/synapses/14.png": {
+      "bytes": 1465,
+      "oid": "ffeda0f53e7633aefd15bc27fc22e408716bae55"
+    },
+    "stack1/synapses/15.png": {
+      "bytes": 1225,
+      "oid": "514fe531aeb94e91b6a7616fe4bb05c39ec6f830"
+    },
+    "stack1/synapses/16.png": {
+      "bytes": 1094,
+      "oid": "d0cb44a4157835057575824123f9f073e53fe9f0"
+    },
+    "stack1/synapses/17.png": {
+      "bytes": 961,
+      "oid": "c1ec74d6793654247a6808e84e9ae01b8b371d26"
+    },
+    "stack1/synapses/18.png": {
+      "bytes": 1183,
+      "oid": "0ffa73f51dfe2dfcb302f0c2311bfd42f6e8d007"
+    },
+    "stack1/synapses/19.png": {
+      "bytes": 1190,
+      "oid": "8adc8de0017e41982bbdf4f017304a2118ba65c5"
+    }
+  },
+  "license": "CC-BY-NC-SA-3.0",
+  "repository": "unidesigner/groundtruth-drosophila-vnc",
+  "termsSHA256": "c51511a32a4a99ab6374838b999919a0f4da67881cf42275a03353d1d0acb150",
+  "version": "4a5f051466d24d8dc1e855ab55658bb1b1dcd6bf",
+  "versionDate": "2013-11-21"
+}

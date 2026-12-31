@@ -1,0 +1,111 @@
+{
+  "plan": {
+    "evaluation": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "features": 17,
+    "guard": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "license": "CC-BY-NC-SA-3.0",
+    "parameters": {
+      "bootstrap": true,
+      "class_weight": null,
+      "max_depth": 14,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8,
+      "n_estimators": 32,
+      "n_jobs": 1,
+      "random_state": 31122026
+    },
+    "pixelsPerPlane": 12000,
+    "plan": "fb5849f24599265bc7f71d6e86d24255d93d324bee69dd81d22099b0dbd5b8c8",
+    "polarity": {
+      "membranes": {
+        "binary": true,
+        "diceIfBlack": 0.0,
+        "diceIfWhite": 0.9042507341140404,
+        "foreground": 255,
+        "intermediate": 0
+      },
+      "mitochondria": {
+        "binary": false,
+        "foreground": null,
+        "intermediate": 223
+      },
+      "synapses": {
+        "binary": false,
+        "foreground": null,
+        "intermediate": 2
+      }
+    },
+    "seed": 31122026,
+    "sigmas": [
+      1,
+      3,
+      7,
+      15
+    ],
+    "source": "4a5f051466d24d8dc1e855ab55658bb1b1dcd6bf",
+    "threshold": 0.5,
+    "training": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "receipt": {
+    "positives": 29706,
+    "rows": 144000,
+    "sampleSHA256": "1a44791b9719a6d1ed00d87030cb7a2d98e42aee7d2b88e47ecc72101a26de13",
+    "treeNodes": [
+      4057,
+      3607,
+      3739,
+      3751,
+      3925,
+      3857,
+      3701,
+      4053,
+      3619,
+      4039,
+      3595,
+      3779,
+      3777,
+      3661,
+      4057,
+      3877,
+      4061,
+      3721,
+      3649,
+      3893,
+      4031,
+      4143,
+      3899,
+      4235,
+      3771,
+      3811,
+      3977,
+      3955,
+      3809,
+      3929,
+      3797,
+      3843
+    ]
+  }
+}

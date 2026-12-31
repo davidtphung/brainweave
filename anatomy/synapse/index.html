@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; object-src 'none'"
+    />
+    <meta name="theme-color" content="#07070a" />
+    <title>Brainwave · Synapse microscopy</title>
+    <meta
+      name="description"
+      content="Inspect 20 electron microscopy sections of a larval fruit fly ventral nerve cord, compare source masks and see where a membrane model misses."
+    />
+    <script src="../secure.js"></script>
+    <link rel="icon" href="../../brainwave-tab.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <a href="../../"
+          ><img alt="" src="../../brainwave-tab.svg" />Brainwave</a
+        ><span>/</span><a href="../">Anatomy</a>
+      </div>
+      <nav aria-label="View" class="pills" id="modes">
+        <button data-mode="section" aria-pressed="true">Section</button>
+        <button data-mode="stack" aria-pressed="false">3D stack</button>
+        <button data-mode="test" aria-pressed="false">Mask test</button>
+      </nav>
+      <div class="links">
+        <button id="share" title="Copy view link">Share</button
+        ><button id="proof">Evidence</button>
+      </div>
+    </header>
+    <main>
+      <section id="controls" aria-label="Tissue and layers">
+        <div id="intro">
+          <div class="small">Fruit fly · third-instar larva</div>
+          <h1>Ventral nerve cord</h1>
+          <p id="sample">One field · animal count unknown</p>
+        </div>
+        <div id="sectionTools">
+          <div class="keyline">
+            <h2>Source masks</h2>
+            <span class="tag">Modeled</span>
+          </div>
+          <div class="pills" id="variants" aria-label="Mask version">
+            <button data-format="dedicated" aria-pressed="true">
+              Separate
+            </button>
+            <button data-format="merged" aria-pressed="false">Merged</button>
+            <button data-format="raw" aria-pressed="false">Raw</button>
+          </div>
+          <div id="layers">
+            <button data-key="synapses" aria-pressed="true">
+              <i class="syn"></i>Synapses<span></span>
+            </button>
+            <button data-key="mitochondria" aria-pressed="true">
+              <i class="mit"></i>Mitochondria<span></span>
+            </button>
+            <button data-key="membranes" aria-pressed="false">
+              <i class="mem"></i>Membranes<span></span>
+            </button>
+          </div>
+          <p class="subtle" id="maskNote"></p>
+        </div>
+        <div id="stackTools" hidden>
+          <div class="keyline">
+            <h2>Synapse labels</h2>
+            <span class="tag">Modeled</span>
+          </div>
+          <p>
+            Boxes follow the white label pixels in each section. They have no
+            links between sections.
+          </p>
+          <div class="dots">
+            <span><i class="syn"></i>Selected plane</span
+            ><span><i class="other"></i>Other planes</span>
+          </div>
+          <label for="step">Assumed section thickness</label>
+          <select id="step">
+            <option value="45">45 nm · lower</option>
+            <option value="47.5">47.5 nm · middle</option>
+            <option value="50">50 nm · upper</option>
+          </select>
+          <div class="pills" id="volumeTools">
+            <button id="spread" aria-pressed="false">Spread 3×</button>
+            <button id="plane" aria-pressed="true">Image plane</button>
+          </div>
+        </div>
+        <div id="testTools" hidden>
+          <div class="keyline">
+            <h2>Membranes</h2>
+            <span class="tag">Predicted</span>
+          </div>
+          <div class="testMain">
+            <span id="score"></span
+            ><span>Dice overlap<br />Sections 16–19</span>
+          </div>
+          <p id="result"></p>
+          <div id="compare" class="pills">
+            <button data-test="errors">Errors</button>
+            <button data-test="estimate">Model</button>
+            <button data-test="reference">Label</button>
+            <button data-test="raw">Raw</button>
+          </div>
+          <div id="errors">
+            <button id="miss"><i class="miss"></i>Missed<span></span></button>
+            <button id="extra"><i class="extra"></i>Extra<span></span></button>
+          </div>
+          <p id="testNote"></p>
+        </div>
+        <div class="note" id="focusInfo">
+          <div class="keyline">
+            <h2 id="zlabel">Section</h2>
+            <span id="zstate"></span>
+          </div>
+          <p id="summary"></p>
+          <button id="next">Next patch</button>
+        </div>
+      </section>
+
+      <section id="stage" aria-label="Microscopy canvas">
+        <canvas
+          id="photo"
+          tabindex="0"
+          aria-label="Electron micrograph. Drag to pan, use plus and minus to zoom. Click to inspect a pixel."
+        ></canvas>
+        <canvas
+          id="volume"
+          tabindex="0"
+          hidden
+          aria-label="Label volumes. Drag or use the arrow keys to orbit. Select a box to inspect the source section."
+        ></canvas>
+        <div id="controls2">
+          <button
+            id="home"
+            title="Fit the view (Home)"
+            aria-label="Fit the view"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14" />
+            </svg>
+          </button>
+          <button id="zin" title="Zoom in (+)" aria-label="Zoom in">
+            <svg viewBox="0 0 24 24"><path d="M5 12H19M12 5V19" /></svg>
+          </button>
+          <button id="zout" title="Zoom out (−)" aria-label="Zoom out">
+            <svg viewBox="0 0 24 24"><path d="M5 12H19" /></svg>
+          </button>
+        </div>
+        <div id="reticle" hidden></div>
+        <div id="badge">Measured · ssTEM</div>
+        <div id="ruler"><b></b><span></span></div>
+        <div id="status" role="status" aria-live="polite">Loading section…</div>
+      </section>
+
+      <aside id="probe" aria-label="Pixel inspector">
+        <div class="keyline">
+          <h2>Pixel probe</h2>
+          <span class="tag">Measured</span>
+        </div>
+        <div class="zoom">
+          <canvas
+            width="101"
+            height="101"
+            id="detail"
+            aria-label="Grayscale neighborhood, source pixels"
+          ></canvas
+          ><i></i>
+        </div>
+        <div class="axis"><span id="xy"></span><span>4.6 nm / px</span></div>
+        <dl>
+          <div>
+            <dt>Intensity</dt>
+            <dd id="intensity"></dd>
+          </div>
+          <div>
+            <dt>Merged</dt>
+            <dd id="code"></dd>
+          </div>
+          <div>
+            <dt><i class="syn"></i>Synapse</dt>
+            <dd id="synapses"></dd>
+          </div>
+          <div>
+            <dt><i class="mit"></i>Mitochondria</dt>
+            <dd id="mitochondria"></dd>
+          </div>
+          <div>
+            <dt><i class="mem"></i>Membrane</dt>
+            <dd id="membranes"></dd>
+          </div>
+          <div id="modelRead" hidden>
+            <dt>Predicted</dt>
+            <dd id="prediction"></dd>
+          </div>
+        </dl>
+        <p id="sampleNote">Click to pin a pixel.</p>
+        <button id="unpin" hidden>Clear pin</button>
+      </aside>
+
+      <section id="film" aria-label="Serial sections">
+        <div class="play">
+          <button
+            id="prev"
+            aria-label="Previous section"
+            title="Previous section ( [ )"
+          >
+            <svg viewBox="0 0 24 24"><path d="M15 5L8 12L15 19" /></svg>
+          </button>
+          <span id="z" aria-live="polite">04</span>
+          <button
+            id="forward"
+            aria-label="Next section"
+            title="Next section ( ] )"
+          >
+            <svg viewBox="0 0 24 24"><path d="M9 5L16 12L9 19" /></svg>
+          </button>
+        </div>
+        <div id="strip" role="group" aria-label="Select a section"></div>
+      </section>
+    </main>
+
+    <footer>
+      <span
+        >Gerhard et al. · 2013 ·
+        <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          >CC BY-NC-SA 3.0</a
+        ></span
+      ><span
+        >Research only · Larval nerve cord, separate from the human atlas</span
+      >
+    </footer>
+    <dialog id="evidence">
+      <button id="close" aria-label="Close evidence">×</button>
+      <div class="small">Source &amp; limits</div>
+      <h2>Inside a nerve cord</h2>
+      <p>
+        These are twenty consecutive transmission electron microscopy sections
+        of a third-instar <em>Drosophila melanogaster</em> larval ventral nerve
+        cord. The sample spans about 4.71 × 4.71 µm in plane. The authors report
+        section thicknesses of 45–50 nm. Individual depths and the animal count
+        are unknown.
+      </p>
+      <p>
+        Here the tissue is a fruit fly nerve cord. No registration connects it
+        to a human brain, a particular traced neuron, or a recording.
+      </p>
+      <h3>Reading a pixel</h3>
+      <p>
+        The probe reads the original 8-bit grayscale intensity from the selected
+        section. Each sample has an integer column and row counted from the
+        upper left, starting at zero. The enlarged probe shows 101 × 101 pixels.
+        Hold Space for the raw micrograph. Use [ and ] to change section, plus
+        or minus to zoom, Home to fit and Escape to release a pin.
+      </p>
+      <p>
+        Separate masks can overlap. Synapse labels draw over mitochondria, then
+        membranes. White marks a source value between 0 and 255. Merged labels
+        keep a single code at each address. The probe lists both, even when a
+        layer is hidden.
+      </p>
+      <h3>Source label audit</h3>
+      <div class="tableBox">
+        <table id="audit">
+          <thead>
+            <tr>
+              <th>Mask</th>
+              <th>White pixels</th>
+              <th>Intermediate</th>
+              <th>Merged</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p>
+        A patch consists of fully white pixels touching by edge or corner in one
+        synapse mask. A structure can occupy several sections and one patch can
+        contain more than one structure. An annotation does not establish a
+        partner, activity, transmitter or direction.
+      </p>
+      <button id="ambiguous">Inspect an intermediate pixel</button>
+      <h3>What changes when labels merge?</h3>
+      <p id="overlapText"></p>
+      <p>
+        Switch between Separate and Merged at either pin. The underlying image
+        stays fixed. The membrane test uses the separate mask throughout.
+      </p>
+      <div id="examples">
+        <button id="gliaPin">Glia or extracellular</button>
+        <button id="synapsePin">Synapse overlap</button>
+      </div>
+      <h3>How the stack works</h3>
+      <p>
+        The 3D view places each run of fully white synapse pixels in a box. XY
+        scale follows the source. Z spacing and box thickness use the selected
+        assumption. Spread triples the spacing for inspection. Shading,
+        thickness and the alignment of different sections are display choices.
+        The highlighted image is a reference plane. No interpolation joins
+        sections.
+      </p>
+      <h3>Membrane test</h3>
+      <p id="details"></p>
+      <div class="tableBox">
+        <table id="benchmark">
+          <thead>
+            <tr>
+              <th>Section</th>
+              <th>Dice</th>
+              <th>Copy</th>
+              <th>Missed</th>
+              <th>Extra</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p>
+        Dice measures overlap. Copy carries the previous source label forward to
+        the same pixel address. A random forest trained on 144,000 pixels from
+        sections 00–11 uses intensity and local image features. Sections 12–15
+        separate training from the evaluation block. The four evaluation
+        sections come from this same small field. Results do not estimate
+        performance on independent animals, brains or scanners.
+      </p>
+      <div class="resources">
+        <a href="PLAN.md">Protocol</a><a href="training.json">Training</a
+        ><a href="evaluation.json">Evaluation</a
+        ><a href="assets/index.json">Manifest</a
+        ><a href="pin.json">Source digests</a>
+      </div>
+      <h3>Source and reuse</h3>
+      <p>
+        <a href="https://doi.org/10.6084/m9.figshare.856713"
+          >Segmented anisotropic ssTEM dataset of neural tissue</a
+        >, Stephan Gerhard, Jan Funke, Julien Martel, Albert Cardona and Richard
+        Fetter (2013). Stack 1 from the
+        <a
+          href="https://github.com/unidesigner/groundtruth-drosophila-vnc/tree/4a5f051466d24d8dc1e855ab55658bb1b1dcd6bf"
+          >pinned repository</a
+        >. See the <a href="assets/source.txt">original notes</a>.
+      </p>
+      <p>
+        The images, labels and adapted data layers retain
+        <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/"
+          >CC BY-NC-SA 3.0</a
+        >. Changes include lossless repacking, independent previews, colors,
+        indexing, modeled display geometry and an experimental prediction layer.
+        Noncommercial segmentation research and education only.
+      </p>
+      <p id="digest"></p>
+    </dialog>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

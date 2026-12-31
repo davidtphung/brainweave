@@ -1,0 +1,15 @@
+name: Enable Brainwave HTTPS
+on: workflow_dispatch
+permissions:
+  pages: write
+jobs:
+  enforce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require secure transport for the existing Brainwave domain
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/pages --jq .cname)" = brainwave.davidtphung.com
+          gh api -X PUT repos/$GITHUB_REPOSITORY/pages -F https_enforced=true
+          gh api repos/$GITHUB_REPOSITORY/pages --jq '.https_enforced' | grep -x true

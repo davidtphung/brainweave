@@ -1,0 +1,26 @@
+name: Review public source metadata
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/source-check.yml']
+permissions: {}
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check license, manual labeling and official catalog access
+        run: |
+          python3 - <<'PY'
+          import json,re,urllib.request as http
+          for url in ('https://physionet.org/content/sleep-edfx/1.0.0/','https://api.datacite.org/robots.txt','https://api.datacite.org/dois?query=prefix:10.18112%20AND%20titles.title:MRI&sort=-created&page%5Bsize%5D=2'):
+              try:
+                  s=http.urlopen(url,timeout=15).read(200000).decode()
+                  if 'physionet' in url:
+                      s=' '.join(i.strip() for i in re.sub('<[^>]*>', ' ',s).splitlines() if re.search('scor|manual|open data commons|license',i,re.I))
+                  if 'dois?' in url:
+                      d=json.loads(s)
+                      s=str([(i['id'],i['attributes']['publisher']) for i in d['data']])
+                  print('::notice::'+s[:1200].replace('\n',' '))
+              except Exception as e:print('::notice::'+url+' '+str(e)[:80])
+          PY

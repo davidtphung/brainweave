@@ -1,0 +1,759 @@
+{
+  "id": "graz-transfer",
+  "version": 1,
+  "utc": "2026-12-31T08:52:01+00:00",
+  "source": "https://www.bbci.de/competition/iv/",
+  "terms": "https://github.com/nemarDatasets/nm000139/blob/0d1650dcba1606dec56b9e6dc5074bc9ea6f7413/sourcedata/README.md",
+  "license": "CC-BY-ND-4.0",
+  "species": "human",
+  "attribution": "Brunner et al., Graz University of Technology. BCI Competition IV, dataset 2a.",
+  "n": 9,
+  "doi": "10.3389/fnins.2012.00055",
+  "versions": {
+    "mne": "1.13.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.1",
+    "pandas": "3.1.2"
+  },
+  "input": "MEASURED",
+  "output": "PREDICTED",
+  "study": "Experimental follow-up. Review ranking only.",
+  "split": "8 T subjects per fold. 7 in inner folds. 1 disjoint E person per outer test.",
+  "method": "Logistic regression, L2 0.01. 14 time and frequency features. No EOG.",
+  "threshold": "Inner out-of-person FPR \u2264 5%. Frozen before E access.",
+  "trainingReceipt": "graz.json",
+  "evaluation": [
+    {
+      "file": "A01E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A01E.gdf",
+      "sha256": "08709cf61bc0d603b5d491417221cb4d62a5db09b99ec7bc1c09c22dbc44a674",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 7,
+      "models": {
+        "Fz": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 281,
+          "fn": 7,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.5
+        },
+        "anyEEG": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 281,
+          "fn": 5,
+          "precision": 1.0,
+          "recall": 0.285714,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.642857
+        },
+        "absolute100": {
+          "tp": 2,
+          "fp": 4,
+          "tn": 277,
+          "fn": 5,
+          "precision": 0.333333,
+          "recall": 0.285714,
+          "specificity": 0.985765,
+          "fpr": 0.014235,
+          "balanced": 0.63574
+        },
+        "review": {
+          "tp": 4,
+          "fp": 3,
+          "tn": 278,
+          "fn": 3,
+          "precision": 0.571429,
+          "recall": 0.571429,
+          "specificity": 0.989324,
+          "fpr": 0.010676,
+          "balanced": 0.780377
+        }
+      },
+      "queue": {
+        "ap": 0.6743391147005605,
+        "capacity": 29,
+        "expectedHits": 6.0,
+        "precision": 0.20689655172413793,
+        "recall": 0.8571428571428571
+      }
+    },
+    {
+      "file": "A02E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A02E.gdf",
+      "sha256": "55b7cf934494134149881ee8b5ba38f1743fab7a493bcc0b9348c7a89327dc70",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 5,
+      "models": {
+        "Fz": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 283,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.2,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.6
+        },
+        "anyEEG": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 283,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.2,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.6
+        },
+        "absolute100": {
+          "tp": 3,
+          "fp": 8,
+          "tn": 275,
+          "fn": 2,
+          "precision": 0.272727,
+          "recall": 0.6,
+          "specificity": 0.971731,
+          "fpr": 0.028269,
+          "balanced": 0.785865
+        },
+        "review": {
+          "tp": 2,
+          "fp": 19,
+          "tn": 264,
+          "fn": 3,
+          "precision": 0.095238,
+          "recall": 0.4,
+          "specificity": 0.932862,
+          "fpr": 0.067138,
+          "balanced": 0.666431
+        }
+      },
+      "queue": {
+        "ap": 0.4212095213714244,
+        "capacity": 29,
+        "expectedHits": 2.0,
+        "precision": 0.06896551724137931,
+        "recall": 0.4
+      }
+    },
+    {
+      "file": "A03E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A03E.gdf",
+      "sha256": "a8b69975e294354ab75bd576fece1e3c704def0554fab4d61d59affa62112d6d",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 15,
+      "models": {
+        "Fz": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 273,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.133333,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.566666
+        },
+        "anyEEG": {
+          "tp": 2,
+          "fp": 0,
+          "tn": 273,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.133333,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.566666
+        },
+        "absolute100": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 273,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.2,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.6
+        },
+        "review": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 273,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.533333,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.766666
+        }
+      },
+      "queue": {
+        "ap": 0.6627818099899384,
+        "capacity": 29,
+        "expectedHits": 10.0,
+        "precision": 0.3448275862068966,
+        "recall": 0.6666666666666666
+      }
+    },
+    {
+      "file": "A04E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A04E.gdf",
+      "sha256": "0031d6a4f332154ddbaa145a4eedc9d848dae010a042b4516453763321fd5211",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 60,
+      "models": {
+        "Fz": {
+          "tp": 6,
+          "fp": 14,
+          "tn": 214,
+          "fn": 54,
+          "precision": 0.3,
+          "recall": 0.1,
+          "specificity": 0.938596,
+          "fpr": 0.061404,
+          "balanced": 0.519298
+        },
+        "anyEEG": {
+          "tp": 10,
+          "fp": 22,
+          "tn": 206,
+          "fn": 50,
+          "precision": 0.3125,
+          "recall": 0.166667,
+          "specificity": 0.903509,
+          "fpr": 0.096491,
+          "balanced": 0.535088
+        },
+        "absolute100": {
+          "tp": 35,
+          "fp": 73,
+          "tn": 155,
+          "fn": 25,
+          "precision": 0.324074,
+          "recall": 0.583333,
+          "specificity": 0.679825,
+          "fpr": 0.320175,
+          "balanced": 0.631579
+        },
+        "review": {
+          "tp": 28,
+          "fp": 23,
+          "tn": 205,
+          "fn": 32,
+          "precision": 0.54902,
+          "recall": 0.466667,
+          "specificity": 0.899123,
+          "fpr": 0.100877,
+          "balanced": 0.682895
+        }
+      },
+      "queue": {
+        "ap": 0.5563609359250422,
+        "capacity": 29,
+        "expectedHits": 20.0,
+        "precision": 0.6896551724137931,
+        "recall": 0.3333333333333333
+      }
+    },
+    {
+      "file": "A05E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A05E.gdf",
+      "sha256": "6e97ef729aaab233d3bb99adcb24f5d671e3842b5dd00613683bcab20a2b8af8",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 12,
+      "models": {
+        "Fz": {
+          "tp": 0,
+          "fp": 2,
+          "tn": 274,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.992754,
+          "fpr": 0.007246,
+          "balanced": 0.496377
+        },
+        "anyEEG": {
+          "tp": 0,
+          "fp": 2,
+          "tn": 274,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.992754,
+          "fpr": 0.007246,
+          "balanced": 0.496377
+        },
+        "absolute100": {
+          "tp": 4,
+          "fp": 3,
+          "tn": 273,
+          "fn": 8,
+          "precision": 0.571429,
+          "recall": 0.333333,
+          "specificity": 0.98913,
+          "fpr": 0.01087,
+          "balanced": 0.661231
+        },
+        "review": {
+          "tp": 3,
+          "fp": 1,
+          "tn": 275,
+          "fn": 9,
+          "precision": 0.75,
+          "recall": 0.25,
+          "specificity": 0.996377,
+          "fpr": 0.003623,
+          "balanced": 0.623188
+        }
+      },
+      "queue": {
+        "ap": 0.3617189428559549,
+        "capacity": 29,
+        "expectedHits": 7.0,
+        "precision": 0.2413793103448276,
+        "recall": 0.5833333333333334
+      }
+    },
+    {
+      "file": "A06E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A06E.gdf",
+      "sha256": "52231eca463f01ddd2216c4274c00181dcb80c3971f929cb3f49cbf437903fba",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 73,
+      "models": {
+        "Fz": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 215,
+          "fn": 73,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.5
+        },
+        "anyEEG": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 214,
+          "fn": 71,
+          "precision": 0.666667,
+          "recall": 0.027397,
+          "specificity": 0.995349,
+          "fpr": 0.004651,
+          "balanced": 0.511373
+        },
+        "absolute100": {
+          "tp": 4,
+          "fp": 2,
+          "tn": 213,
+          "fn": 69,
+          "precision": 0.666667,
+          "recall": 0.054795,
+          "specificity": 0.990698,
+          "fpr": 0.009302,
+          "balanced": 0.522747
+        },
+        "review": {
+          "tp": 45,
+          "fp": 34,
+          "tn": 181,
+          "fn": 28,
+          "precision": 0.56962,
+          "recall": 0.616438,
+          "specificity": 0.84186,
+          "fpr": 0.15814,
+          "balanced": 0.729149
+        }
+      },
+      "queue": {
+        "ap": 0.5220693409795147,
+        "capacity": 29,
+        "expectedHits": 16.0,
+        "precision": 0.5517241379310345,
+        "recall": 0.2191780821917808
+      }
+    },
+    {
+      "file": "A07E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A07E.gdf",
+      "sha256": "1752467825a375177c6305177bf927e39996391a056fdd3c0de1918dc6bb66ca",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 11,
+      "models": {
+        "Fz": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 274,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.98917,
+          "fpr": 0.01083,
+          "balanced": 0.494585
+        },
+        "anyEEG": {
+          "tp": 0,
+          "fp": 3,
+          "tn": 274,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.98917,
+          "fpr": 0.01083,
+          "balanced": 0.494585
+        },
+        "absolute100": {
+          "tp": 6,
+          "fp": 40,
+          "tn": 237,
+          "fn": 5,
+          "precision": 0.130435,
+          "recall": 0.545455,
+          "specificity": 0.855596,
+          "fpr": 0.144404,
+          "balanced": 0.700526
+        },
+        "review": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 277,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.363636,
+          "specificity": 1.0,
+          "fpr": 0.0,
+          "balanced": 0.681818
+        }
+      },
+      "queue": {
+        "ap": 0.43477280012922664,
+        "capacity": 29,
+        "expectedHits": 5.0,
+        "precision": 0.1724137931034483,
+        "recall": 0.45454545454545453
+      }
+    },
+    {
+      "file": "A08E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A08E.gdf",
+      "sha256": "fa1e651cdf63e03fbb5550bc2bb93ce84df60f0fbae5eb17ee0e75319e00fbce",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 17,
+      "models": {
+        "Fz": {
+          "tp": 1,
+          "fp": 2,
+          "tn": 269,
+          "fn": 16,
+          "precision": 0.333333,
+          "recall": 0.058824,
+          "specificity": 0.99262,
+          "fpr": 0.00738,
+          "balanced": 0.525722
+        },
+        "anyEEG": {
+          "tp": 1,
+          "fp": 2,
+          "tn": 269,
+          "fn": 16,
+          "precision": 0.333333,
+          "recall": 0.058824,
+          "specificity": 0.99262,
+          "fpr": 0.00738,
+          "balanced": 0.525722
+        },
+        "absolute100": {
+          "tp": 6,
+          "fp": 27,
+          "tn": 244,
+          "fn": 11,
+          "precision": 0.181818,
+          "recall": 0.352941,
+          "specificity": 0.900369,
+          "fpr": 0.099631,
+          "balanced": 0.626655
+        },
+        "review": {
+          "tp": 4,
+          "fp": 9,
+          "tn": 262,
+          "fn": 13,
+          "precision": 0.307692,
+          "recall": 0.235294,
+          "specificity": 0.96679,
+          "fpr": 0.03321,
+          "balanced": 0.601042
+        }
+      },
+      "queue": {
+        "ap": 0.2019991074768399,
+        "capacity": 29,
+        "expectedHits": 4.0,
+        "precision": 0.13793103448275862,
+        "recall": 0.23529411764705882
+      }
+    },
+    {
+      "file": "A09E.gdf",
+      "url": "https://raw.githubusercontent.com/VigneshC2/EEG-Channel-Selection-Using-SCNN-/801e6abda68b6564866ba672582e270a9a009b62/BCICIV_2a_gdf/A09E.gdf",
+      "sha256": "a7a01e3ddfcbd605bdcceea71a7e64632e3f97ded666e423349d04b16862f319",
+      "eligible": 288,
+      "scored": 288,
+      "excludedRejected": 0,
+      "expertRejected": 24,
+      "models": {
+        "Fz": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 263,
+          "fn": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "specificity": 0.996212,
+          "fpr": 0.003788,
+          "balanced": 0.498106
+        },
+        "anyEEG": {
+          "tp": 1,
+          "fp": 1,
+          "tn": 263,
+          "fn": 23,
+          "precision": 0.5,
+          "recall": 0.041667,
+          "specificity": 0.996212,
+          "fpr": 0.003788,
+          "balanced": 0.518939
+        },
+        "absolute100": {
+          "tp": 3,
+          "fp": 8,
+          "tn": 256,
+          "fn": 21,
+          "precision": 0.272727,
+          "recall": 0.125,
+          "specificity": 0.969697,
+          "fpr": 0.030303,
+          "balanced": 0.547349
+        },
+        "review": {
+          "tp": 19,
+          "fp": 94,
+          "tn": 170,
+          "fn": 5,
+          "precision": 0.168142,
+          "recall": 0.791667,
+          "specificity": 0.643939,
+          "fpr": 0.356061,
+          "balanced": 0.717803
+        }
+      },
+      "queue": {
+        "ap": 0.31650378033317894,
+        "capacity": 29,
+        "expectedHits": 11.0,
+        "precision": 0.3793103448275862,
+        "recall": 0.4583333333333333
+      }
+    }
+  ],
+  "bootstrapUnit": "evaluation person, fitted models fixed",
+  "resamples": 10000,
+  "seed": 143,
+  "models": {
+    "review": {
+      "tp": 117,
+      "fp": 183,
+      "tn": 2185,
+      "fn": 107,
+      "precision": 0.39,
+      "recall": 0.522321,
+      "specificity": 0.92272,
+      "fpr": 0.07728,
+      "balanced": 0.722521,
+      "intervals": {
+        "precision": {
+          "valid": 10000,
+          "bounds": [
+            0.222973,
+            0.601854
+          ]
+        },
+        "recall": {
+          "valid": 10000,
+          "bounds": [
+            0.384967,
+            0.615385
+          ]
+        },
+        "specificity": {
+          "valid": 10000,
+          "bounds": [
+            0.840138,
+            0.979807
+          ]
+        }
+      }
+    },
+    "Fz": {
+      "tp": 10,
+      "fp": 22,
+      "tn": 2346,
+      "fn": 214,
+      "precision": 0.3125,
+      "recall": 0.044643,
+      "specificity": 0.990709,
+      "fpr": 0.009291,
+      "balanced": 0.517676,
+      "intervals": {
+        "precision": {
+          "valid": 10000,
+          "bounds": [
+            0.125,
+            0.6
+          ]
+        },
+        "recall": {
+          "valid": 10000,
+          "bounds": [
+            0.007168,
+            0.090518
+          ]
+        },
+        "specificity": {
+          "valid": 10000,
+          "bounds": [
+            0.978261,
+            0.9983
+          ]
+        }
+      }
+    },
+    "anyEEG": {
+      "tp": 19,
+      "fp": 31,
+      "tn": 2337,
+      "fn": 205,
+      "precision": 0.38,
+      "recall": 0.084821,
+      "specificity": 0.986909,
+      "fpr": 0.013091,
+      "balanced": 0.535865,
+      "intervals": {
+        "precision": {
+          "valid": 10000,
+          "bounds": [
+            0.285714,
+            0.7
+          ]
+        },
+        "recall": {
+          "valid": 10000,
+          "bounds": [
+            0.035714,
+            0.147414
+          ]
+        },
+        "specificity": {
+          "valid": 10000,
+          "bounds": [
+            0.967396,
+            0.997586
+          ]
+        }
+      }
+    },
+    "absolute100": {
+      "tp": 66,
+      "fp": 165,
+      "tn": 2203,
+      "fn": 158,
+      "precision": 0.285714,
+      "recall": 0.294643,
+      "specificity": 0.930321,
+      "fpr": 0.069679,
+      "balanced": 0.612482,
+      "intervals": {
+        "precision": {
+          "valid": 10000,
+          "bounds": [
+            0.192118,
+            0.4
+          ]
+        },
+        "recall": {
+          "valid": 10000,
+          "bounds": [
+            0.120535,
+            0.507772
+          ]
+        },
+        "specificity": {
+          "valid": 10000,
+          "bounds": [
+            0.865491,
+            0.98035
+          ]
+        }
+      }
+    }
+  },
+  "ranking": {
+    "macroAveragePrecision": {
+      "value": 0.4613061504179645,
+      "bounds": [
+        0.3671430508853148,
+        0.5560415716185731
+      ]
+    },
+    "reviewPrecision": {
+      "value": 0.3103448275862069,
+      "bounds": [
+        0.19157088122605365,
+        0.4367816091954023
+      ]
+    },
+    "reviewRecall": {
+      "value": 0.36160714285714285,
+      "bounds": [
+        0.279278429372769,
+        0.5405405405405406
+      ]
+    },
+    "prevalence": {
+      "value": 0.08641975308641975,
+      "bounds": [
+        0.03973765432098766,
+        0.1412037037037037
+      ]
+    }
+  },
+  "queueSize": 261,
+  "expectedHits": 81.0,
+  "decision": "do not promote"
+}

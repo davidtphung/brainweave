@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'"
+    />
+    <script src="secure.js"></script>
+    <title>Brainwave · Anatomy</title>
+    <meta
+      name="description"
+      content="Explore a human brain model, a public 7 T MRI, an H01 tissue sample and one traced neuron. Inspect the source and uncertainty of each view."
+    />
+    <link rel="icon" href="../brainwave-tab.svg" />
+    <link rel="stylesheet" href="view.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="../"
+        ><img src="../brainwave-tab.svg" alt="" />Brainwave</a
+      >
+      <nav aria-label="Sample" id="modes">
+        <button data-mode="anatomy" aria-pressed="true">Anatomy</button>
+        <button data-mode="mri">7 T MRI</button>
+        <button data-mode="h01">Cortex</button>
+        <button data-mode="cell">Neuron</button>
+      </nav>
+      <div class="right">
+        <a href="../lattice/">Lattice</a><button id="proof">Evidence</button>
+      </div>
+    </header>
+    <main>
+      <div id="world" aria-label="Interactive anatomical viewer">
+        <canvas
+          id="scene"
+          tabindex="0"
+          aria-label="3D model. Drag to rotate, shift-drag to pan, scroll to zoom. Arrow keys rotate. Press I to isolate a selection."
+        ></canvas>
+        <div id="scan" hidden>
+          <canvas
+            id="image"
+            tabindex="0"
+            aria-label="Brain MRI. Select a point to inspect a label. Use left and right arrows to change slice."
+          ></canvas>
+          <div id="planes"></div>
+        </div>
+        <img
+          id="fallback"
+          alt="Rendered reference image of the brain. 3D is unavailable."
+          hidden
+        />
+      </div>
+      <div id="status" role="status">Loading anatomy…</div>
+      <div id="hint" hidden></div>
+      <aside class="rail">
+        <div class="searchWrap">
+          <button
+            type="button"
+            id="lookup"
+            aria-label="Search structures"
+            title="Search structures (/)"
+          ></button>
+          <input
+            type="search"
+            id="find"
+            placeholder="Find a structure"
+            aria-label="Find a structure"
+            autocomplete="off"
+            spellcheck="false"
+            aria-controls="matches"
+          />
+          <kbd>/</kbd>
+          <div id="matches" hidden></div>
+        </div>
+        <div id="switches"></div>
+      </aside>
+      <section id="caption" aria-label="Current sample">
+        <div id="eyebrow">Human · Reference</div>
+        <h1 id="title">Cerebral anatomy</h1>
+        <p id="descriptor">An educational composite. No single participant.</p>
+        <div id="act"></div>
+      </section>
+      <div id="tools">
+        <button id="undo" title="Undo (Z)" aria-label="Undo" disabled></button>
+        <button
+          id="spin"
+          title="Rotate automatically"
+          aria-label="Rotate automatically"
+        ></button>
+        <button
+          id="fit"
+          title="Reset view (Home)"
+          aria-label="Reset view"
+        ></button>
+        <button id="zoomIn" title="Zoom in" aria-label="Zoom in"></button>
+        <button id="zoomOut" title="Zoom out" aria-label="Zoom out"></button>
+        <button
+          id="share"
+          title="Copy view link"
+          aria-label="Copy view link"
+        ></button>
+      </div>
+      <div id="dock"></div>
+      <div id="legend"></div>
+    </main>
+    <dialog id="details" aria-labelledby="about">
+      <button id="close" aria-label="Close">×</button>
+      <div class="micro">Brainwave / Evidence</div>
+      <h2 id="about">Anatomical reference</h2>
+      <div id="sources"></div>
+      <footer>
+        <b>NLT143 RESEARCH</b> &nbsp;
+        <a href="https://x.com/davidtphung">@davidtphung</a>
+      </footer>
+    </dialog>
+    <noscript
+      >Interactive viewing requires JavaScript.
+      <a href="assets/index.json">Open the data manifest</a>.</noscript
+    >
+    <script type="module" src="viewer.js"></script>
+  </body>
+</html>

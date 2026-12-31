@@ -1,0 +1,5042 @@
+{
+  "version": 1,
+  "origin": "https://raw.githubusercontent.com/musi27/live-anatomy-atlas/7a4eb8d1d3f7f0f056ba2a036fd5a1dc51598c2a/",
+  "anatomy": {
+    "frame": "Z-Anatomy model space · glTF metres to millimetres, origin shifted by [0, −1620, 0] mm",
+    "shape": "MODELED",
+    "lighting": "STYLIZED",
+    "species": "human",
+    "n": null,
+    "scope": "An educational composite with no single participant. Assembly and material colors are illustrative.",
+    "license": "CC BY-SA 4.0",
+    "positionsSha256": "b6ee31b423ae84d09062292a1937f167b082c05d1e066ab2d42d5eb29d492432",
+    "decodedSha256": "be84514a630344be4d2542c8abb0f0c30a31f18f8064dddd084f7a6e1fef092e",
+    "maxPackingErrorMM": 0.008604857101223691,
+    "referenceErrorMM": null,
+    "sideConflicts": [
+      "Cochlear nerve"
+    ],
+    "reflectionsCorrected": 179,
+    "triangles": 431023,
+    "vertices": 233044,
+    "partCount": 398,
+    "counts": {
+      "arteries": 76,
+      "surface": 126,
+      "nerves": 42,
+      "core": 54,
+      "white": 14,
+      "cerebellum": 31,
+      "ventricles": 8,
+      "stem": 18,
+      "ear": 6,
+      "dura": 3,
+      "glands": 3,
+      "veins": 17
+    },
+    "parts": [
+      {
+        "source": "Accessory branch of middle meningeal artery.l",
+        "name": "Accessory branch of middle meningeal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Accessory branch of middle meningeal artery.r",
+        "name": "Accessory branch of middle meningeal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Anterior cerebral artery.l",
+        "name": "Anterior cerebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Anterior cerebral artery.r",
+        "name": "Anterior cerebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Anterior communicating artery",
+        "name": "Anterior communicating artery",
+        "side": "midline",
+        "layer": "arteries",
+        "vertices": 55,
+        "faces": 106
+      },
+      {
+        "source": "Anterior inferior cerebellar artery.l",
+        "name": "Anterior inferior cerebellar artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Anterior inferior cerebellar artery.r",
+        "name": "Anterior inferior cerebellar artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Anterior spinal artery.l",
+        "name": "Anterior spinal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Anterior spinal artery.r",
+        "name": "Anterior spinal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Anterior temporal branch.l",
+        "name": "Anterior temporal branch",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 386,
+        "faces": 603
+      },
+      {
+        "source": "Anterior temporal branch.r",
+        "name": "Anterior temporal branch",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 386,
+        "faces": 603
+      },
+      {
+        "source": "Artery of central sulcus.l",
+        "name": "Artery of central sulcus",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Artery of central sulcus.r",
+        "name": "Artery of central sulcus",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Artery of precentral sulcus.l",
+        "name": "Artery of precentral sulcus",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 479,
+        "faces": 722
+      },
+      {
+        "source": "Artery of precentral sulcus.r",
+        "name": "Artery of precentral sulcus",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 479,
+        "faces": 722
+      },
+      {
+        "source": "Basilar artery",
+        "name": "Basilar artery",
+        "side": "midline",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Branch to angular gyrus.l",
+        "name": "Branch to angular gyrus",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Branch to angular gyrus.r",
+        "name": "Branch to angular gyrus",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Callosomarginal artery.l",
+        "name": "Callosomarginal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 541,
+        "faces": 872
+      },
+      {
+        "source": "Callosomarginal artery.r",
+        "name": "Callosomarginal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 541,
+        "faces": 872
+      },
+      {
+        "source": "Distal lateral striate branches.l",
+        "name": "Distal lateral striate branches",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 367,
+        "faces": 536
+      },
+      {
+        "source": "Distal lateral striate branches.r",
+        "name": "Distal lateral striate branches",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 367,
+        "faces": 536
+      },
+      {
+        "source": "Frontal branches of callosomarginal artery.l",
+        "name": "Frontal branches of callosomarginal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 198,
+        "faces": 336
+      },
+      {
+        "source": "Frontal branches of callosomarginal artery.r",
+        "name": "Frontal branches of callosomarginal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 198,
+        "faces": 336
+      },
+      {
+        "source": "Insular branches of middle cerebral artery (M2).r",
+        "name": "Insular branches of middle cerebral artery (M2)",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 180,
+        "faces": 288
+      },
+      {
+        "source": "Insular branches of middle cerebral artery (M2-segment).l",
+        "name": "Insular branches of middle cerebral artery (M2-segment)",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 180,
+        "faces": 288
+      },
+      {
+        "source": "Lateral frontobasal artery.l",
+        "name": "Lateral frontobasal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 558,
+        "faces": 960
+      },
+      {
+        "source": "Lateral frontobasal artery.r",
+        "name": "Lateral frontobasal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 558,
+        "faces": 960
+      },
+      {
+        "source": "Lateral occipital artery.l",
+        "name": "Lateral occipital artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 414,
+        "faces": 720
+      },
+      {
+        "source": "Lateral occipital artery.r",
+        "name": "Lateral occipital artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 414,
+        "faces": 720
+      },
+      {
+        "source": "Lateral pontine branches of basilar artery.l",
+        "name": "Lateral pontine branches of basilar artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 342,
+        "faces": 576
+      },
+      {
+        "source": "Lateral pontine branches of basilar artery.r",
+        "name": "Lateral pontine branches of basilar artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 342,
+        "faces": 576
+      },
+      {
+        "source": "Medial occipital artery.l",
+        "name": "Medial occipital artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 495,
+        "faces": 864
+      },
+      {
+        "source": "Medial occipital artery.r",
+        "name": "Medial occipital artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 495,
+        "faces": 864
+      },
+      {
+        "source": "Medial pontine branches of basilar artery.l",
+        "name": "Medial pontine branches of basilar artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 234,
+        "faces": 384
+      },
+      {
+        "source": "Medial pontine branches of basilar artery.r",
+        "name": "Medial pontine branches of basilar artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 234,
+        "faces": 384
+      },
+      {
+        "source": "Middle cerebral artery (M1-segment).l",
+        "name": "Middle cerebral artery (M1-segment)",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Middle cerebral artery (M1-segment).r",
+        "name": "Middle cerebral artery (M1-segment)",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Middle cerebral artery (M3 segment).l",
+        "name": "Middle cerebral artery (M3 segment)",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 360,
+        "faces": 624
+      },
+      {
+        "source": "Middle cerebral artery (M3-segment).r",
+        "name": "Middle cerebral artery (M3-segment)",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 360,
+        "faces": 624
+      },
+      {
+        "source": "Middle meningeal artery.l",
+        "name": "Middle meningeal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Middle meningeal artery.r",
+        "name": "Middle meningeal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Ophthalmic artery.l",
+        "name": "Ophthalmic artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Ophthalmic artery.r",
+        "name": "Ophthalmic artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Orbitofrontal branches of anterior cerebral artery.l",
+        "name": "Orbitofrontal branches of anterior cerebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 450,
+        "faces": 768
+      },
+      {
+        "source": "Orbitofrontal branches of anterior cerebral artery.r",
+        "name": "Orbitofrontal branches of anterior cerebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 450,
+        "faces": 768
+      },
+      {
+        "source": "Parietal branches of middle cerebral artery.l",
+        "name": "Parietal branches of middle cerebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 396,
+        "faces": 672
+      },
+      {
+        "source": "Parietal branches of middle cerebral artery.r",
+        "name": "Parietal branches of middle cerebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 396,
+        "faces": 672
+      },
+      {
+        "source": "Parieto-occipital artery.l",
+        "name": "Parieto-occipital artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 310,
+        "faces": 487
+      },
+      {
+        "source": "Parieto-occipital artery.r",
+        "name": "Parieto-occipital artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 310,
+        "faces": 487
+      },
+      {
+        "source": "Pericallosal artery.l",
+        "name": "Pericallosal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 1158,
+        "faces": 1880
+      },
+      {
+        "source": "Pericallosal artery.r",
+        "name": "Pericallosal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 1158,
+        "faces": 1880
+      },
+      {
+        "source": "Postcentral arterial branch.l",
+        "name": "Postcentral arterial branch",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 477,
+        "faces": 816
+      },
+      {
+        "source": "Postcentral arterial branch.r",
+        "name": "Postcentral arterial branch",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 477,
+        "faces": 816
+      },
+      {
+        "source": "Posterior cerebral artery.l",
+        "name": "Posterior cerebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 1216,
+        "faces": 1964
+      },
+      {
+        "source": "Posterior cerebral artery.r",
+        "name": "Posterior cerebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 1216,
+        "faces": 1964
+      },
+      {
+        "source": "Posterior communicating artery.l",
+        "name": "Posterior communicating artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Posterior communicating artery.r",
+        "name": "Posterior communicating artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Posterior inferior cerebellar artery.l",
+        "name": "Posterior inferior cerebellar artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 1366,
+        "faces": 2199
+      },
+      {
+        "source": "Posterior inferior cerebellar artery.r",
+        "name": "Posterior inferior cerebellar artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 1366,
+        "faces": 2199
+      },
+      {
+        "source": "Posterior temporal branch.l",
+        "name": "Posterior temporal branch",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 423,
+        "faces": 720
+      },
+      {
+        "source": "Posterior temporal branch.r",
+        "name": "Posterior temporal branch",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 423,
+        "faces": 720
+      },
+      {
+        "source": "Prefrontal artery.l",
+        "name": "Prefrontal artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 228,
+        "faces": 369
+      },
+      {
+        "source": "Prefrontal artery.r",
+        "name": "Prefrontal artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 228,
+        "faces": 369
+      },
+      {
+        "source": "Proximal lateral striate branches.l",
+        "name": "Proximal lateral striate branches",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 307,
+        "faces": 452
+      },
+      {
+        "source": "Proximal lateral striate branches.r",
+        "name": "Proximal lateral striate branches",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 307,
+        "faces": 452
+      },
+      {
+        "source": "Superior cerebellar artery.l",
+        "name": "Superior cerebellar artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 396,
+        "faces": 638
+      },
+      {
+        "source": "Superior cerebellar artery.r",
+        "name": "Superior cerebellar artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 396,
+        "faces": 638
+      },
+      {
+        "source": "Temporal branches of middle cerebral artery.l",
+        "name": "Temporal branches of middle cerebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 504,
+        "faces": 864
+      },
+      {
+        "source": "Temporal branches of middle cerebral artery.r",
+        "name": "Temporal branches of middle cerebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 504,
+        "faces": 864
+      },
+      {
+        "source": "Temporo-occipital branch.l",
+        "name": "Temporo-occipital branch",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 305,
+        "faces": 487
+      },
+      {
+        "source": "Temporo-occipital branch.r",
+        "name": "Temporo-occipital branch",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 305,
+        "faces": 487
+      },
+      {
+        "source": "Vertebral artery.l",
+        "name": "Vertebral artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 468,
+        "faces": 816
+      },
+      {
+        "source": "Vertebral artery.r",
+        "name": "Vertebral artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 468,
+        "faces": 816
+      },
+      {
+        "source": "Internal carotid artery.l",
+        "name": "Internal carotid artery",
+        "side": "left",
+        "layer": "arteries",
+        "vertices": 279,
+        "faces": 480
+      },
+      {
+        "source": "Internal carotid artery.r",
+        "name": "Internal carotid artery",
+        "side": "right",
+        "layer": "arteries",
+        "vertices": 279,
+        "faces": 480
+      },
+      {
+        "source": " Posterior transverse collateral sulcus.l",
+        "name": "Posterior transverse collateral sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 184
+      },
+      {
+        "source": " Posterior transverse collateral sulcus.r",
+        "name": "Posterior transverse collateral sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 184
+      },
+      {
+        "source": "Abducens nerve (VI).l",
+        "name": "Abducens nerve (VI)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 509,
+        "faces": 840
+      },
+      {
+        "source": "Abducens nerve (VI).r",
+        "name": "Abducens nerve (VI)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 509,
+        "faces": 840
+      },
+      {
+        "source": "Accessory nucleus of oculomotor nerve.l",
+        "name": "Accessory nucleus of oculomotor nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Accessory nucleus of oculomotor nerve.r",
+        "name": "Accessory nucleus of oculomotor nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Amygdaloid body.l",
+        "name": "Amygdaloid body",
+        "side": "left",
+        "layer": "core",
+        "vertices": 194,
+        "faces": 384
+      },
+      {
+        "source": "Amygdaloid body.r",
+        "name": "Amygdaloid body",
+        "side": "right",
+        "layer": "core",
+        "vertices": 194,
+        "faces": 384
+      },
+      {
+        "source": "Angular gyrus.l",
+        "name": "Angular gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 266,
+        "faces": 527
+      },
+      {
+        "source": "Angular gyrus.r",
+        "name": "Angular gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 266,
+        "faces": 527
+      },
+      {
+        "source": "Anterior cochlear nucleus.l",
+        "name": "Anterior cochlear nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 125,
+        "faces": 192
+      },
+      {
+        "source": "Anterior cochlear nucleus.r",
+        "name": "Anterior cochlear nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 125,
+        "faces": 192
+      },
+      {
+        "source": "Anterior commissure",
+        "name": "Anterior commissure",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 161,
+        "faces": 279
+      },
+      {
+        "source": "Anterior division of mandibular nerve.l",
+        "name": "Anterior division of mandibular nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 79,
+        "faces": 108
+      },
+      {
+        "source": "Anterior division of mandibular nerve.r",
+        "name": "Anterior division of mandibular nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 79,
+        "faces": 108
+      },
+      {
+        "source": "Anterior occipital sulcus*.l",
+        "name": "Anterior occipital sulcus*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 184,
+        "faces": 364
+      },
+      {
+        "source": "Anterior occipital sulcus*.r",
+        "name": "Anterior occipital sulcus*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 184,
+        "faces": 364
+      },
+      {
+        "source": "Anterior quadrangular lobule.l",
+        "name": "Anterior quadrangular lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1147,
+        "faces": 2281
+      },
+      {
+        "source": "Anterior quadrangular lobule.r",
+        "name": "Anterior quadrangular lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1147,
+        "faces": 2281
+      },
+      {
+        "source": "Aqueduct of midbrain",
+        "name": "Aqueduct of midbrain",
+        "side": "midline",
+        "layer": "ventricles",
+        "vertices": 297,
+        "faces": 460
+      },
+      {
+        "source": "Base of peduncle.l",
+        "name": "Base of peduncle",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 895,
+        "faces": 1766
+      },
+      {
+        "source": "Base of peduncle.r",
+        "name": "Base of peduncle",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 895,
+        "faces": 1766
+      },
+      {
+        "source": "Biventral lobule.l",
+        "name": "Biventral lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1565,
+        "faces": 3114
+      },
+      {
+        "source": "Biventral lobule.r",
+        "name": "Biventral lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1565,
+        "faces": 3114
+      },
+      {
+        "source": "Calcarine sulcus.l",
+        "name": "Calcarine sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 177,
+        "faces": 304
+      },
+      {
+        "source": "Calcarine sulcus.r",
+        "name": "Calcarine sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 177,
+        "faces": 304
+      },
+      {
+        "source": "Caudate nucleus.l",
+        "name": "Caudate nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 451,
+        "faces": 898
+      },
+      {
+        "source": "Caudate nucleus.r",
+        "name": "Caudate nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 451,
+        "faces": 898
+      },
+      {
+        "source": "Central canal'",
+        "name": "Central canal'",
+        "side": "midline",
+        "layer": "ventricles",
+        "vertices": 63,
+        "faces": 96
+      },
+      {
+        "source": "Central lobule",
+        "name": "Central lobule",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 178,
+        "faces": 352
+      },
+      {
+        "source": "Central sulcus.l",
+        "name": "Central sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 254,
+        "faces": 504
+      },
+      {
+        "source": "Central sulcus.r",
+        "name": "Central sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 254,
+        "faces": 504
+      },
+      {
+        "source": "Choroid plexus.l",
+        "name": "Choroid plexus",
+        "side": "left",
+        "layer": "ventricles",
+        "vertices": 473,
+        "faces": 925
+      },
+      {
+        "source": "Choroid plexus.r",
+        "name": "Choroid plexus",
+        "side": "right",
+        "layer": "ventricles",
+        "vertices": 473,
+        "faces": 925
+      },
+      {
+        "source": "Cingulate gyrus (Posteroventral part*).l",
+        "name": "Cingulate gyrus (Posteroventral part*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 163,
+        "faces": 298
+      },
+      {
+        "source": "Cingulate gyrus (Posteroventral part*).r",
+        "name": "Cingulate gyrus (Posteroventral part*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 163,
+        "faces": 298
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Middle anterior part).l",
+        "name": "Cingulate gyrus and sulcus (Middle anterior part)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 130,
+        "faces": 256
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Middle anterior part).r",
+        "name": "Cingulate gyrus and sulcus (Middle anterior part)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 130,
+        "faces": 256
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Middle posterior part).l",
+        "name": "Cingulate gyrus and sulcus (Middle posterior part)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 107,
+        "faces": 210
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Middle posterior part).r",
+        "name": "Cingulate gyrus and sulcus (Middle posterior part)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 107,
+        "faces": 210
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Posterior dorsal part).l",
+        "name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 207,
+        "faces": 410
+      },
+      {
+        "source": "Cingulate gyrus and sulcus (Posterior dorsal part).r",
+        "name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 207,
+        "faces": 410
+      },
+      {
+        "source": "Cingulate sulcus (Marginal part*).l",
+        "name": "Cingulate sulcus (Marginal part*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 274,
+        "faces": 544
+      },
+      {
+        "source": "Cingulate sulcus (Marginal part*).r",
+        "name": "Cingulate sulcus (Marginal part*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 274,
+        "faces": 544
+      },
+      {
+        "source": "Circular sulcus of insula.l",
+        "name": "Circular sulcus of insula",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 141,
+        "faces": 278
+      },
+      {
+        "source": "Circular sulcus of insula.r",
+        "name": "Circular sulcus of insula",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 141,
+        "faces": 278
+      },
+      {
+        "source": "Cochlea.l",
+        "name": "Cochlea",
+        "side": "left",
+        "layer": "ear",
+        "vertices": 5022,
+        "faces": 9965
+      },
+      {
+        "source": "Cochlea.r",
+        "name": "Cochlea",
+        "side": "right",
+        "layer": "ear",
+        "vertices": 5022,
+        "faces": 9965
+      },
+      {
+        "source": "Cochlear nerve",
+        "name": "Cochlear nerve",
+        "side": "unresolved",
+        "layer": "nerves",
+        "vertices": 456,
+        "faces": 860
+      },
+      {
+        "source": "Cochlear nerve.l",
+        "name": "Cochlear nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 456,
+        "faces": 860
+      },
+      {
+        "source": "Collateral sulcus.l",
+        "name": "Collateral sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 203,
+        "faces": 398
+      },
+      {
+        "source": "Collateral sulcus.r",
+        "name": "Collateral sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 203,
+        "faces": 398
+      },
+      {
+        "source": "Corpus callosum",
+        "name": "Corpus callosum",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 701,
+        "faces": 1398
+      },
+      {
+        "source": "Culmen",
+        "name": "Culmen",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 420,
+        "faces": 831
+      },
+      {
+        "source": "Cuneate fasciculus",
+        "name": "Cuneate fasciculus",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 552,
+        "faces": 1057
+      },
+      {
+        "source": "Cuneus.l",
+        "name": "Cuneus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 167,
+        "faces": 330
+      },
+      {
+        "source": "Cuneus.r",
+        "name": "Cuneus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 167,
+        "faces": 330
+      },
+      {
+        "source": "Declive",
+        "name": "Declive",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 376,
+        "faces": 743
+      },
+      {
+        "source": "Falx cerebri",
+        "name": "Falx cerebri",
+        "side": "midline",
+        "layer": "dura",
+        "vertices": 3800,
+        "faces": 5152
+      },
+      {
+        "source": "Flocculus.l",
+        "name": "Flocculus",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 673,
+        "faces": 1281
+      },
+      {
+        "source": "Flocculus.r",
+        "name": "Flocculus",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 673,
+        "faces": 1281
+      },
+      {
+        "source": "Folium of vermis",
+        "name": "Folium of vermis",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 146,
+        "faces": 284
+      },
+      {
+        "source": "Fornix.l",
+        "name": "Fornix",
+        "side": "left",
+        "layer": "white",
+        "vertices": 379,
+        "faces": 754
+      },
+      {
+        "source": "Fornix.r",
+        "name": "Fornix",
+        "side": "right",
+        "layer": "white",
+        "vertices": 379,
+        "faces": 754
+      },
+      {
+        "source": "Fourth ventricle",
+        "name": "Fourth ventricle",
+        "side": "midline",
+        "layer": "ventricles",
+        "vertices": 1032,
+        "faces": 2029
+      },
+      {
+        "source": "Globus pallidus.l",
+        "name": "Globus pallidus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 925,
+        "faces": 1846
+      },
+      {
+        "source": "Globus pallidus.r",
+        "name": "Globus pallidus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 925,
+        "faces": 1846
+      },
+      {
+        "source": "Gracile lobule.l",
+        "name": "Gracile lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1225,
+        "faces": 2435
+      },
+      {
+        "source": "Gracile lobule.r",
+        "name": "Gracile lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1225,
+        "faces": 2435
+      },
+      {
+        "source": "Habenula",
+        "name": "Habenula",
+        "side": "midline",
+        "layer": "core",
+        "vertices": 228,
+        "faces": 398
+      },
+      {
+        "source": "Hippocampal commissure",
+        "name": "Hippocampal commissure",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 2205,
+        "faces": 3451
+      },
+      {
+        "source": "Hippocampus.l",
+        "name": "Hippocampus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 180,
+        "faces": 356
+      },
+      {
+        "source": "Hippocampus.r",
+        "name": "Hippocampus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 180,
+        "faces": 356
+      },
+      {
+        "source": "Hypoglossal nerve (XII).l",
+        "name": "Hypoglossal nerve (XII)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 690,
+        "faces": 974
+      },
+      {
+        "source": "Hypoglossal nerve (XII).r",
+        "name": "Hypoglossal nerve (XII)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 690,
+        "faces": 974
+      },
+      {
+        "source": "Inferior colliculus.l",
+        "name": "Inferior colliculus",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 236,
+        "faces": 464
+      },
+      {
+        "source": "Inferior colliculus.r",
+        "name": "Inferior colliculus",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 236,
+        "faces": 464
+      },
+      {
+        "source": "Inferior frontal sulcus.l",
+        "name": "Inferior frontal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 165,
+        "faces": 258
+      },
+      {
+        "source": "Inferior frontal sulcus.r",
+        "name": "Inferior frontal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 165,
+        "faces": 258
+      },
+      {
+        "source": "Inferior occipital gyrus and sulcus*.l",
+        "name": "Inferior occipital gyrus and sulcus*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 158,
+        "faces": 312
+      },
+      {
+        "source": "Inferior occipital gyrus and sulcus*.r",
+        "name": "Inferior occipital gyrus and sulcus*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 158,
+        "faces": 312
+      },
+      {
+        "source": "Inferior salivatory nucleus.l",
+        "name": "Inferior salivatory nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Inferior salivatory nucleus.r",
+        "name": "Inferior salivatory nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Inferior semilunar lobule.l",
+        "name": "Inferior semilunar lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1367,
+        "faces": 2724
+      },
+      {
+        "source": "Inferior semilunar lobule.r",
+        "name": "Inferior semilunar lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1367,
+        "faces": 2724
+      },
+      {
+        "source": "Inferior temporal gyrus.l",
+        "name": "Inferior temporal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 267,
+        "faces": 523
+      },
+      {
+        "source": "Inferior temporal gyrus.r",
+        "name": "Inferior temporal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 267,
+        "faces": 523
+      },
+      {
+        "source": "Inferior temporal sulcus.l",
+        "name": "Inferior temporal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 125,
+        "faces": 246
+      },
+      {
+        "source": "Inferior temporal sulcus.r",
+        "name": "Inferior temporal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 125,
+        "faces": 246
+      },
+      {
+        "source": "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+        "name": "Insula (Subcentral gyrus and ant. and post. sulci*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 131,
+        "faces": 258
+      },
+      {
+        "source": "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+        "name": "Insula (Subcentral gyrus and ant. and post. sulci*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 131,
+        "faces": 258
+      },
+      {
+        "source": "Interpeduncular fossa.l",
+        "name": "Interpeduncular fossa",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 31,
+        "faces": 58
+      },
+      {
+        "source": "Interpeduncular fossa.r",
+        "name": "Interpeduncular fossa",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 31,
+        "faces": 58
+      },
+      {
+        "source": "Intraparietal sulcus.l",
+        "name": "Intraparietal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 151,
+        "faces": 298
+      },
+      {
+        "source": "Intraparietal sulcus.r",
+        "name": "Intraparietal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 151,
+        "faces": 298
+      },
+      {
+        "source": "Lat_Fis-ant-Horizont.l",
+        "name": "Lat_Fis-ant-Horizont",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 89,
+        "faces": 174
+      },
+      {
+        "source": "Lat_Fis-ant-Horizont.r",
+        "name": "Lat_Fis-ant-Horizont",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 89,
+        "faces": 174
+      },
+      {
+        "source": "Lat_Fis-ant-Vertical.l",
+        "name": "Lat_Fis-ant-Vertical",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 194
+      },
+      {
+        "source": "Lat_Fis-ant-Vertical.r",
+        "name": "Lat_Fis-ant-Vertical",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 194
+      },
+      {
+        "source": "Lat_Fis-post.l",
+        "name": "Lat_Fis-post",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 242,
+        "faces": 480
+      },
+      {
+        "source": "Lat_Fis-post.r",
+        "name": "Lat_Fis-post",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 242,
+        "faces": 480
+      },
+      {
+        "source": "Lateral geniculate body.l",
+        "name": "Lateral geniculate body",
+        "side": "left",
+        "layer": "core",
+        "vertices": 107,
+        "faces": 210
+      },
+      {
+        "source": "Lateral geniculate body.r",
+        "name": "Lateral geniculate body",
+        "side": "right",
+        "layer": "core",
+        "vertices": 107,
+        "faces": 210
+      },
+      {
+        "source": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+        "name": "Lateral occipital gyrus (Middle occipital gyrus*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 151,
+        "faces": 298
+      },
+      {
+        "source": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+        "name": "Lateral occipital gyrus (Middle occipital gyrus*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 151,
+        "faces": 298
+      },
+      {
+        "source": "Lateral occipitotemporal gyrus.l",
+        "name": "Lateral occipitotemporal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 183,
+        "faces": 303
+      },
+      {
+        "source": "Lateral occipitotemporal gyrus.r",
+        "name": "Lateral occipitotemporal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 183,
+        "faces": 303
+      },
+      {
+        "source": "Lateral ventricle.l",
+        "name": "Lateral ventricle",
+        "side": "left",
+        "layer": "ventricles",
+        "vertices": 509,
+        "faces": 1014
+      },
+      {
+        "source": "Lateral ventricle.r",
+        "name": "Lateral ventricle",
+        "side": "right",
+        "layer": "ventricles",
+        "vertices": 509,
+        "faces": 1014
+      },
+      {
+        "source": "Lentiform nucleus.l",
+        "name": "Lentiform nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 377,
+        "faces": 750
+      },
+      {
+        "source": "Lentiform nucleus.r",
+        "name": "Lentiform nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 377,
+        "faces": 750
+      },
+      {
+        "source": "Lingual gyrus.l",
+        "name": "Lingual gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 300,
+        "faces": 579
+      },
+      {
+        "source": "Lingual gyrus.r",
+        "name": "Lingual gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 300,
+        "faces": 579
+      },
+      {
+        "source": "Lingula of cerebellum",
+        "name": "Lingula of cerebellum",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 193,
+        "faces": 359
+      },
+      {
+        "source": "Lunate sulcus.l",
+        "name": "Lunate sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 208,
+        "faces": 382
+      },
+      {
+        "source": "Lunate sulcus.r",
+        "name": "Lunate sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 208,
+        "faces": 382
+      },
+      {
+        "source": "Mamillary body.l",
+        "name": "Mamillary body",
+        "side": "left",
+        "layer": "core",
+        "vertices": 112,
+        "faces": 220
+      },
+      {
+        "source": "Mamillary body.r",
+        "name": "Mamillary body",
+        "side": "right",
+        "layer": "core",
+        "vertices": 112,
+        "faces": 220
+      },
+      {
+        "source": "Medial geniculate body.l",
+        "name": "Medial geniculate body",
+        "side": "left",
+        "layer": "core",
+        "vertices": 101,
+        "faces": 198
+      },
+      {
+        "source": "Medial geniculate body.r",
+        "name": "Medial geniculate body",
+        "side": "right",
+        "layer": "core",
+        "vertices": 101,
+        "faces": 198
+      },
+      {
+        "source": "Medial occipitotemporal gyrus (Parahippocampal*).l",
+        "name": "Medial occipitotemporal gyrus (Parahippocampal*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 191,
+        "faces": 300
+      },
+      {
+        "source": "Medial occipitotemporal gyrus (Parahippocampal*).r",
+        "name": "Medial occipitotemporal gyrus (Parahippocampal*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 191,
+        "faces": 300
+      },
+      {
+        "source": "Medulla oblongata.l",
+        "name": "Medulla oblongata",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 1066,
+        "faces": 2128
+      },
+      {
+        "source": "Medulla oblongata.r",
+        "name": "Medulla oblongata",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 1066,
+        "faces": 2128
+      },
+      {
+        "source": "Meningeal branch of maxillary nerve.l",
+        "name": "Meningeal branch of maxillary nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 259,
+        "faces": 364
+      },
+      {
+        "source": "Midbrain.l",
+        "name": "Midbrain",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 1073,
+        "faces": 2132
+      },
+      {
+        "source": "Midbrain.r",
+        "name": "Midbrain",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 1073,
+        "faces": 2132
+      },
+      {
+        "source": "Middle frontal gyrus.l",
+        "name": "Middle frontal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 400,
+        "faces": 795
+      },
+      {
+        "source": "Middle frontal gyrus.r",
+        "name": "Middle frontal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 400,
+        "faces": 795
+      },
+      {
+        "source": "Middle temporal gyrus.l",
+        "name": "Middle temporal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 231,
+        "faces": 458
+      },
+      {
+        "source": "Middle temporal gyrus.r",
+        "name": "Middle temporal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 231,
+        "faces": 458
+      },
+      {
+        "source": "Motor nucleus of facial nerve.l",
+        "name": "Motor nucleus of facial nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Motor nucleus of facial nerve.r",
+        "name": "Motor nucleus of facial nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Motor root of trigeminal nerve.l",
+        "name": "Motor root of trigeminal nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 687,
+        "faces": 960
+      },
+      {
+        "source": "Motor root of trigeminal nerve.r",
+        "name": "Motor root of trigeminal nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 687,
+        "faces": 960
+      },
+      {
+        "source": "Nodule of vermis",
+        "name": "Nodule of vermis",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 182,
+        "faces": 354
+      },
+      {
+        "source": "Nucleus ambiguus.l",
+        "name": "Nucleus ambiguus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus ambiguus.r",
+        "name": "Nucleus ambiguus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of abducens nerve.l",
+        "name": "Nucleus of abducens nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of abducens nerve.r",
+        "name": "Nucleus of abducens nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of accessory nerve.l",
+        "name": "Nucleus of accessory nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 352,
+        "faces": 626
+      },
+      {
+        "source": "Nucleus of accessory nerve.r",
+        "name": "Nucleus of accessory nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 352,
+        "faces": 626
+      },
+      {
+        "source": "Nucleus of hypoglossal nerve.l",
+        "name": "Nucleus of hypoglossal nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of hypoglossal nerve.r",
+        "name": "Nucleus of hypoglossal nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of oculomotor nerve.l",
+        "name": "Nucleus of oculomotor nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of oculomotor nerve.r",
+        "name": "Nucleus of oculomotor nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of solitary tract.l",
+        "name": "Nucleus of solitary tract",
+        "side": "left",
+        "layer": "core",
+        "vertices": 237,
+        "faces": 470
+      },
+      {
+        "source": "Nucleus of solitary tract.r",
+        "name": "Nucleus of solitary tract",
+        "side": "right",
+        "layer": "core",
+        "vertices": 237,
+        "faces": 470
+      },
+      {
+        "source": "Nucleus of trochlear nerve.l",
+        "name": "Nucleus of trochlear nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Nucleus of trochlear nerve.r",
+        "name": "Nucleus of trochlear nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Occipital pole.l",
+        "name": "Occipital pole",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 168,
+        "faces": 332
+      },
+      {
+        "source": "Occipital pole.r",
+        "name": "Occipital pole",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 168,
+        "faces": 332
+      },
+      {
+        "source": "Occipitotemporal sulcus (Lateral part*).l",
+        "name": "Occipitotemporal sulcus (Lateral part*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 253,
+        "faces": 487
+      },
+      {
+        "source": "Occipitotemporal sulcus (Lateral part*).r",
+        "name": "Occipitotemporal sulcus (Lateral part*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 253,
+        "faces": 487
+      },
+      {
+        "source": "Oculomotor nerve (III).l",
+        "name": "Oculomotor nerve (III)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 420,
+        "faces": 532
+      },
+      {
+        "source": "Oculomotor nerve (III).r",
+        "name": "Oculomotor nerve (III)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 420,
+        "faces": 532
+      },
+      {
+        "source": "Olfactory nerve (I).l",
+        "name": "Olfactory nerve (I)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 1248,
+        "faces": 1641
+      },
+      {
+        "source": "Olfactory nerve (I).r",
+        "name": "Olfactory nerve (I)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 1248,
+        "faces": 1641
+      },
+      {
+        "source": "Olfactory sulcus.l",
+        "name": "Olfactory sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 276,
+        "faces": 548
+      },
+      {
+        "source": "Olfactory sulcus.r",
+        "name": "Olfactory sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 276,
+        "faces": 548
+      },
+      {
+        "source": "Olive.l",
+        "name": "Olive",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 196,
+        "faces": 336
+      },
+      {
+        "source": "Olive.r",
+        "name": "Olive",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 196,
+        "faces": 336
+      },
+      {
+        "source": "Opercular part of inferior frontal gyrus.l",
+        "name": "Opercular part of inferior frontal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 134,
+        "faces": 258
+      },
+      {
+        "source": "Opercular part of inferior frontal gyrus.r",
+        "name": "Opercular part of inferior frontal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 134,
+        "faces": 258
+      },
+      {
+        "source": "Ophthalmic nerve.l",
+        "name": "Ophthalmic nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 310,
+        "faces": 406
+      },
+      {
+        "source": "Ophthalmic nerve.r",
+        "name": "Ophthalmic nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 310,
+        "faces": 406
+      },
+      {
+        "source": "Optic chiasm.l",
+        "name": "Optic chiasm",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 157,
+        "faces": 310
+      },
+      {
+        "source": "Optic chiasm.r",
+        "name": "Optic chiasm",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 157,
+        "faces": 310
+      },
+      {
+        "source": "Optic nerve (II).l",
+        "name": "Optic nerve (II)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 187,
+        "faces": 300
+      },
+      {
+        "source": "Optic nerve (II).r",
+        "name": "Optic nerve (II)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 187,
+        "faces": 300
+      },
+      {
+        "source": "Optic tract.l",
+        "name": "Optic tract",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 410,
+        "faces": 816
+      },
+      {
+        "source": "Optic tract.r",
+        "name": "Optic tract",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 410,
+        "faces": 816
+      },
+      {
+        "source": "Orbital gyri (Frontomarginal gyrus and sulcus*).l",
+        "name": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 116,
+        "faces": 228
+      },
+      {
+        "source": "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+        "name": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 116,
+        "faces": 228
+      },
+      {
+        "source": "Orbital gyri.l",
+        "name": "Orbital gyri",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 264,
+        "faces": 528
+      },
+      {
+        "source": "Orbital gyri.r",
+        "name": "Orbital gyri",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 264,
+        "faces": 528
+      },
+      {
+        "source": "Orbital part of  inferior frontal gyrus.l",
+        "name": "Orbital part of  inferior frontal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 95,
+        "faces": 186
+      },
+      {
+        "source": "Orbital part of  inferior frontal gyrus.r",
+        "name": "Orbital part of  inferior frontal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 95,
+        "faces": 186
+      },
+      {
+        "source": "Orbital sulci (H-shaped orbital sulci*).l",
+        "name": "Orbital sulci (H-shaped orbital sulci*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 135,
+        "faces": 266
+      },
+      {
+        "source": "Orbital sulci (H-shaped orbital sulci*).r",
+        "name": "Orbital sulci (H-shaped orbital sulci*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 135,
+        "faces": 266
+      },
+      {
+        "source": "Orbital sulci (Lateral Orbital sulcus*).l",
+        "name": "Orbital sulci (Lateral Orbital sulcus*)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 200
+      },
+      {
+        "source": "Orbital sulci (Lateral Orbital sulcus*).r",
+        "name": "Orbital sulci (Lateral Orbital sulcus*)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 200
+      },
+      {
+        "source": "Paracentral gyrus and sulcus*.l",
+        "name": "Paracentral gyrus and sulcus*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 135,
+        "faces": 261
+      },
+      {
+        "source": "Paracentral gyrus and sulcus*.r",
+        "name": "Paracentral gyrus and sulcus*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 135,
+        "faces": 261
+      },
+      {
+        "source": "Paracentral sulcus.l",
+        "name": "Paracentral sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 120,
+        "faces": 232
+      },
+      {
+        "source": "Paracentral sulcus.r",
+        "name": "Paracentral sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 120,
+        "faces": 232
+      },
+      {
+        "source": "Parieto-occipital sulcus.l",
+        "name": "Parieto-occipital sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 292,
+        "faces": 572
+      },
+      {
+        "source": "Parieto-occipital sulcus.r",
+        "name": "Parieto-occipital sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 292,
+        "faces": 572
+      },
+      {
+        "source": "Peduncle of flocculus.l",
+        "name": "Peduncle of flocculus",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 441,
+        "faces": 827
+      },
+      {
+        "source": "Peduncle of flocculus.r",
+        "name": "Peduncle of flocculus",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 441,
+        "faces": 827
+      },
+      {
+        "source": "Pons.l",
+        "name": "Pons",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 1794,
+        "faces": 3559
+      },
+      {
+        "source": "Pons.r",
+        "name": "Pons",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 1794,
+        "faces": 3559
+      },
+      {
+        "source": "Postcentral gyrus.l",
+        "name": "Postcentral gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 206,
+        "faces": 403
+      },
+      {
+        "source": "Postcentral gyrus.r",
+        "name": "Postcentral gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 206,
+        "faces": 403
+      },
+      {
+        "source": "Postcentral sulcus.l",
+        "name": "Postcentral sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 213,
+        "faces": 415
+      },
+      {
+        "source": "Postcentral sulcus.r",
+        "name": "Postcentral sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 213,
+        "faces": 415
+      },
+      {
+        "source": "Posterior cochlear nucleus.l",
+        "name": "Posterior cochlear nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 687,
+        "faces": 960
+      },
+      {
+        "source": "Posterior cochlear nucleus.r",
+        "name": "Posterior cochlear nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 687,
+        "faces": 960
+      },
+      {
+        "source": "Posterior commissure",
+        "name": "Posterior commissure",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 192,
+        "faces": 303
+      },
+      {
+        "source": "Posterior division of mandibular nerve.l",
+        "name": "Posterior division of mandibular nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 106,
+        "faces": 156
+      },
+      {
+        "source": "Posterior division of mandibular nerve.r",
+        "name": "Posterior division of mandibular nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 106,
+        "faces": 156
+      },
+      {
+        "source": "Posterior nucleus of vagus nerve.l",
+        "name": "Posterior nucleus of vagus nerve",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Posterior nucleus of vagus nerve.r",
+        "name": "Posterior nucleus of vagus nerve",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Posterior quadrangular lobule.l",
+        "name": "Posterior quadrangular lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 639,
+        "faces": 1265
+      },
+      {
+        "source": "Posterior quadrangular lobule.r",
+        "name": "Posterior quadrangular lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 639,
+        "faces": 1265
+      },
+      {
+        "source": "Precentral gyrus.l",
+        "name": "Precentral gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 272,
+        "faces": 535
+      },
+      {
+        "source": "Precentral gyrus.r",
+        "name": "Precentral gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 272,
+        "faces": 535
+      },
+      {
+        "source": "Precentral sulcus (Superior part)*.l",
+        "name": "Precentral sulcus (Superior part)*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 101,
+        "faces": 198
+      },
+      {
+        "source": "Precentral sulcus (Superior part)*.r",
+        "name": "Precentral sulcus (Superior part)*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 101,
+        "faces": 198
+      },
+      {
+        "source": "Precentral sulcus (inferior part)*.l",
+        "name": "Precentral sulcus (inferior part)*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 139,
+        "faces": 272
+      },
+      {
+        "source": "Precentral sulcus (inferior part)*.r",
+        "name": "Precentral sulcus (inferior part)*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 139,
+        "faces": 272
+      },
+      {
+        "source": "Precuneus.l",
+        "name": "Precuneus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 229,
+        "faces": 454
+      },
+      {
+        "source": "Precuneus.r",
+        "name": "Precuneus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 229,
+        "faces": 454
+      },
+      {
+        "source": "Putamen.l",
+        "name": "Putamen",
+        "side": "left",
+        "layer": "core",
+        "vertices": 203,
+        "faces": 402
+      },
+      {
+        "source": "Putamen.r",
+        "name": "Putamen",
+        "side": "right",
+        "layer": "core",
+        "vertices": 203,
+        "faces": 402
+      },
+      {
+        "source": "Pyramid of medulla oblongata.l",
+        "name": "Pyramid of medulla oblongata",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 190,
+        "faces": 336
+      },
+      {
+        "source": "Pyramid of medulla oblongata.r",
+        "name": "Pyramid of medulla oblongata",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 190,
+        "faces": 336
+      },
+      {
+        "source": "Pyramis of vermis",
+        "name": "Pyramis of vermis",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 208,
+        "faces": 412
+      },
+      {
+        "source": "Red nucleus.l",
+        "name": "Red nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 586,
+        "faces": 704
+      },
+      {
+        "source": "Red nucleus.r",
+        "name": "Red nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 586,
+        "faces": 704
+      },
+      {
+        "source": "Sensory root of trigeminal nerve.l",
+        "name": "Sensory root of trigeminal nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 572,
+        "faces": 962
+      },
+      {
+        "source": "Sensory root of trigeminal nerve.r",
+        "name": "Sensory root of trigeminal nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 572,
+        "faces": 962
+      },
+      {
+        "source": "Septal nuclei",
+        "name": "Septal nuclei",
+        "side": "midline",
+        "layer": "core",
+        "vertices": 99,
+        "faces": 190
+      },
+      {
+        "source": "Septum pellucidum",
+        "name": "Septum pellucidum",
+        "side": "midline",
+        "layer": "white",
+        "vertices": 510,
+        "faces": 829
+      },
+      {
+        "source": "Straight gyrus (Gyrus rectus).l",
+        "name": "Straight gyrus (Gyrus rectus)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 256,
+        "faces": 508
+      },
+      {
+        "source": "Straight gyrus (Gyrus rectus).r",
+        "name": "Straight gyrus (Gyrus rectus)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 256,
+        "faces": 508
+      },
+      {
+        "source": "Stria medullaris thalami.l",
+        "name": "Stria medullaris thalami",
+        "side": "left",
+        "layer": "white",
+        "vertices": 149,
+        "faces": 294
+      },
+      {
+        "source": "Stria medullaris thalami.r",
+        "name": "Stria medullaris thalami",
+        "side": "right",
+        "layer": "white",
+        "vertices": 149,
+        "faces": 294
+      },
+      {
+        "source": "Stria terminalis.l",
+        "name": "Stria terminalis",
+        "side": "left",
+        "layer": "white",
+        "vertices": 132,
+        "faces": 260
+      },
+      {
+        "source": "Stria terminalis.r",
+        "name": "Stria terminalis",
+        "side": "right",
+        "layer": "white",
+        "vertices": 132,
+        "faces": 260
+      },
+      {
+        "source": "Subparietal sulcus.l",
+        "name": "Subparietal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 195
+      },
+      {
+        "source": "Subparietal sulcus.r",
+        "name": "Subparietal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 102,
+        "faces": 195
+      },
+      {
+        "source": "Sulcus interm_prim-Jensen.l",
+        "name": "Sulcus interm_prim-Jensen",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 182,
+        "faces": 360
+      },
+      {
+        "source": "Sulcus interm_prim-Jensen.r",
+        "name": "Sulcus interm_prim-Jensen",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 182,
+        "faces": 360
+      },
+      {
+        "source": "Superior cerebellar peduncle.l",
+        "name": "Superior cerebellar peduncle",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1581,
+        "faces": 2965
+      },
+      {
+        "source": "Superior cerebellar peduncle.r",
+        "name": "Superior cerebellar peduncle",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1581,
+        "faces": 2965
+      },
+      {
+        "source": "Superior colliculus.l",
+        "name": "Superior colliculus",
+        "side": "left",
+        "layer": "stem",
+        "vertices": 233,
+        "faces": 458
+      },
+      {
+        "source": "Superior colliculus.r",
+        "name": "Superior colliculus",
+        "side": "right",
+        "layer": "stem",
+        "vertices": 233,
+        "faces": 458
+      },
+      {
+        "source": "Superior frontal gyrus.l",
+        "name": "Superior frontal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 657,
+        "faces": 1306
+      },
+      {
+        "source": "Superior frontal gyrus.r",
+        "name": "Superior frontal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 657,
+        "faces": 1306
+      },
+      {
+        "source": "Superior frontal sulcus.l",
+        "name": "Superior frontal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 236,
+        "faces": 450
+      },
+      {
+        "source": "Superior frontal sulcus.r",
+        "name": "Superior frontal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 236,
+        "faces": 450
+      },
+      {
+        "source": "Superior occipital gyri.l",
+        "name": "Superior occipital gyri",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 119,
+        "faces": 234
+      },
+      {
+        "source": "Superior occipital gyri.r",
+        "name": "Superior occipital gyri",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 119,
+        "faces": 234
+      },
+      {
+        "source": "Superior parietal lobule.l",
+        "name": "Superior parietal lobule",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 212,
+        "faces": 418
+      },
+      {
+        "source": "Superior parietal lobule.r",
+        "name": "Superior parietal lobule",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 212,
+        "faces": 418
+      },
+      {
+        "source": "Superior salivatory nucleus.l",
+        "name": "Superior salivatory nucleus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Superior salivatory nucleus.r",
+        "name": "Superior salivatory nucleus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 441,
+        "faces": 768
+      },
+      {
+        "source": "Superior semilunar lobule.l",
+        "name": "Superior semilunar lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 1544,
+        "faces": 3040
+      },
+      {
+        "source": "Superior semilunar lobule.r",
+        "name": "Superior semilunar lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 1544,
+        "faces": 3040
+      },
+      {
+        "source": "Superior temporal gyrus (Lateral part).l",
+        "name": "Superior temporal gyrus (Lateral part)",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 189,
+        "faces": 374
+      },
+      {
+        "source": "Superior temporal gyrus (Lateral part).r",
+        "name": "Superior temporal gyrus (Lateral part)",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 189,
+        "faces": 374
+      },
+      {
+        "source": "Superior temporal sulcus.l",
+        "name": "Superior temporal sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 417,
+        "faces": 830
+      },
+      {
+        "source": "Superior temporal sulcus.r",
+        "name": "Superior temporal sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 417,
+        "faces": 830
+      },
+      {
+        "source": "Supramarginal gyrus.l",
+        "name": "Supramarginal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 273,
+        "faces": 527
+      },
+      {
+        "source": "Supramarginal gyrus.r",
+        "name": "Supramarginal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 273,
+        "faces": 527
+      },
+      {
+        "source": "Temporal plane.l",
+        "name": "Temporal plane",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 280,
+        "faces": 556
+      },
+      {
+        "source": "Temporal plane.r",
+        "name": "Temporal plane",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 280,
+        "faces": 556
+      },
+      {
+        "source": "Temporal pole.l",
+        "name": "Temporal pole",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 279,
+        "faces": 523
+      },
+      {
+        "source": "Temporal pole.r",
+        "name": "Temporal pole",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 279,
+        "faces": 523
+      },
+      {
+        "source": "Tentorium cerebelli.l",
+        "name": "Tentorium cerebelli",
+        "side": "left",
+        "layer": "dura",
+        "vertices": 888,
+        "faces": 1568
+      },
+      {
+        "source": "Tentorium cerebelli.r",
+        "name": "Tentorium cerebelli",
+        "side": "right",
+        "layer": "dura",
+        "vertices": 888,
+        "faces": 1568
+      },
+      {
+        "source": "Thalamus.l",
+        "name": "Thalamus",
+        "side": "left",
+        "layer": "core",
+        "vertices": 134,
+        "faces": 264
+      },
+      {
+        "source": "Thalamus.r",
+        "name": "Thalamus",
+        "side": "right",
+        "layer": "core",
+        "vertices": 134,
+        "faces": 264
+      },
+      {
+        "source": "Third ventricle",
+        "name": "Third ventricle",
+        "side": "midline",
+        "layer": "ventricles",
+        "vertices": 798,
+        "faces": 1510
+      },
+      {
+        "source": "Tonsil of cerebellum.l",
+        "name": "Tonsil of cerebellum",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 638,
+        "faces": 1272
+      },
+      {
+        "source": "Tonsil of cerebellum.r",
+        "name": "Tonsil of cerebellum",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 638,
+        "faces": 1272
+      },
+      {
+        "source": "Transverse frontopolar gyrus and sulcus*.l",
+        "name": "Transverse frontopolar gyrus and sulcus*",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 123,
+        "faces": 242
+      },
+      {
+        "source": "Transverse frontopolar gyrus and sulcus*.r",
+        "name": "Transverse frontopolar gyrus and sulcus*",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 123,
+        "faces": 242
+      },
+      {
+        "source": "Transverse occipital sulcus.l",
+        "name": "Transverse occipital sulcus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 122,
+        "faces": 240
+      },
+      {
+        "source": "Transverse occipital sulcus.r",
+        "name": "Transverse occipital sulcus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 122,
+        "faces": 240
+      },
+      {
+        "source": "Transverse temporal gyri.l",
+        "name": "Transverse temporal gyri",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 119,
+        "faces": 234
+      },
+      {
+        "source": "Transverse temporal gyri.r",
+        "name": "Transverse temporal gyri",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 119,
+        "faces": 234
+      },
+      {
+        "source": "Triangular part of inferior frontal gyrus.l",
+        "name": "Triangular part of inferior frontal gyrus",
+        "side": "left",
+        "layer": "surface",
+        "vertices": 254,
+        "faces": 504
+      },
+      {
+        "source": "Triangular part of inferior frontal gyrus.r",
+        "name": "Triangular part of inferior frontal gyrus",
+        "side": "right",
+        "layer": "surface",
+        "vertices": 254,
+        "faces": 504
+      },
+      {
+        "source": "Trigeminal nerve (V).l",
+        "name": "Trigeminal nerve (V)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 266,
+        "faces": 408
+      },
+      {
+        "source": "Trigeminal nerve (V).r",
+        "name": "Trigeminal nerve (V)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 266,
+        "faces": 408
+      },
+      {
+        "source": "Trochlear nerve (IV).l",
+        "name": "Trochlear nerve (IV)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 376,
+        "faces": 636
+      },
+      {
+        "source": "Trochlear nerve (IV).r",
+        "name": "Trochlear nerve (IV)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 376,
+        "faces": 636
+      },
+      {
+        "source": "Tuber of vermis",
+        "name": "Tuber of vermis",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 208,
+        "faces": 412
+      },
+      {
+        "source": "Tympanic membrane.l",
+        "name": "Tympanic membrane",
+        "side": "left",
+        "layer": "ear",
+        "vertices": 2500,
+        "faces": 4996
+      },
+      {
+        "source": "Tympanic membrane.r",
+        "name": "Tympanic membrane",
+        "side": "right",
+        "layer": "ear",
+        "vertices": 2500,
+        "faces": 4996
+      },
+      {
+        "source": "Uvula of vermis",
+        "name": "Uvula of vermis",
+        "side": "midline",
+        "layer": "cerebellum",
+        "vertices": 401,
+        "faces": 760
+      },
+      {
+        "source": "Vestibular nerve.l",
+        "name": "Vestibular nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 456,
+        "faces": 860
+      },
+      {
+        "source": "Vestibular nerve.r",
+        "name": "Vestibular nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 456,
+        "faces": 860
+      },
+      {
+        "source": "Vestibular nuclei.l",
+        "name": "Vestibular nuclei",
+        "side": "left",
+        "layer": "core",
+        "vertices": 340,
+        "faces": 548
+      },
+      {
+        "source": "Vestibular nuclei.r",
+        "name": "Vestibular nuclei",
+        "side": "right",
+        "layer": "core",
+        "vertices": 340,
+        "faces": 548
+      },
+      {
+        "source": "Vestibule.l",
+        "name": "Vestibule",
+        "side": "left",
+        "layer": "ear",
+        "vertices": 4011,
+        "faces": 7958
+      },
+      {
+        "source": "Vestibule.r",
+        "name": "Vestibule",
+        "side": "right",
+        "layer": "ear",
+        "vertices": 4011,
+        "faces": 7958
+      },
+      {
+        "source": "Vestibulocochlear nerve (VIII).l",
+        "name": "Vestibulocochlear nerve (VIII)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 212,
+        "faces": 312
+      },
+      {
+        "source": "Vestibulocochlear nerve (VIII).r",
+        "name": "Vestibulocochlear nerve (VIII)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 212,
+        "faces": 312
+      },
+      {
+        "source": "White matter of telencephalon.l",
+        "name": "White matter of telencephalon",
+        "side": "left",
+        "layer": "white",
+        "vertices": 23685,
+        "faces": 47350
+      },
+      {
+        "source": "White matter of telencephalon.r",
+        "name": "White matter of telencephalon",
+        "side": "right",
+        "layer": "white",
+        "vertices": 23685,
+        "faces": 47350
+      },
+      {
+        "source": "Wing of central lobule.l",
+        "name": "Wing of central lobule",
+        "side": "left",
+        "layer": "cerebellum",
+        "vertices": 562,
+        "faces": 1099
+      },
+      {
+        "source": "Wing of central lobule.r",
+        "name": "Wing of central lobule",
+        "side": "right",
+        "layer": "cerebellum",
+        "vertices": 562,
+        "faces": 1099
+      },
+      {
+        "source": "Facial nerve (VII).l",
+        "name": "Facial nerve (VII)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 1140,
+        "faces": 1628
+      },
+      {
+        "source": "Facial nerve (VII).r",
+        "name": "Facial nerve (VII)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 1140,
+        "faces": 1628
+      },
+      {
+        "source": "Glossopharyngeal nerve (IX).l",
+        "name": "Glossopharyngeal nerve (IX)",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 575,
+        "faces": 802
+      },
+      {
+        "source": "Glossopharyngeal nerve (IX).r",
+        "name": "Glossopharyngeal nerve (IX)",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 575,
+        "faces": 802
+      },
+      {
+        "source": "Maxillary nerve.l",
+        "name": "Maxillary nerve",
+        "side": "left",
+        "layer": "nerves",
+        "vertices": 355,
+        "faces": 474
+      },
+      {
+        "source": "Maxillary nerve.r",
+        "name": "Maxillary nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 355,
+        "faces": 474
+      },
+      {
+        "source": "Meningeal branch of maxillary nerve.r",
+        "name": "Meningeal branch of maxillary nerve",
+        "side": "right",
+        "layer": "nerves",
+        "vertices": 259,
+        "faces": 364
+      },
+      {
+        "source": "Adenohypophysis",
+        "name": "Adenohypophysis",
+        "side": "midline",
+        "layer": "glands",
+        "vertices": 369,
+        "faces": 680
+      },
+      {
+        "source": "Neurohypophysis",
+        "name": "Neurohypophysis",
+        "side": "midline",
+        "layer": "glands",
+        "vertices": 325,
+        "faces": 592
+      },
+      {
+        "source": "Pineal gland",
+        "name": "Pineal gland",
+        "side": "midline",
+        "layer": "glands",
+        "vertices": 319,
+        "faces": 634
+      },
+      {
+        "source": "Anterior intercavernous sinus",
+        "name": "Anterior intercavernous sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 63,
+        "faces": 96
+      },
+      {
+        "source": "Basilar venous plexus",
+        "name": "Basilar venous plexus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 10483,
+        "faces": 19666
+      },
+      {
+        "source": "Cavernous sinus.l",
+        "name": "Cavernous sinus",
+        "side": "left",
+        "layer": "veins",
+        "vertices": 1911,
+        "faces": 3404
+      },
+      {
+        "source": "Cavernous sinus.r",
+        "name": "Cavernous sinus",
+        "side": "right",
+        "layer": "veins",
+        "vertices": 1911,
+        "faces": 3404
+      },
+      {
+        "source": "Inferior petrosal sinus.l",
+        "name": "Inferior petrosal sinus",
+        "side": "left",
+        "layer": "veins",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Inferior petrosal sinus.r",
+        "name": "Inferior petrosal sinus",
+        "side": "right",
+        "layer": "veins",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Inferior sagittal sinus",
+        "name": "Inferior sagittal sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 333,
+        "faces": 576
+      },
+      {
+        "source": "Occipital sinus",
+        "name": "Occipital sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 117,
+        "faces": 192
+      },
+      {
+        "source": "Posterior intercavernous sinus",
+        "name": "Posterior intercavernous sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 144,
+        "faces": 240
+      },
+      {
+        "source": "Sigmoid sinus.l",
+        "name": "Sigmoid sinus",
+        "side": "left",
+        "layer": "veins",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Sigmoid sinus.r",
+        "name": "Sigmoid sinus",
+        "side": "right",
+        "layer": "veins",
+        "vertices": 90,
+        "faces": 144
+      },
+      {
+        "source": "Straight sinus",
+        "name": "Straight sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 225,
+        "faces": 384
+      },
+      {
+        "source": "Superior petrosal sinus.l",
+        "name": "Superior petrosal sinus",
+        "side": "left",
+        "layer": "veins",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Superior petrosal sinus.r",
+        "name": "Superior petrosal sinus",
+        "side": "right",
+        "layer": "veins",
+        "vertices": 171,
+        "faces": 288
+      },
+      {
+        "source": "Superior sagittal sinus",
+        "name": "Superior sagittal sinus",
+        "side": "midline",
+        "layer": "veins",
+        "vertices": 215,
+        "faces": 368
+      },
+      {
+        "source": "Transverse sinus.l",
+        "name": "Transverse sinus",
+        "side": "left",
+        "layer": "veins",
+        "vertices": 198,
+        "faces": 336
+      },
+      {
+        "source": "Transverse sinus.r",
+        "name": "Transverse sinus",
+        "side": "right",
+        "layer": "veins",
+        "vertices": 198,
+        "faces": 336
+      }
+    ]
+  },
+  "mri": {
+    "frame": "Native cropped T1 display grid · x, y, z indices, 0.4 mm isotropic",
+    "species": "human",
+    "n": 1,
+    "source": "MEASURED",
+    "display": "MODELED",
+    "mask": "MODELED",
+    "license": "CC0 1.0",
+    "scope": "One consenting adult. 7 T T1 MRI acquired at 0.25 mm. Previously averaged, cropped, filtered, downsampled to 0.4 mm and encoded as 8-bit WebP. Separate FreeSurfer-based labels have uncertain boundaries.",
+    "size": [
+      343,
+      441,
+      368
+    ],
+    "mm": 0.4,
+    "rows": 6,
+    "cols": 6,
+    "sheets": 11,
+    "nonIntersectingMaxima": 48,
+    "labelSha256": "442a61dba3562672b59e4675577549191d943c3379cfb6e90ec0495cacb3c9ef",
+    "labels": [
+      {
+        "name": "Left white matter of cerebrum",
+        "xyz": [
+          224,
+          284,
+          243
+        ],
+        "voxels": 3465818
+      },
+      {
+        "name": "Right white matter of cerebrum",
+        "xyz": [
+          128,
+          291,
+          245
+        ],
+        "voxels": 3435510
+      },
+      {
+        "name": "Left lateral ventricle",
+        "xyz": [
+          188,
+          176,
+          235
+        ],
+        "voxels": 162420
+      },
+      {
+        "name": "Right lateral ventricle",
+        "xyz": [
+          157,
+          142,
+          232
+        ],
+        "voxels": 144404
+      },
+      {
+        "name": "Left cerebellar hemisphere",
+        "xyz": [
+          209,
+          312,
+          102
+        ],
+        "voxels": 1004042
+      },
+      {
+        "name": "Right cerebellar hemisphere",
+        "xyz": [
+          135,
+          304,
+          99
+        ],
+        "voxels": 1029284
+      },
+      {
+        "name": "Left thalamus",
+        "xyz": [
+          199,
+          233,
+          201
+        ],
+        "voxels": 119110
+      },
+      {
+        "name": "Right thalamus",
+        "xyz": [
+          148,
+          236,
+          199
+        ],
+        "voxels": 117460
+      },
+      {
+        "name": "Left caudate nucleus",
+        "xyz": [
+          212,
+          158,
+          234
+        ],
+        "voxels": 47887
+      },
+      {
+        "name": "Right caudate nucleus",
+        "xyz": [
+          134,
+          158,
+          234
+        ],
+        "voxels": 52029
+      },
+      {
+        "name": "Left putamen",
+        "xyz": [
+          239,
+          168,
+          187
+        ],
+        "voxels": 77465
+      },
+      {
+        "name": "Right putamen",
+        "xyz": [
+          107,
+          169,
+          187
+        ],
+        "voxels": 74966
+      },
+      {
+        "name": "Left globus pallidus",
+        "xyz": [
+          227,
+          193,
+          189
+        ],
+        "voxels": 27592
+      },
+      {
+        "name": "Right globus pallidus",
+        "xyz": [
+          119,
+          197,
+          190
+        ],
+        "voxels": 23726
+      },
+      {
+        "name": "Left hippocampus",
+        "xyz": [
+          232,
+          210,
+          158
+        ],
+        "voxels": 63131
+      },
+      {
+        "name": "Right hippocampus",
+        "xyz": [
+          113,
+          212,
+          155
+        ],
+        "voxels": 66201
+      },
+      {
+        "name": "Left amygdala",
+        "xyz": [
+          227,
+          187,
+          153
+        ],
+        "voxels": 20399
+      },
+      {
+        "name": "Right amygdala",
+        "xyz": [
+          116,
+          185,
+          154
+        ],
+        "voxels": 21282
+      },
+      {
+        "name": "Left nucleus accumbens",
+        "xyz": [
+          194,
+          160,
+          186
+        ],
+        "voxels": 8684
+      },
+      {
+        "name": "Right nucleus accumbens",
+        "xyz": [
+          148,
+          157,
+          187
+        ],
+        "voxels": 6629
+      },
+      {
+        "name": "Left ventral diencephalon",
+        "xyz": [
+          191,
+          230,
+          171
+        ],
+        "voxels": 65755
+      },
+      {
+        "name": "Right ventral diencephalon",
+        "xyz": [
+          156,
+          226,
+          173
+        ],
+        "voxels": 67702
+      },
+      {
+        "name": "Left choroid plexus",
+        "xyz": [
+          196,
+          253,
+          226
+        ],
+        "voxels": 11999
+      },
+      {
+        "name": "Right choroid plexus",
+        "xyz": [
+          150,
+          255,
+          222
+        ],
+        "voxels": 12480
+      },
+      {
+        "name": "Third ventricle",
+        "xyz": [
+          175,
+          189,
+          185
+        ],
+        "voxels": 19209
+      },
+      {
+        "name": "Fourth ventricle",
+        "xyz": [
+          174,
+          286,
+          106
+        ],
+        "voxels": 31610
+      },
+      {
+        "name": "Pons",
+        "xyz": [
+          156,
+          238,
+          123
+        ],
+        "voxels": 193521
+      },
+      {
+        "name": "Midbrain",
+        "xyz": [
+          185,
+          245,
+          151
+        ],
+        "voxels": 68533
+      },
+      {
+        "name": "Medulla oblongata",
+        "xyz": [
+          180,
+          277,
+          83
+        ],
+        "voxels": 71774
+      },
+      {
+        "name": "Optic chiasm",
+        "xyz": [
+          165,
+          180,
+          156
+        ],
+        "voxels": 3100
+      },
+      {
+        "name": "Corpus callosum",
+        "xyz": [
+          174,
+          134,
+          242
+        ],
+        "voxels": 56160
+      },
+      {
+        "name": "Left frontomarginal gyrus and sulcus",
+        "xyz": [
+          234,
+          33,
+          210
+        ],
+        "voxels": 30718
+      },
+      {
+        "name": "Right frontomarginal gyrus and sulcus",
+        "xyz": [
+          127,
+          38,
+          204
+        ],
+        "voxels": 25457
+      },
+      {
+        "name": "Left inferior occipital gyrus and sulcus",
+        "xyz": [
+          275,
+          383,
+          135
+        ],
+        "voxels": 50828
+      },
+      {
+        "name": "Right inferior occipital gyrus and sulcus",
+        "xyz": [
+          102,
+          388,
+          132
+        ],
+        "voxels": 33048
+      },
+      {
+        "name": "Left paracentral gyrus and sulcus",
+        "xyz": [
+          183,
+          297,
+          338
+        ],
+        "voxels": 43593
+      },
+      {
+        "name": "Right paracentral gyrus and sulcus",
+        "xyz": [
+          167,
+          308,
+          341
+        ],
+        "voxels": 34001
+      },
+      {
+        "name": "Left subcentral gyrus and sulci",
+        "xyz": [
+          323,
+          230,
+          225
+        ],
+        "voxels": 54798
+      },
+      {
+        "name": "Right subcentral gyrus and sulci",
+        "xyz": [
+          29,
+          235,
+          225
+        ],
+        "voxels": 51313
+      },
+      {
+        "name": "Left transverse frontopolar gyri and sulci",
+        "xyz": [
+          213,
+          17,
+          218
+        ],
+        "voxels": 27107
+      },
+      {
+        "name": "Right transverse frontopolar gyri and sulci",
+        "xyz": [
+          129,
+          20,
+          230
+        ],
+        "voxels": 46154
+      },
+      {
+        "name": "Left anterior cingulate gyrus and sulcus",
+        "xyz": [
+          183,
+          89,
+          250
+        ],
+        "voxels": 78022
+      },
+      {
+        "name": "Right anterior cingulate gyrus and sulcus",
+        "xyz": [
+          160,
+          91,
+          254
+        ],
+        "voxels": 96288
+      },
+      {
+        "name": "Left middle cingulate, anterior part",
+        "xyz": [
+          198,
+          179,
+          267
+        ],
+        "voxels": 38735
+      },
+      {
+        "name": "Right middle cingulate, anterior part",
+        "xyz": [
+          161,
+          191,
+          289
+        ],
+        "voxels": 52272
+      },
+      {
+        "name": "Left middle cingulate, posterior part",
+        "xyz": [
+          182,
+          244,
+          284
+        ],
+        "voxels": 39940
+      },
+      {
+        "name": "Right middle cingulate, posterior part",
+        "xyz": [
+          171,
+          250,
+          278
+        ],
+        "voxels": 46366
+      },
+      {
+        "name": "Left posterior cingulate, dorsal part",
+        "xyz": [
+          182,
+          300,
+          254
+        ],
+        "voxels": 22827
+      },
+      {
+        "name": "Right posterior cingulate, dorsal part",
+        "xyz": [
+          170,
+          295,
+          249
+        ],
+        "voxels": 27366
+      },
+      {
+        "name": "Left posterior cingulate, ventral part",
+        "xyz": [
+          187,
+          307,
+          190
+        ],
+        "voxels": 13418
+      },
+      {
+        "name": "Right posterior cingulate, ventral part",
+        "xyz": [
+          152,
+          305,
+          198
+        ],
+        "voxels": 11585
+      },
+      {
+        "name": "Left cuneus",
+        "xyz": [
+          188,
+          400,
+          210
+        ],
+        "voxels": 55019
+      },
+      {
+        "name": "Right cuneus",
+        "xyz": [
+          174,
+          391,
+          196
+        ],
+        "voxels": 62477
+      },
+      {
+        "name": "Left inferior frontal gyrus, opercular part",
+        "xyz": [
+          309,
+          156,
+          206
+        ],
+        "voxels": 60110
+      },
+      {
+        "name": "Right inferior frontal gyrus, opercular part",
+        "xyz": [
+          47,
+          157,
+          207
+        ],
+        "voxels": 61411
+      },
+      {
+        "name": "Left inferior frontal gyrus, orbital part",
+        "xyz": [
+          283,
+          122,
+          179
+        ],
+        "voxels": 16490
+      },
+      {
+        "name": "Right inferior frontal gyrus, orbital part",
+        "xyz": [
+          51,
+          124,
+          188
+        ],
+        "voxels": 15183
+      },
+      {
+        "name": "Left inferior frontal gyrus, triangular part",
+        "xyz": [
+          296,
+          120,
+          197
+        ],
+        "voxels": 55565
+      },
+      {
+        "name": "Right inferior frontal gyrus, triangular part",
+        "xyz": [
+          53,
+          96,
+          232
+        ],
+        "voxels": 45270
+      },
+      {
+        "name": "Left middle frontal gyrus",
+        "xyz": [
+          269,
+          86,
+          286
+        ],
+        "voxels": 146685
+      },
+      {
+        "name": "Right middle frontal gyrus",
+        "xyz": [
+          79,
+          154,
+          283
+        ],
+        "voxels": 166525
+      },
+      {
+        "name": "Left superior frontal gyrus",
+        "xyz": [
+          196,
+          60,
+          311
+        ],
+        "voxels": 272820
+      },
+      {
+        "name": "Right superior frontal gyrus",
+        "xyz": [
+          166,
+          185,
+          324
+        ],
+        "voxels": 226768
+      },
+      {
+        "name": "Left long insular gyrus",
+        "xyz": [
+          262,
+          191,
+          206
+        ],
+        "voxels": 20867
+      },
+      {
+        "name": "Right long insular gyrus",
+        "xyz": [
+          85,
+          177,
+          171
+        ],
+        "voxels": 24607
+      },
+      {
+        "name": "Left short insular gyri",
+        "xyz": [
+          265,
+          147,
+          192
+        ],
+        "voxels": 33412
+      },
+      {
+        "name": "Right short insular gyri",
+        "xyz": [
+          82,
+          149,
+          195
+        ],
+        "voxels": 33364
+      },
+      {
+        "name": "Left middle occipital gyrus",
+        "xyz": [
+          284,
+          392,
+          192
+        ],
+        "voxels": 84712
+      },
+      {
+        "name": "Right middle occipital gyrus",
+        "xyz": [
+          80,
+          373,
+          183
+        ],
+        "voxels": 76346
+      },
+      {
+        "name": "Left superior occipital gyrus",
+        "xyz": [
+          208,
+          416,
+          212
+        ],
+        "voxels": 39616
+      },
+      {
+        "name": "Right superior occipital gyrus",
+        "xyz": [
+          151,
+          408,
+          246
+        ],
+        "voxels": 62972
+      },
+      {
+        "name": "Left fusiform gyrus",
+        "xyz": [
+          257,
+          336,
+          135
+        ],
+        "voxels": 75618
+      },
+      {
+        "name": "Right fusiform gyrus",
+        "xyz": [
+          82,
+          280,
+          133
+        ],
+        "voxels": 92373
+      },
+      {
+        "name": "Left lingual gyrus",
+        "xyz": [
+          191,
+          360,
+          177
+        ],
+        "voxels": 82684
+      },
+      {
+        "name": "Right lingual gyrus",
+        "xyz": [
+          168,
+          358,
+          155
+        ],
+        "voxels": 88387
+      },
+      {
+        "name": "Left parahippocampal gyrus",
+        "xyz": [
+          220,
+          173,
+          128
+        ],
+        "voxels": 52094
+      },
+      {
+        "name": "Right parahippocampal gyrus",
+        "xyz": [
+          123,
+          171,
+          131
+        ],
+        "voxels": 47201
+      },
+      {
+        "name": "Left orbital gyri",
+        "xyz": [
+          270,
+          128,
+          151
+        ],
+        "voxels": 105743
+      },
+      {
+        "name": "Right orbital gyri",
+        "xyz": [
+          67,
+          130,
+          163
+        ],
+        "voxels": 111093
+      },
+      {
+        "name": "Left angular gyrus",
+        "xyz": [
+          275,
+          378,
+          281
+        ],
+        "voxels": 102452
+      },
+      {
+        "name": "Right angular gyrus",
+        "xyz": [
+          45,
+          338,
+          237
+        ],
+        "voxels": 110161
+      },
+      {
+        "name": "Left supramarginal gyrus",
+        "xyz": [
+          313,
+          261,
+          243
+        ],
+        "voxels": 96212
+      },
+      {
+        "name": "Right supramarginal gyrus",
+        "xyz": [
+          30,
+          258,
+          254
+        ],
+        "voxels": 92698
+      },
+      {
+        "name": "Left superior parietal lobule",
+        "xyz": [
+          235,
+          363,
+          308
+        ],
+        "voxels": 116012
+      },
+      {
+        "name": "Right superior parietal lobule",
+        "xyz": [
+          141,
+          362,
+          310
+        ],
+        "voxels": 71807
+      },
+      {
+        "name": "Left postcentral gyrus",
+        "xyz": [
+          290,
+          267,
+          324
+        ],
+        "voxels": 60360
+      },
+      {
+        "name": "Right postcentral gyrus",
+        "xyz": [
+          52,
+          240,
+          314
+        ],
+        "voxels": 61193
+      },
+      {
+        "name": "Left precentral gyrus",
+        "xyz": [
+          281,
+          220,
+          324
+        ],
+        "voxels": 90833
+      },
+      {
+        "name": "Right precentral gyrus",
+        "xyz": [
+          83,
+          219,
+          327
+        ],
+        "voxels": 85653
+      },
+      {
+        "name": "Left precuneus",
+        "xyz": [
+          181,
+          329,
+          286
+        ],
+        "voxels": 96574
+      },
+      {
+        "name": "Right precuneus",
+        "xyz": [
+          169,
+          332,
+          282
+        ],
+        "voxels": 89852
+      },
+      {
+        "name": "Left straight gyrus",
+        "xyz": [
+          182,
+          49,
+          171
+        ],
+        "voxels": 38516
+      },
+      {
+        "name": "Right straight gyrus",
+        "xyz": [
+          166,
+          70,
+          167
+        ],
+        "voxels": 29609
+      },
+      {
+        "name": "Left subcallosal gyrus",
+        "xyz": [
+          180,
+          163,
+          167
+        ],
+        "voxels": 29322
+      },
+      {
+        "name": "Right subcallosal gyrus",
+        "xyz": [
+          162,
+          166,
+          170
+        ],
+        "voxels": 14388
+      },
+      {
+        "name": "Left transverse temporal gyri",
+        "xyz": [
+          280,
+          212,
+          207
+        ],
+        "voxels": 20590
+      },
+      {
+        "name": "Right transverse temporal gyri",
+        "xyz": [
+          52,
+          230,
+          211
+        ],
+        "voxels": 14669
+      },
+      {
+        "name": "Left superior temporal gyrus",
+        "xyz": [
+          303,
+          158,
+          186
+        ],
+        "voxels": 94742
+      },
+      {
+        "name": "Right superior temporal gyrus",
+        "xyz": [
+          31,
+          186,
+          180
+        ],
+        "voxels": 89938
+      },
+      {
+        "name": "Left planum polare",
+        "xyz": [
+          262,
+          156,
+          131
+        ],
+        "voxels": 29370
+      },
+      {
+        "name": "Right planum polare",
+        "xyz": [
+          82,
+          158,
+          155
+        ],
+        "voxels": 30432
+      },
+      {
+        "name": "Left planum temporale",
+        "xyz": [
+          303,
+          289,
+          219
+        ],
+        "voxels": 34406
+      },
+      {
+        "name": "Right planum temporale",
+        "xyz": [
+          41,
+          262,
+          214
+        ],
+        "voxels": 32492
+      },
+      {
+        "name": "Left inferior temporal gyrus",
+        "xyz": [
+          298,
+          180,
+          123
+        ],
+        "voxels": 105729
+      },
+      {
+        "name": "Right inferior temporal gyrus",
+        "xyz": [
+          47,
+          197,
+          122
+        ],
+        "voxels": 113859
+      },
+      {
+        "name": "Left middle temporal gyrus",
+        "xyz": [
+          316,
+          206,
+          175
+        ],
+        "voxels": 111108
+      },
+      {
+        "name": "Right middle temporal gyrus",
+        "xyz": [
+          28,
+          208,
+          169
+        ],
+        "voxels": 116918
+      },
+      {
+        "name": "Left lateral sulcus, anterior ramus",
+        "xyz": [
+          276,
+          112,
+          192
+        ],
+        "voxels": 6547
+      },
+      {
+        "name": "Right lateral sulcus, anterior ramus",
+        "xyz": [
+          66,
+          114,
+          207
+        ],
+        "voxels": 6159
+      },
+      {
+        "name": "Left lateral sulcus, ascending ramus",
+        "xyz": [
+          292,
+          136,
+          214
+        ],
+        "voxels": 8764
+      },
+      {
+        "name": "Right lateral sulcus, ascending ramus",
+        "xyz": [
+          68,
+          137,
+          217
+        ],
+        "voxels": 8290
+      },
+      {
+        "name": "Left lateral sulcus, posterior ramus",
+        "xyz": [
+          262,
+          276,
+          223
+        ],
+        "voxels": 23698
+      },
+      {
+        "name": "Right lateral sulcus, posterior ramus",
+        "xyz": [
+          92,
+          270,
+          229
+        ],
+        "voxels": 34181
+      },
+      {
+        "name": "Left occipital pole",
+        "xyz": [
+          212,
+          401,
+          125
+        ],
+        "voxels": 50703
+      },
+      {
+        "name": "Right occipital pole",
+        "xyz": [
+          137,
+          419,
+          127
+        ],
+        "voxels": 81527
+      },
+      {
+        "name": "Left temporal pole",
+        "xyz": [
+          248,
+          149,
+          111
+        ],
+        "voxels": 78885
+      },
+      {
+        "name": "Right temporal pole",
+        "xyz": [
+          98,
+          151,
+          118
+        ],
+        "voxels": 76454
+      },
+      {
+        "name": "Left calcarine sulcus",
+        "xyz": [
+          212,
+          389,
+          185
+        ],
+        "voxels": 54170
+      },
+      {
+        "name": "Right calcarine sulcus",
+        "xyz": [
+          134,
+          311,
+          176
+        ],
+        "voxels": 57042
+      },
+      {
+        "name": "Left central sulcus",
+        "xyz": [
+          266,
+          260,
+          298
+        ],
+        "voxels": 63420
+      },
+      {
+        "name": "Right central sulcus",
+        "xyz": [
+          84,
+          266,
+          307
+        ],
+        "voxels": 58849
+      },
+      {
+        "name": "Left cingulate sulcus, marginal part",
+        "xyz": [
+          206,
+          282,
+          271
+        ],
+        "voxels": 25584
+      },
+      {
+        "name": "Right cingulate sulcus, marginal part",
+        "xyz": [
+          145,
+          304,
+          275
+        ],
+        "voxels": 29839
+      },
+      {
+        "name": "Left circular sulcus of insula",
+        "xyz": [
+          256,
+          168,
+          224
+        ],
+        "voxels": 90655
+      },
+      {
+        "name": "Right circular sulcus of insula",
+        "xyz": [
+          94,
+          219,
+          224
+        ],
+        "voxels": 77259
+      },
+      {
+        "name": "Left collateral sulcus, anterior part",
+        "xyz": [
+          253,
+          212,
+          123
+        ],
+        "voxels": 22349
+      },
+      {
+        "name": "Right collateral sulcus, anterior part",
+        "xyz": [
+          73,
+          197,
+          111
+        ],
+        "voxels": 23085
+      },
+      {
+        "name": "Left collateral sulcus, posterior transverse part",
+        "xyz": [
+          229,
+          356,
+          141
+        ],
+        "voxels": 11659
+      },
+      {
+        "name": "Right collateral sulcus, posterior transverse part",
+        "xyz": [
+          120,
+          376,
+          140
+        ],
+        "voxels": 6259
+      },
+      {
+        "name": "Left inferior frontal sulcus",
+        "xyz": [
+          278,
+          101,
+          252
+        ],
+        "voxels": 62098
+      },
+      {
+        "name": "Right inferior frontal sulcus",
+        "xyz": [
+          85,
+          104,
+          249
+        ],
+        "voxels": 62251
+      },
+      {
+        "name": "Left middle frontal sulcus",
+        "xyz": [
+          228,
+          58,
+          260
+        ],
+        "voxels": 35499
+      },
+      {
+        "name": "Right middle frontal sulcus",
+        "xyz": [
+          115,
+          57,
+          260
+        ],
+        "voxels": 52450
+      },
+      {
+        "name": "Left superior frontal sulcus",
+        "xyz": [
+          232,
+          136,
+          303
+        ],
+        "voxels": 75124
+      },
+      {
+        "name": "Right superior frontal sulcus",
+        "xyz": [
+          121,
+          138,
+          303
+        ],
+        "voxels": 69786
+      },
+      {
+        "name": "Left intermediate sulcus of Jensen",
+        "xyz": [
+          301,
+          314,
+          271
+        ],
+        "voxels": 5013
+      },
+      {
+        "name": "Right intermediate sulcus of Jensen",
+        "xyz": [
+          49,
+          301,
+          254
+        ],
+        "voxels": 8148
+      },
+      {
+        "name": "Left intraparietal sulcus",
+        "xyz": [
+          235,
+          307,
+          268
+        ],
+        "voxels": 77338
+      },
+      {
+        "name": "Right intraparietal sulcus",
+        "xyz": [
+          107,
+          348,
+          274
+        ],
+        "voxels": 61970
+      },
+      {
+        "name": "Left lunate sulcus",
+        "xyz": [
+          265,
+          395,
+          174
+        ],
+        "voxels": 19503
+      },
+      {
+        "name": "Right lunate sulcus",
+        "xyz": [
+          98,
+          396,
+          162
+        ],
+        "voxels": 24165
+      },
+      {
+        "name": "Left transverse occipital sulcus",
+        "xyz": [
+          249,
+          386,
+          217
+        ],
+        "voxels": 32929
+      },
+      {
+        "name": "Right transverse occipital sulcus",
+        "xyz": [
+          96,
+          384,
+          242
+        ],
+        "voxels": 43783
+      },
+      {
+        "name": "Left anterior occipital sulcus",
+        "xyz": [
+          301,
+          345,
+          181
+        ],
+        "voxels": 19683
+      },
+      {
+        "name": "Right anterior occipital sulcus",
+        "xyz": [
+          76,
+          333,
+          165
+        ],
+        "voxels": 11713
+      },
+      {
+        "name": "Left occipitotemporal sulcus",
+        "xyz": [
+          278,
+          293,
+          150
+        ],
+        "voxels": 26513
+      },
+      {
+        "name": "Right occipitotemporal sulcus",
+        "xyz": [
+          70,
+          273,
+          148
+        ],
+        "voxels": 29021
+      },
+      {
+        "name": "Left collateral sulcus",
+        "xyz": [
+          248,
+          341,
+          154
+        ],
+        "voxels": 55619
+      },
+      {
+        "name": "Right collateral sulcus",
+        "xyz": [
+          112,
+          348,
+          155
+        ],
+        "voxels": 51676
+      },
+      {
+        "name": "Left lateral orbital sulcus",
+        "xyz": [
+          278,
+          72,
+          210
+        ],
+        "voxels": 12211
+      },
+      {
+        "name": "Right lateral orbital sulcus",
+        "xyz": [
+          66,
+          76,
+          214
+        ],
+        "voxels": 14981
+      },
+      {
+        "name": "Left olfactory sulcus",
+        "xyz": [
+          203,
+          148,
+          170
+        ],
+        "voxels": 19772
+      },
+      {
+        "name": "Right olfactory sulcus",
+        "xyz": [
+          140,
+          149,
+          173
+        ],
+        "voxels": 12117
+      },
+      {
+        "name": "Left orbital sulci",
+        "xyz": [
+          233,
+          96,
+          188
+        ],
+        "voxels": 48494
+      },
+      {
+        "name": "Right orbital sulci",
+        "xyz": [
+          110,
+          97,
+          188
+        ],
+        "voxels": 40443
+      },
+      {
+        "name": "Left parieto-occipital sulcus",
+        "xyz": [
+          213,
+          356,
+          211
+        ],
+        "voxels": 51562
+      },
+      {
+        "name": "Right parieto-occipital sulcus",
+        "xyz": [
+          141,
+          342,
+          205
+        ],
+        "voxels": 76378
+      },
+      {
+        "name": "Left pericallosal sulcus",
+        "xyz": [
+          182,
+          283,
+          240
+        ],
+        "voxels": 17668
+      },
+      {
+        "name": "Right pericallosal sulcus",
+        "xyz": [
+          161,
+          283,
+          240
+        ],
+        "voxels": 17960
+      },
+      {
+        "name": "Left postcentral sulcus",
+        "xyz": [
+          289,
+          295,
+          312
+        ],
+        "voxels": 73411
+      },
+      {
+        "name": "Right postcentral sulcus",
+        "xyz": [
+          92,
+          294,
+          277
+        ],
+        "voxels": 41007
+      },
+      {
+        "name": "Left precentral sulcus, inferior part",
+        "xyz": [
+          295,
+          185,
+          251
+        ],
+        "voxels": 38107
+      },
+      {
+        "name": "Right precentral sulcus, inferior part",
+        "xyz": [
+          62,
+          193,
+          261
+        ],
+        "voxels": 45201
+      },
+      {
+        "name": "Left precentral sulcus, superior part",
+        "xyz": [
+          231,
+          216,
+          316
+        ],
+        "voxels": 33821
+      },
+      {
+        "name": "Right precentral sulcus, superior part",
+        "xyz": [
+          109,
+          230,
+          298
+        ],
+        "voxels": 31459
+      },
+      {
+        "name": "Left suborbital sulcus",
+        "xyz": [
+          189,
+          73,
+          181
+        ],
+        "voxels": 22384
+      },
+      {
+        "name": "Right suborbital sulcus",
+        "xyz": [
+          158,
+          51,
+          205
+        ],
+        "voxels": 10342
+      },
+      {
+        "name": "Left subparietal sulcus",
+        "xyz": [
+          197,
+          318,
+          248
+        ],
+        "voxels": 37523
+      },
+      {
+        "name": "Right subparietal sulcus",
+        "xyz": [
+          161,
+          316,
+          253
+        ],
+        "voxels": 23999
+      },
+      {
+        "name": "Left inferior temporal sulcus",
+        "xyz": [
+          289,
+          176,
+          136
+        ],
+        "voxels": 39841
+      },
+      {
+        "name": "Right inferior temporal sulcus",
+        "xyz": [
+          50,
+          217,
+          145
+        ],
+        "voxels": 26259
+      },
+      {
+        "name": "Left superior temporal sulcus",
+        "xyz": [
+          295,
+          326,
+          176
+        ],
+        "voxels": 152962
+      },
+      {
+        "name": "Right superior temporal sulcus",
+        "xyz": [
+          54,
+          289,
+          179
+        ],
+        "voxels": 150139
+      },
+      {
+        "name": "Left transverse temporal sulcus",
+        "xyz": [
+          281,
+          234,
+          202
+        ],
+        "voxels": 8518
+      },
+      {
+        "name": "Right transverse temporal sulcus",
+        "xyz": [
+          59,
+          255,
+          206
+        ],
+        "voxels": 8146
+      }
+    ]
+  },
+  "cell": {
+    "id": "614651270",
+    "frame": "Separate local SWC XYZ coordinates for each specimen. No placement across cells, H01, or the reference brain.",
+    "units": "µm by SWC convention",
+    "species": "human",
+    "n": 1,
+    "scope": "One reconstruction from the Allen Institute collection. A traced endpoint may be a cut branch. Synaptic identity and connectivity are unknown.",
+    "shape": "MODELED",
+    "license": "Allen Institute Software License · BSD-2-Clause plus noncommercial redistribution restriction",
+    "url": "https://github.com/AllenInstitute/Human_all_active_models_EAP/tree/750e7840cc1a9eb32492c924e79609a85a893b8a",
+    "sample": {
+      "id": "614651270",
+      "layer": "L3",
+      "type": "i",
+      "source": "https://raw.githubusercontent.com/AllenInstitute/Human_all_active_models_EAP/750e7840cc1a9eb32492c924e79609a85a893b8a/assets/morphologies/614651270.swc",
+      "sha256": "dde02eca91ec003b2c77b119c8b74231110abddbb215fe3701b95064f5ad7e91",
+      "bytes": 1411505
+    },
+    "receipt": {
+      "bytes": 375425,
+      "counts": {
+        "1": 1,
+        "2": 24064,
+        "3": 6220
+      },
+      "decodedSha256": "e7f6feb3966267c594424da0635431614f84cf63c1d083efaf0605ce5bfe69b1",
+      "forks": 205,
+      "roots": 1,
+      "samples": 30285,
+      "sha256": "345d295c5b2460024a7dbb19c74eb5d5c9b9a7c5b1b91f1560ca04e145597749",
+      "terminals": 209,
+      "tracedMicrometers": 36178.484
+    },
+    "axonEnds": 181,
+    "dendriteEnds": 28,
+    "uncertainty": "No position errors supplied. Sampled arbors may be incomplete. The layer and e/i annotations come from the model table. Cell classification uses dendrite morphology, without direct transmitter measurements."
+  },
+  "h01": {
+    "frame": "H01 C3 20210601 · one sample from one patient, human temporal cortex",
+    "species": "human",
+    "n": 1,
+    "scope": "One small sample. Cell centers are reconstructions. Predicted input rows describe only target segment 6644185383. Marker sizes and light are illustrative.",
+    "license": "CC BY 4.0",
+    "positions": "MODELED",
+    "synapses": "PREDICTED",
+    "somata": 49365,
+    "tableRows": 49379,
+    "omittedZeroTriples": 14,
+    "pitchesNm": [
+      8,
+      8,
+      33
+    ],
+    "offsetVoxels": 0.5,
+    "classes": [
+      "PYRAMIDAL",
+      "SPINY_ATYPICAL",
+      "SPINY_STELLATE",
+      "INTERNEURON",
+      "UNCLASSIFIED_NEURON",
+      "OLIGO",
+      "ASTROCYTE",
+      "MG_OPC",
+      "C_SHAPED",
+      "BLOOD_VESSEL_CELL",
+      "UNKNOWN"
+    ],
+    "layers": [
+      "Layer 1",
+      "Layer 2",
+      "Layer 3",
+      "Layer 4",
+      "Layer 5",
+      "Layer 6",
+      "White matter",
+      "unclassified",
+      "NULL"
+    ],
+    "counts": {
+      "PYRAMIDAL": 8803,
+      "SPINY_STELLATE": 193,
+      "OLIGO": 20139,
+      "ASTROCYTE": 5474,
+      "SPINY_ATYPICAL": 1535,
+      "INTERNEURON": 4688,
+      "MG_OPC": 6536,
+      "UNCLASSIFIED_NEURON": 868,
+      "UNKNOWN": 678,
+      "BLOOD_VESSEL_CELL": 285,
+      "C_SHAPED": 166
+    },
+    "predictions": 6131,
+    "distinctSites": 5767,
+    "decodedSha256": "bbe600d1016faa72b5e0c4ad504dd81d2bc2241f995a27aa2833c5440da06edc",
+    "sourceHash": "fca539e4bb169e97d6c7473653455ff00d466f66c8d1b6c9cff003b8262dce91",
+    "source": "https://h01-release.storage.googleapis.com/data.html"
+  },
+  "files": {
+    "anatomy/CC-BY-SA-4.0.txt": {
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "bytes": 20138
+    },
+    "anatomy/CREDITS.md": {
+      "sha256": "bf9ad1b7d704e96cfdfe311ef534c079505830338c45ff0d548af2aa6c4a63d1",
+      "bytes": 17258
+    },
+    "anatomy/mesh.bin": {
+      "sha256": "c0e7032f0cb7dc7a215f975a29c0b4d83b19ea142e82b9368732ebf8d30fd21c",
+      "bytes": 3442147
+    },
+    "cell/LICENSE-Allen.txt": {
+      "sha256": "46ec619c193e5ee1b0f39d71c8729e0ead2f64a1ce54cad99c28e325a45c38c3",
+      "bytes": 1837
+    },
+    "cell/model.bin": {
+      "sha256": "345d295c5b2460024a7dbb19c74eb5d5c9b9a7c5b1b91f1560ca04e145597749",
+      "bytes": 375425
+    },
+    "h01/NOTICE.md": {
+      "sha256": "2f35ec0c49b7f16b1def392e406a3e314b6b667a6bf142dfef2ab39467eec4ea",
+      "bytes": 4041
+    },
+    "h01/positions.bin": {
+      "sha256": "7bb888672c734df6ea3f58402ea877b55d6eb5bbc55d00421f822483aa7648c4",
+      "bytes": 461694
+    },
+    "mri/README.md": {
+      "sha256": "03bef6d761ab73d3cbb0d882b3eee5d63643e37cbd612092aa376afa72cca64a",
+      "bytes": 1358
+    },
+    "mri/labels.bin": {
+      "sha256": "7d5d223aa00d8f67623dd91a510050b8d67cfc8c3725e6904587b57dc26983f9",
+      "bytes": 1622533
+    },
+    "mri/mri-0.webp": {
+      "sha256": "8bdb0dd9897c1de34235ee07b7cdec7e16c9d2b00c6db9b62e9eb3d3951ff8a9",
+      "bytes": 15854
+    },
+    "mri/mri-1.webp": {
+      "sha256": "b5776c9f6cbb0da340f917766dd40fe187459734523058fb4651cea3378e4de7",
+      "bytes": 80360
+    },
+    "mri/mri-10.webp": {
+      "sha256": "6d343f82548a8d6dedd1955c6deb711f9ac9e4f0dcb785a641895cb710393673",
+      "bytes": 12678
+    },
+    "mri/mri-2.webp": {
+      "sha256": "76367b4955b8728685db8d2f26abf10bda95368e980ec57f121836c6852f2b74",
+      "bytes": 187008
+    },
+    "mri/mri-3.webp": {
+      "sha256": "53c01e29860e9a4e09472a70a8207e56fd13a3ec1a25305470be6b121d3c5d3f",
+      "bytes": 329704
+    },
+    "mri/mri-4.webp": {
+      "sha256": "9c8744688e9cbd1fa32bcbcdbb6b911db42142691cb30144411770d2c5579f27",
+      "bytes": 483022
+    },
+    "mri/mri-5.webp": {
+      "sha256": "c2b688259c90dbb3de44ea99d0cb0126e65f58afcdcb75f3838cbeac6aa64ab2",
+      "bytes": 516172
+    },
+    "mri/mri-6.webp": {
+      "sha256": "7b84e98730348064b3e361b46c8c734ac8c001370bd43761725f3842b2a4824b",
+      "bytes": 473992
+    },
+    "mri/mri-7.webp": {
+      "sha256": "479e5fd95d227cf19335710eca0c251fbc74edf5b415babfb55f2142090abe06",
+      "bytes": 431046
+    },
+    "mri/mri-8.webp": {
+      "sha256": "fae8f2345e54ccdbd71455f358a6b1e6712975e87fed7959fcbfe99f598a1944",
+      "bytes": 336826
+    },
+    "mri/mri-9.webp": {
+      "sha256": "e2fadf8907ead5c5b8776480ca10f6418e091295836a8c5026f0a5e8b9f91002",
+      "bytes": 155796
+    },
+    "mri/surface.bin": {
+      "sha256": "2ee8df19e898e9e2a069fbc6311dd584eea5b5430393586fe4163476d2650771",
+      "bytes": 3508619
+    }
+  },
+  "surface": {
+    "species": "human",
+    "n": 1,
+    "flag": "MODELED",
+    "license": "CC0 1.0",
+    "name": "Display surface from the 7 T label mask",
+    "frame": "0.4 mm MRI label lattice",
+    "originIndex": [
+      171,
+      220,
+      183.5
+    ],
+    "axes": [
+      "x",
+      "z",
+      "-y"
+    ],
+    "units": "mm",
+    "method": "Binary non-background occupancy, Gaussian sigma 0.95 voxels, 0.50 isovalue, quadric display reduction. Normals and stylized cavity shading from occupancy. Per-vertex nearest labeled voxel. No anatomical accuracy estimate.",
+    "sourceMaskSha256": "442a61dba3562672b59e4675577549191d943c3379cfb6e90ec0495cacb3c9ef",
+    "decodedSha256": "033bf3133f99dff6e811185fde4492ce2e5a73d387eef661ab71e570ec72ce9c",
+    "sourceFaces": 3597684,
+    "vertices": 154587,
+    "triangles": 309999,
+    "labels": 169,
+    "packingErrorMM": 0.002679973367395908,
+    "labelSnapMM": {
+      "mean": 0.26845855973156846,
+      "p95": 0.40625,
+      "max": 0.6063546945682865
+    },
+    "versions": {
+      "vtk": "9.3.1",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  }
+}

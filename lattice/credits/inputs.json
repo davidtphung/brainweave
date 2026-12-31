@@ -1,0 +1,134 @@
+{
+  "circuits/Janelia-FlyEM.zip": {
+    "bytes": 7020487,
+    "sha256": "806088216d5352199aea0a219f78ea5bfdd6bff23f26e9c8c744bf752e62fbbf"
+  },
+  "circuits/graph.json": {
+    "bytes": 146986,
+    "sha256": "0a9971eef7a428a28ee3c4be48d9da27827d69fd3e87b64dd57a9fa63768ee2c"
+  },
+  "circuits/manifest.json": {
+    "bytes": 22759,
+    "sha256": "f01f202ce3f51831cf5e2228e8a47e7e61cec2ff4887b04757cc8d90cec35bbd"
+  },
+  "digital/data/PD_1.gz": {
+    "bytes": 4505647,
+    "sha256": "4fa176707e3de0155a188e90bf484033e0dbb72ec6bfdc0845d3276ef537ba31"
+  },
+  "digital/data/T1.gz": {
+    "bytes": 31417303,
+    "sha256": "face7a89ade93fa9c51c90a45362f604e68441c7d8d2870066cdfcaccf138437"
+  },
+  "digital/data/T1_1.gz": {
+    "bytes": 5135800,
+    "sha256": "cc5b687a78d2cc244f4a836011239651d9725ff1d67ecab31d318456577c9b5d"
+  },
+  "digital/data/T2_1.gz": {
+    "bytes": 5092771,
+    "sha256": "d1c533e5d27ec728827771bc292b36c80d5af57a6beab427b53e8228ca87ac93"
+  },
+  "digital/data/atlas.json": {
+    "bytes": 738788,
+    "sha256": "189872561747f5c932e3876abf53cac0f6bf6a18ea7b116b100e58db094e142d"
+  },
+  "digital/data/ccf.gz": {
+    "bytes": 863867,
+    "sha256": "5622a8069a6856fef98077834647d1bb9fe1bf51c40fa0fd70dbd1346704323c"
+  },
+  "digital/data/ccf_image.gz": {
+    "bytes": 4344512,
+    "sha256": "5a732e45769a4d271b0763e599303450b26c910360fee502a97259603968d784"
+  },
+  "digital/data/ccf_native.gz": {
+    "bytes": 4290179,
+    "sha256": "d40f60d32ced19df2c55e1a1bd6dc015db6ec434887fb90325fd4fe8a67e991f"
+  },
+  "digital/data/hist.gz": {
+    "bytes": 1704775,
+    "sha256": "acd8d62eb8cc56beb700170dbe85405f196c3885cb87e177da3b2c1c703ec2b5"
+  },
+  "digital/data/labels.gz": {
+    "bytes": 1744993,
+    "sha256": "7b66aa2b24a85a7657250e7a16dfd98f4103f65c224fe07d1f35001eae8958bb"
+  },
+  "digital/data/labels_1.gz": {
+    "bytes": 320809,
+    "sha256": "cba7ad2eb5b801d81686d2fbd636829751c9288f12043861e82c117904cbdd37"
+  },
+  "listening/index.html": {
+    "bytes": 5636104,
+    "sha256": "98fd0887c9016132f8591266ec3a3a2bee8e901d3209595626d1dd5b15880c12"
+  },
+  "listening/manifest.json": {
+    "bytes": 15205,
+    "sha256": "627d513801424f626da017aefd45078e7010333d49617c90aa5011f0b08d548b"
+  },
+  "listening/sources.json": {
+    "bytes": 3096,
+    "sha256": "da0bc474e5671252726ba61a3ad749565b92ed0ad9e9fb66fc6ed587c8a9aadb"
+  },
+  "micro/inputs/1874244336_05335.npz": {
+    "bytes": 123931,
+    "sha256": "b0dc9c17ee75e8e816fa6b3a3bdf261bfb76b4fb61d7c808c9f6be58614f5af6"
+  },
+  "micro/inputs/1930502394_02960.npz": {
+    "bytes": 146253,
+    "sha256": "373890b20dc253c13fc77b258abd0f98e0a201f412964dd8190a962ce8b4b190"
+  },
+  "micro/inputs/4711567524_01121.npz": {
+    "bytes": 135630,
+    "sha256": "52b752aae10394cc5c59a042e6eec9777c86180f97676c19bd196ccf32989ef7"
+  },
+  "micro/inputs/620880207_05515.npz": {
+    "bytes": 131987,
+    "sha256": "7c86a5fdbabffc2d7232fa7080b84b26f3afafd01ca51be7f32a9bd14722d384"
+  },
+  "micro/inputs/h01-inputs-6644185383.0601.json": {
+    "bytes": 520020,
+    "sha256": "f52e077cdf9b5cae3f9b2d1576e60795c4e4676b5839f712144ddcb747ae9c6b"
+  },
+  "micro/inputs/h01-inputs-6644185383.json": {
+    "bytes": 407210,
+    "sha256": "9013f0d6f7c885269f54af341e0cd42fd745a801cc254ae1c236fa21ee0866c2"
+  },
+  "micro/sources.json": {
+    "bytes": 11114,
+    "sha256": "01e2753624b346d9cc6c4a0c50144141d0f114902b37b491c086d3bfa7cb94b3"
+  },
+  "molecular/coordinates.json": {
+    "bytes": 767020,
+    "sha256": "bd67535738c53c913ca187bb6cc776c05bbd3671711b6c7bb57dbccf4f9c0bad"
+  },
+  "molecular/inputs/6HUP.pdb.gz": {
+    "bytes": 292199,
+    "sha256": "28379540228b21e5f63d9a1d88d71c577ea3f28dd1fb23c3daa59b93ebf79dd1"
+  },
+  "molecular/manifest.json": {
+    "bytes": 2851,
+    "sha256": "b89139599e69b9f9896c8c1a253500329b4a133a800f36d75ce997bea0e76e83"
+  },
+  "molecular/sources.json": {
+    "bytes": 874,
+    "sha256": "abe557c21fe6aae5c6bde3d29d0ca0ed768c681b01717066c238f314b94a278e"
+  },
+  "origins/data/examples.tsv": {
+    "bytes": 1783,
+    "sha256": "2d4d30b901e0b6e85d703a7232a352709a783743f9a7d7e96097910dbc6b7f6b"
+  },
+  "origins/data/gene_coordinates_homo_sapiens.csv.gz": {
+    "bytes": 1390090,
+    "sha256": "4aa0b6d03672ab49f1b772586e1ac389b199650dcbe3bfc4df1c0dab02688cf1"
+  },
+  "origins/data/go.tsv": {
+    "bytes": 1844,
+    "sha256": "44dd94ba7f953aba5dd8e144d71e4787e51c721b2f4e39934494701f8970606f"
+  },
+  "origins/learning.py": {
+    "bytes": 10859,
+    "sha256": "d93babadf32b46d01c2d8475f13b300e0c5fb3dfdeaac10480bc5e7d05574961"
+  },
+  "origins/sources.json": {
+    "bytes": 7006,
+    "sha256": "f17813dd066be619fee11d470dc8237534b0b54bb97a79b2c4ab8187ef0c4b84"
+  }
+}

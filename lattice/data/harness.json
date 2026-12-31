@@ -1,0 +1,510 @@
+{
+  "history": [
+    {
+      "at": "2026-12-29T10:27:25.882Z",
+      "stage": "review",
+      "action": "blocked",
+      "run": "r45-taper-review",
+      "sequence": 1,
+      "hash": "67dc2608e131c53402d875cca493eeb2d6260c45fa691b18980fee7a2bb8ebcb",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "title": "Taper comparison blocked",
+      "explanation": "Largest endpoint radius was used at both ends of a taper.",
+      "beforeWork": null,
+      "afterWork": null,
+      "weights": {
+        "bytes": 20,
+        "detail": 20,
+        "draws": 25,
+        "revision": 1,
+        "work": 35
+      },
+      "after": {
+        "block": 96,
+        "contained": false,
+        "flyTile": 1.5,
+        "leaf": 8,
+        "postTile": 14,
+        "somaTile": 95
+      }
+    },
+    {
+      "at": "2026-12-29T10:27:46.437Z",
+      "stage": "ingest",
+      "action": "apply",
+      "run": "r45-licensed-inventory",
+      "sequence": 2,
+      "hash": "8b4c53440df7d537612ec58c329706776cdda3a0da9aec5f29752129d0321f3d",
+      "previous": "67dc2608e131c53402d875cca493eeb2d6260c45fa691b18980fee7a2bb8ebcb",
+      "title": "Skip redundant bounds checks",
+      "explanation": "contained-true passed the original held-out controls.",
+      "beforeWork": [
+        38443,
+        39691
+      ],
+      "afterWork": [
+        36500,
+        38729
+      ],
+      "weights": {
+        "bytes": 20,
+        "detail": 20,
+        "draws": 25,
+        "revision": 1,
+        "work": 35
+      },
+      "after": {
+        "block": 96,
+        "contained": true,
+        "flyTile": 1.5,
+        "leaf": 8,
+        "postTile": 14,
+        "somaTile": 95
+      },
+      "proposals": [
+        [
+          "contained-true",
+          "apply",
+          null
+        ],
+        [
+          "leaf-16",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-32",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-4",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-64",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-16",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-24",
+          "defer",
+          "Below the one-point threshold"
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-29T10:28:26.311Z",
+      "stage": "structure",
+      "action": "apply",
+      "run": "r45-local-transforms",
+      "sequence": 3,
+      "hash": "0f8b6e026fb1d500d517c0249fac9e923375c2dcc7596902fddd6eca3de8c104",
+      "previous": "8b4c53440df7d537612ec58c329706776cdda3a0da9aec5f29752129d0321f3d",
+      "title": "Increase leaf capacity to 16",
+      "explanation": "leaf-16 passed the original held-out controls.",
+      "beforeWork": [
+        36500,
+        38729
+      ],
+      "afterWork": [
+        35432,
+        37715
+      ],
+      "weights": {
+        "bytes": 20,
+        "detail": 20,
+        "draws": 25,
+        "revision": 1,
+        "work": 35
+      },
+      "after": {
+        "block": 96,
+        "contained": true,
+        "flyTile": 1.5,
+        "leaf": 16,
+        "postTile": 14,
+        "somaTile": 95
+      },
+      "proposals": [
+        [
+          "leaf-16",
+          "apply",
+          null
+        ],
+        [
+          "leaf-32",
+          "defer",
+          "Another change scored higher"
+        ],
+        [
+          "flyTile-0.6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "contained-false",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-4",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-64",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-16",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-24",
+          "defer",
+          "Below the one-point threshold"
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-29T10:29:57.966Z",
+      "stage": "render",
+      "action": "defer",
+      "run": "r45-render-retention",
+      "sequence": 4,
+      "hash": "4216576aa27c2254eb170b3f1bd88e2f7d7caa0d816a082b957940d35ed39e95",
+      "previous": "0f8b6e026fb1d500d517c0249fac9e923375c2dcc7596902fddd6eca3de8c104",
+      "title": "Keep both changes",
+      "explanation": "13 candidates considered. No change was selected.",
+      "beforeWork": [
+        35432,
+        37715
+      ],
+      "afterWork": [
+        35432,
+        37715
+      ],
+      "weights": {
+        "bytes": 20,
+        "detail": 20,
+        "draws": 25,
+        "revision": 1,
+        "work": 35
+      },
+      "after": {
+        "block": 96,
+        "contained": true,
+        "flyTile": 1.5,
+        "leaf": 16,
+        "postTile": 14,
+        "somaTile": 95
+      },
+      "proposals": [
+        [
+          "leaf-32",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-8",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "contained-false",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-64",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-4",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-16",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-24",
+          "defer",
+          "Below the one-point threshold"
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-31T10:01:49.727Z",
+      "stage": "render",
+      "action": "defer",
+      "run": "anatomy-release-control-20261231",
+      "sequence": 5,
+      "hash": "daff1b3129766a8f4d5211a0e7246ebfa73545c763d2966ceca1e38e98babce9",
+      "previous": "4216576aa27c2254eb170b3f1bd88e2f7d7caa0d816a082b957940d35ed39e95",
+      "title": "Isolated comparison",
+      "explanation": "13 candidates considered. No change was selected.",
+      "beforeWork": [
+        35432,
+        37715
+      ],
+      "afterWork": [
+        35432,
+        37715
+      ],
+      "weights": {
+        "bytes": 20,
+        "detail": 20,
+        "draws": 25,
+        "revision": 1,
+        "work": 35
+      },
+      "after": {
+        "block": 96,
+        "contained": true,
+        "flyTile": 1.5,
+        "leaf": 16,
+        "postTile": 14,
+        "somaTile": 95
+      },
+      "proposals": [
+        [
+          "leaf-32",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "flyTile-0.9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-9",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-8",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "contained-false",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "postTile-6",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-64",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "leaf-4",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "somaTile-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-48",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-16",
+          "defer",
+          "Below the one-point threshold"
+        ],
+        [
+          "block-24",
+          "defer",
+          "Below the one-point threshold"
+        ]
+      ]
+    }
+  ],
+  "snapshot": {
+    "scout": {
+      "run": "52944578061",
+      "utc": "2026-12-31T10:03:22+00:00",
+      "revision": "601e4e10b13986bf22b664dec5ba1bc992cf03be",
+      "checked": 20,
+      "sources": [
+        {
+          "source": "OpenNeuroDatasets",
+          "checked": 14,
+          "errors": 0
+        },
+        {
+          "source": "nemarDatasets",
+          "checked": 6,
+          "errors": 0
+        }
+      ],
+      "errors": 0,
+      "changed": [
+        {
+          "key": "nemarDatasets/nm001161",
+          "sha256": "d97235dcdf91c0703a2e2e6d4dc68856ba2471ca2da94f42dbdc5748ad7418d5",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000513",
+          "sha256": "ab2a5fdfc73829a25e8c7079cd9e2c8026f450e074e4702fa4e7cb8f60e9a185",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000357",
+          "sha256": "128829c942159900685a931216e25937db0b652db0d7841e0ab0e58814d41486",
+          "status": "metadata changed"
+        }
+      ],
+      "trigger": "workflow_dispatch"
+    },
+    "observatory": {
+      "run": "52944588374",
+      "utc": "2026-12-31T10:03:46+00:00",
+      "revision": "601e4e10b13986bf22b664dec5ba1bc992cf03be",
+      "records": 21,
+      "errors": 0,
+      "physicsChecks": 9,
+      "routes": 4,
+      "tls": 4,
+      "redirect": 0
+    }
+  },
+  "validation": {
+    "compared": 4,
+    "head": "daff1b3129766a8f4d5211a0e7246ebfa73545c763d2966ceca1e38e98babce9",
+    "independentWorkloads": 3,
+    "sequence": 5,
+    "settings": {
+      "block": 96,
+      "contained": true,
+      "flyTile": 1.5,
+      "leaf": 16,
+      "postTile": 14,
+      "somaTile": 95
+    },
+    "weights": {
+      "bytes": 20,
+      "detail": 20,
+      "draws": 25,
+      "revision": 1,
+      "work": 35
+    },
+    "utc": "2026-12-31T10:03:24+00:00",
+    "scope": "Independent replay of the three original workload families with a fifth render comparison in an isolated copy. Work counts are proxy costs at fixed detail. No timing guarantee or change to deployed settings.",
+    "referenceHead": "4216576aa27c2254eb170b3f1bd88e2f7d7caa0d816a082b957940d35ed39e95"
+  }
+}

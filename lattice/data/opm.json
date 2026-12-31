@@ -1,0 +1,316 @@
+{
+  "id": "opm-aec",
+  "species": "human",
+  "flag": "MODELED",
+  "n": 51,
+  "license": "MIT for reproduction code. Public derived tables used locally to replay the paper. No redistribution of individual rows.",
+  "ethics": "University of Nottingham 276-1802, written consent and publication permission reported by the authors.",
+  "citation": "Rier, Rhodes et al. (2024), eLife 94561, Figure 4. See correction 103993.",
+  "doi": "https://doi.org/10.7554/eLife.94561",
+  "notice": "https://doi.org/10.7554/eLife.103993",
+  "dataRef": "https://doi.org/10.5281/zenodo.11126593",
+  "repository": "https://github.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/tree/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f",
+  "frame": "AAL cortical source estimates, 78 parcels. Association statistic, no spatial transform.",
+  "versions": {
+    "mat-io": "1.0.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "h5py": "3.15.1"
+  },
+  "inputs": [
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/LICENSE",
+      "sha256": "b55458d67e3134e3d8db1a8980bc04d41d6bf5021c5aee54732b0bb5b25ba4c4",
+      "gitBlob": "5e0e6f53c7b49d5109769ae0843b7fd7ba1c4fa4",
+      "bytes": 1083
+    },
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/README.md",
+      "sha256": "aab76f03ba07cb526fb59025f99ed8a25cfe73d4e43e67979841b3204ba933d0",
+      "gitBlob": "8fa668fbcfd27838d70699a7ab9b8a1d5d15c438",
+      "bytes": 1914
+    },
+    {
+      "file": "PaperPlots.m",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/PaperPlots.m",
+      "sha256": "87464451e6a7a267aa390dbfeb7d18cc3f9de2e49ab9ba9afd6e031b5a803e89",
+      "gitBlob": "b1c236ad25bb4d28b3ccd86d999d1f2b1475e961",
+      "bytes": 81887
+    },
+    {
+      "file": "AEC_connectivity_func.m",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/AEC_connectivity_func.m",
+      "sha256": "58d991d131544be7178b039d6b0083e9e62807b7e09b1f979fc90fc9058b7ec1",
+      "gitBlob": "b85b6b314fe88f1db5a920f5bbe2ba2a45b61da8",
+      "bytes": 22869
+    },
+    {
+      "file": "RESULTS_PLOTS_compare_connectivity.m",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/RESULTS_PLOTS_compare_connectivity.m",
+      "sha256": "1323fad74f47683979aeb204b13d5ae67b13b3344994b8ca43ac5760c4cdab0a",
+      "gitBlob": "d6b894e4f5df50e771c7f950362aa1482bb060fb",
+      "bytes": 31047
+    },
+    {
+      "file": "HMM_RESULTS.mat",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/HMM_RESULTS.mat",
+      "sha256": "7ad5c8fe9cd47b63ba64f1b84d7913a241710131f463bab3346002e9618bfcff",
+      "gitBlob": "d0a5542d5b695221f584eda444f74ad348f57833",
+      "bytes": 843969
+    },
+    {
+      "file": "AEC_RESULTS.mat",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/AEC_RESULTS.mat",
+      "sha256": "db9e87102ac4dbbea245a736f9e938b251b99aa6cc5ad6c4dcd1a4acc3bf3010",
+      "gitBlob": "c061a9930b9b515b46d7bc8fd6776a896e28adb9",
+      "bytes": 2263914
+    },
+    {
+      "file": "HMM_RESULTS_badtrl.mat",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/HMM_RESULTS_badtrl.mat",
+      "sha256": "56a013a1aa1b95e92074fb7e039e5efcbabf2956414cf354c1450c1282fdaecb",
+      "gitBlob": "bfc00ba7ccb3f7ecb2c995f9a00540318301ec66",
+      "bytes": 840719
+    },
+    {
+      "file": "AEC_RESULTS_badtrl.mat",
+      "url": "https://raw.githubusercontent.com/LukasRier/RierRhodes_2024_Neurodevelopmental_OPMMEG/0eb3a56af3d0e3a44b0f65c364e999f69cd4563f/AEC_RESULTS_badtrl.mat",
+      "sha256": "349e70b6061d4447d09808b48cfa3f42acc711b01b0547681b42691b3d066ce1",
+      "gitBlob": "d1beb8dfc8e2c98059f01becbbfa3bb5583395a4",
+      "bytes": 2264106
+    }
+  ],
+  "qc": {
+    "kids": {
+      "maxStrengthError": 1.9326762412674725e-12,
+      "maxAsymmetry": 0.0,
+      "diagonal": "missing",
+      "n": 27,
+      "agrees": true
+    },
+    "adults": {
+      "maxStrengthError": 2.5011104298755527e-12,
+      "maxAsymmetry": 0.0,
+      "diagonal": "missing",
+      "n": 24,
+      "agrees": true
+    }
+  },
+  "matrixCheck": {
+    "r": 0.6643665755225119,
+    "method": "Python statistics.correlation on per-person arithmetic means of the 3,003 distinct upper triangle entries. Supplied sums excluded.",
+    "agrees": true
+  },
+  "main": {
+    "pooled": {
+      "n": 51,
+      "r": 0.664366575522512,
+      "rSquared": 0.4413829466715096,
+      "p": 1.0624655888439747e-07
+    },
+    "rCI95": [
+      0.5251163224424981,
+      0.7926240776947822
+    ],
+    "children": {
+      "n": 27,
+      "r": 0.016115100306600974,
+      "rSquared": 0.0002596964578918108,
+      "p": 0.9364128900031231
+    },
+    "adults": {
+      "n": 24,
+      "r": 0.057968807259388515,
+      "rSquared": 0.0033603826150761344,
+      "p": 0.7878883388070324
+    }
+  },
+  "seed": 143,
+  "resamples": 10000,
+  "panelA": {
+    "groups": [
+      {
+        "name": "Youngest third",
+        "n": 9,
+        "mean": 0.03441440816876787,
+        "sdEdges": 0.018348900940740407,
+        "quantiles": [
+          0.011706985166264726,
+          0.022553234387430517,
+          0.031358436210227075,
+          0.04201909539965185,
+          0.06871827677972157
+        ],
+        "sha256": "d5ad1722776b14859294b907982fbf493b0ef116c6aca64d9af158483f1886db"
+      },
+      {
+        "name": "Middle third",
+        "n": 9,
+        "mean": 0.044472416914841384,
+        "sdEdges": 0.015515329929823171,
+        "quantiles": [
+          0.02173749742763917,
+          0.03356947047105897,
+          0.04276864433018302,
+          0.053982085467437456,
+          0.07228464334699028
+        ],
+        "sha256": "30b0d89ecbd7fe298f075f12f914ed07b4042c737937864f30707f716f2cab35"
+      },
+      {
+        "name": "Oldest third",
+        "n": 9,
+        "mean": 0.0374106348653715,
+        "sdEdges": 0.017391858346073933,
+        "quantiles": [
+          0.01525615350316051,
+          0.02507347600276032,
+          0.03445503962397753,
+          0.04575544210693165,
+          0.07170310451655584
+        ],
+        "sha256": "885dddf1428e10fde137138f893ff2cdf78229bbead236aab0f1ca978dd8eac8"
+      },
+      {
+        "name": "Adults",
+        "n": 24,
+        "mean": 0.09428318673637712,
+        "sdEdges": 0.0247844459394102,
+        "quantiles": [
+          0.053127806654188314,
+          0.07843626910504874,
+          0.09316867485497404,
+          0.10865698163544318,
+          0.13797061286052872
+        ],
+        "sha256": "80a0a1215cbfa59d3369f6a3d022927acfa9b1c7c419b55390e30b8fda784c59"
+      }
+    ],
+    "uniquePairs": 3003,
+    "maxFirstTwoDifference": 0.08404166272098193,
+    "rmsFirstTwoDifference": 0.020625290246322488,
+    "exactlyEqual": false,
+    "tiesAcrossChildGroups": 0,
+    "encoding": "SHA-256 of strict upper triangle group mean, array-order float64 little endian. Descriptive edge spread, not a confidence interval."
+  },
+  "panelB": {
+    "reportedR2": 0.42,
+    "reportedP": 2.67e-07,
+    "agreesR2": false,
+    "agreesP": false
+  },
+  "method": "MEASURED OPM-MEG to MODELED cortical beta-band amplitude envelope correlations. Pearson r between age and the sum of off-diagonal AEC over 78 × 77 entries. Percentile interval resamples participants.",
+  "limits": "Cross-sectional sample. AEC does not establish axons, direction, cause or individual growth. Verifies the released result tables only. No raw MEG processing or image-file validation.",
+  "sensitivity": {
+    "result": {
+      "pooled": {
+        "n": 51,
+        "r": 0.670529717264024,
+        "rSquared": 0.449610101734172,
+        "p": 7.324039702533155e-08
+      },
+      "rCI95": [
+        0.531123081417975,
+        0.7982524764742811
+      ],
+      "children": {
+        "n": 27,
+        "r": 0.016115100306600974,
+        "rSquared": 0.0002596964578918108,
+        "p": 0.9364128900031231
+      },
+      "adults": {
+        "n": 24,
+        "r": 0.07408340963928678,
+        "rSquared": 0.0054883515837823695,
+        "p": 0.7308224806989033
+      }
+    },
+    "qc": {
+      "kids": {
+        "maxStrengthError": 1.9326762412674725e-12,
+        "maxAsymmetry": 0.0,
+        "diagonal": "missing",
+        "n": 27,
+        "agrees": true
+      },
+      "adults": {
+        "maxStrengthError": 4.092726157978177e-12,
+        "maxAsymmetry": 0.0,
+        "diagonal": "missing",
+        "n": 24,
+        "agrees": true
+      }
+    },
+    "panels": {
+      "groups": [
+        {
+          "name": "Youngest third",
+          "n": 9,
+          "mean": 0.03441440816876787,
+          "sdEdges": 0.018348900940740407,
+          "quantiles": [
+            0.011706985166264726,
+            0.022553234387430517,
+            0.031358436210227075,
+            0.04201909539965185,
+            0.06871827677972157
+          ],
+          "sha256": "d5ad1722776b14859294b907982fbf493b0ef116c6aca64d9af158483f1886db"
+        },
+        {
+          "name": "Middle third",
+          "n": 9,
+          "mean": 0.044472416914841384,
+          "sdEdges": 0.015515329929823171,
+          "quantiles": [
+            0.02173749742763917,
+            0.03356947047105897,
+            0.04276864433018302,
+            0.053982085467437456,
+            0.07228464334699028
+          ],
+          "sha256": "30b0d89ecbd7fe298f075f12f914ed07b4042c737937864f30707f716f2cab35"
+        },
+        {
+          "name": "Oldest third",
+          "n": 9,
+          "mean": 0.0374106348653715,
+          "sdEdges": 0.017391858346073933,
+          "quantiles": [
+            0.01525615350316051,
+            0.02507347600276032,
+            0.03445503962397753,
+            0.04575544210693165,
+            0.07170310451655584
+          ],
+          "sha256": "885dddf1428e10fde137138f893ff2cdf78229bbead236aab0f1ca978dd8eac8"
+        },
+        {
+          "name": "Adults",
+          "n": 24,
+          "mean": 0.09475805592374097,
+          "sdEdges": 0.024903903399255644,
+          "quantiles": [
+            0.05320454890694829,
+            0.07907600161973508,
+            0.09376112654226627,
+            0.10907517857581914,
+            0.13919784925430628
+          ],
+          "sha256": "f61f7dcdd9f76785aaa0e43ba4013aa2f8a242340efd0198f6560a05cdaeb160"
+        }
+      ],
+      "uniquePairs": 3003,
+      "maxFirstTwoDifference": 0.08404166272098193,
+      "rmsFirstTwoDifference": 0.020625290246322488,
+      "exactlyEqual": false,
+      "tiesAcrossChildGroups": 0,
+      "encoding": "SHA-256 of strict upper triangle group mean, array-order float64 little endian. Descriptive edge spread, not a confidence interval."
+    }
+  },
+  "utc": "2026-12-31T09:56:02+00:00"
+}

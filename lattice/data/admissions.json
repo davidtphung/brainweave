@@ -1,0 +1,225 @@
+[
+  {
+    "task": "Movie memory · depth recordings",
+    "institution": "Cedars-Sinai Medical Center and Caltech",
+    "frame": "Reported MNI152. The specific 2009c asymmetric template is inferred. Registration uncertainty is unknown.",
+    "attribution": "Keles U et al. (2024), Scientific Data 11, 214 and DANDI 000623 v0.240227.2023. NEMAR macroelectrode conversion.",
+    "flag": "MEASURED",
+    "n": 16,
+    "study": "ds004798",
+    "expectedRuns": 29,
+    "limit": "A label is not proof of a location. Contacts can recur across sessions. No registration, individual-level join or synchronization with the preoperative MRI.",
+    "sample": "16 represented in the depth-electrode subset. The study reports 20 participants overall and 11 with preoperative fMRI.",
+    "id": "nm000357",
+    "name": "Movie watching and recognition memory: depth-electrode macro iEEG from Keles et al. 2024 (DANDI 000623)",
+    "species": "human",
+    "license": "CC-BY-4.0",
+    "doi": "10.82901/nemar.nm000357",
+    "sha": "671ce4736d1465812ca2ddf4cbf163ea161986f5",
+    "version": "1.0.1",
+    "descriptionSha256": "128829c942159900685a931216e25937db0b652db0d7841e0ab0e58814d41486",
+    "readmeSha256": "cc51851b6a95a272cbfb47c83da79f5a546ef8e109c188fdafda03929bbd59fa",
+    "origin": "https://github.com/nemarDatasets/nm000357/tree/671ce4736d1465812ca2ddf4cbf163ea161986f5",
+    "url": "https://doi.org/10.82901/nemar.nm000357",
+    "readme": "https://github.com/nemarDatasets/nm000357/blob/671ce4736d1465812ca2ddf4cbf163ea161986f5/README.md",
+    "description": "https://github.com/nemarDatasets/nm000357/blob/671ce4736d1465812ca2ddf4cbf163ea161986f5/dataset_description.json",
+    "ethics": "California Institute of Technology Institutional Review Board, IRB 16-0692F Cedars-Sinai Medical Center Institutional Review Board, IRB 13369",
+    "citationLinks": [
+      "https://doi.org/10.1038/s41597-024-03029-1",
+      "https://dandiarchive.org/dandiset/000623/0.240227.2023",
+      "https://github.com/rutishauserlab/bmovie-release-NWB-BIDS",
+      "https://openneuro.org/datasets/ds004798"
+    ],
+    "upstream": {
+      "URL": "https://dandiarchive.org/dandiset/000623/0.240227.2023",
+      "DOI": "10.48324/dandi.000623/0.240227.2023",
+      "Version": "0.240227.2023"
+    },
+    "scope": "Selected de-identified BIDS metadata only. Waveforms, responses, subject listings and coordinate values are excluded from the export.",
+    "utc": "2026-12-31T10:16:14+00:00",
+    "metadataFiles": 118,
+    "manifestSha256": "9d692beaa2161383b0f95ed76b92c940a6574257be16213d77a0abe4813fe342",
+    "counts": {
+      "README.md": 1,
+      "dataset_description.json": 1,
+      "coordsystem.json": 29,
+      "electrodes.tsv": 29,
+      "channels.tsv": 29,
+      "ieeg.json": 29
+    },
+    "rateHz": 1000.0,
+    "runs": 29,
+    "channelRows": 2754,
+    "channelTypes": {
+      "SEEG": 2754
+    },
+    "electrodeRows": 2754,
+    "locatedRows": 2116,
+    "unitLabels": {
+      "µV": 2754
+    },
+    "coordinateHeaders": {
+      "MNI152NLin2009cAsym": 29
+    },
+    "run": "52944578061",
+    "change": {
+      "fromSHA256": "8c51294f9b214a9e48e218350e14383478cee918493619876d4913fdd84cedf6",
+      "fromRevision": "0e089267c01d4d6a3dcc79e3deaccc14a996592a",
+      "fromVersion": "1.0.0",
+      "toVersion": "1.0.1",
+      "changedDescriptorFields": [
+        "Version"
+      ],
+      "treeDifferences": {
+        "coordsystem.json": 29,
+        "events.json": 3,
+        "repository": 7
+      },
+      "interpretation": "The descriptor version changed. Coordinate annotations changed in 29 files. Electrode-table Git objects are unchanged. No evidence of new coordinate measurements."
+    },
+    "relatedPaper": "https://doi.org/10.1038/s41597-024-03029-1",
+    "relatedMRI": "https://openneuro.org/datasets/ds004798",
+    "regionRows": {
+      "LSPE": 264,
+      "Left ACC": 216,
+      "Left amygdala": 216,
+      "Left hippocampus": 216,
+      "Left preSMA": 216,
+      "Left vmPFC": 216,
+      "RSPE": 250,
+      "Right ACC": 232,
+      "Right amygdala": 232,
+      "Right hippocampus": 232,
+      "Right preSMA": 232,
+      "Right vmPFC": 232
+    }
+  },
+  {
+    "task": "Simultaneous depth and scalp EEG",
+    "institution": "Université de Lorraine and CHRU Nancy",
+    "frame": "No contact positions released. Bipolar channels are not individual contacts.",
+    "attribution": "Koessler L, Ternisien E, Cecchin T, Colnat-Coulbois S and Maillard L. Mendeley Data 8wz3wvm9y5. NEMAR EEG/SEEG conversion.",
+    "flag": "MEASURED",
+    "n": 7,
+    "expectedRuns": 9,
+    "limit": "Selected, centered spike epochs only. No unselected time periods for estimating false positives and no released contact coordinates.",
+    "sample": "Seven participants across nine published EEG and SEEG network runs.",
+    "id": "nm000513",
+    "name": "Koessler-2015-catching-10.1007/s10548-014-0417-z",
+    "species": "human",
+    "license": "CC-BY-4.0",
+    "doi": "10.82901/nemar.nm000513",
+    "sha": "849cd78f5cbb2ce620a83df44c6c04a427c4f709",
+    "version": "1.0.3",
+    "descriptionSha256": "ab2a5fdfc73829a25e8c7079cd9e2c8026f450e074e4702fa4e7cb8f60e9a185",
+    "readmeSha256": "6d59ffed4aa8877fc5e011fc6d79b93965cbc2da3eed931b452df660ca19730f",
+    "origin": "https://github.com/nemarDatasets/nm000513/tree/849cd78f5cbb2ce620a83df44c6c04a427c4f709",
+    "url": "https://doi.org/10.82901/nemar.nm000513",
+    "readme": "https://github.com/nemarDatasets/nm000513/blob/849cd78f5cbb2ce620a83df44c6c04a427c4f709/README.md",
+    "description": "https://github.com/nemarDatasets/nm000513/blob/849cd78f5cbb2ce620a83df44c6c04a427c4f709/dataset_description.json",
+    "ethics": "Local ethics committee, CHRU Nancy (release description)",
+    "citationLinks": [
+      "https://doi.org/10.17632/8wz3wvm9y5",
+      "https://doi.org/10.1007/s10548-014-0417-z",
+      "https://doi.org/10.21203/rs.3.rs-2201044/v1"
+    ],
+    "upstream": {
+      "URL": "https://data.mendeley.com/datasets/8wz3wvm9y5",
+      "DOI": "10.17632/8wz3wvm9y5",
+      "Version": "as downloaded 2026-10-11"
+    },
+    "scope": "Selected de-identified BIDS metadata only. Waveforms, responses, subject listings and coordinate values are excluded from the export.",
+    "utc": "2026-12-31T10:16:20+00:00",
+    "metadataFiles": 43,
+    "manifestSha256": "2e91c0ad6336f6aab24cfbcbf5fc0db9a277d9d0e40e0c842382ccdfbeda391f",
+    "counts": {
+      "README.md": 1,
+      "dataset_description.json": 1,
+      "coordsystem.json": 7,
+      "electrodes.tsv": 7,
+      "channels.tsv": 9,
+      "events.tsv": 9,
+      "ieeg.json": 9
+    },
+    "rateHz": 512.0,
+    "runs": 9,
+    "channelRows": 865,
+    "channelTypes": {
+      "SEEG": 739,
+      "EEG": 126
+    },
+    "electrodeRows": 648,
+    "locatedRows": 0,
+    "unitLabels": {
+      "µV": 865
+    },
+    "coordinateHeaders": {
+      "Other": 7
+    },
+    "run": "52944578061",
+    "eventCount": 1945,
+    "reportedCount": 1949,
+    "centerSeconds": 0.5,
+    "issue": "The release notes cite 1,949 events in the original description. The nine event tables contain 1,945 one-second epochs centered at 0.5 s."
+  },
+  {
+    "task": "Auditory responses · cortical estimates",
+    "institution": "Cincinnati Children’s Hospital Medical Center",
+    "frame": "68 regional source estimates per recording. Physical amplitude units unresolved.",
+    "attribution": "Pedapati et al. (2024), PLOS ONE, doi:10.1371/journal.pone.0306157 and Zenodo 14967041. NEMAR derivative.",
+    "flag": "MODELED",
+    "n": 75,
+    "expectedRuns": 75,
+    "limit": "MISC channels represent modeled cortical sources. Do not interpret nominal file units as scalp microvolts or compare magnitudes with raw EEG.",
+    "sample": "75 source-localized recordings, one per participant.",
+    "id": "nm001161",
+    "name": "Frontal Cortex Hyperactivation and Gamma Desynchrony in Fragile X Syndrome: Correlates of Auditory Hypersensitivity",
+    "species": "human",
+    "license": "CC-BY-4.0",
+    "doi": "10.82901/nemar.nm001161",
+    "sha": "ab7e07c56fb69380386726223430282d561b05ba",
+    "version": "1.0.7",
+    "descriptionSha256": "d97235dcdf91c0703a2e2e6d4dc68856ba2471ca2da94f42dbdc5748ad7418d5",
+    "readmeSha256": "bf729ee9fc097617a427afb59f8611bed7f551021f40088c2e8163b1ccf7bf5c",
+    "origin": "https://github.com/nemarDatasets/nm001161/tree/ab7e07c56fb69380386726223430282d561b05ba",
+    "url": "https://doi.org/10.82901/nemar.nm001161",
+    "readme": "https://github.com/nemarDatasets/nm001161/blob/ab7e07c56fb69380386726223430282d561b05ba/README.md",
+    "description": "https://github.com/nemarDatasets/nm001161/blob/ab7e07c56fb69380386726223430282d561b05ba/dataset_description.json",
+    "ethics": "All procedures were approved by the Cincinnati Children’s Hospital Institutional Board (IRB 2015–8425).",
+    "citationLinks": [
+      "https://doi.org/10.1371/journal.pone.0306157",
+      "https://doi.org/10.1101/2024.06.13.598957",
+      "https://doi.org/10.5281/zenodo.14967041",
+      "https://github.com/cincibrainlab/vhtp"
+    ],
+    "upstream": {
+      "DOI": "10.5281/zenodo.14967041",
+      "URL": "https://doi.org/10.5281/zenodo.14967041",
+      "Version": "v1"
+    },
+    "scope": "Selected de-identified BIDS metadata only. Waveforms, responses, subject listings and coordinate values are excluded from the export.",
+    "utc": "2026-12-31T10:16:21+00:00",
+    "metadataFiles": 152,
+    "manifestSha256": "2275b5074502df6e4a574d8405978b60d92ff3bfb8a8a2b555f25500984b4383",
+    "counts": {
+      "README.md": 1,
+      "dataset_description.json": 1,
+      "channels.tsv": 75,
+      "eeg.json": 75
+    },
+    "rateHz": 500.0,
+    "runs": 75,
+    "channelRows": 5100,
+    "channelTypes": {
+      "MISC": 5100
+    },
+    "electrodeRows": 0,
+    "locatedRows": 0,
+    "unitLabels": {
+      "n/a": 5100
+    },
+    "coordinateHeaders": {},
+    "run": "52944578061",
+    "channelsEach": 68
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "file": "atlas.bin",
+  "bytes": 1541399,
+  "sha256": "62078afe3c18a8aa61a70d380833d01099a300f55c4f7fc131fa52695b89bbc8",
+  "decodedBytes": 14916624,
+  "decodedSHA256": "927eead0acc1662b3c7d056a317bb932ae3d9563d12a5eb29fb60f0b7e914449",
+  "utc": "2026-12-31T09:54:49+00:00",
+  "summary": {
+    "nodes": 35407,
+    "links": 50703,
+    "holdings": 52,
+    "sources": 18,
+    "gaps": 22,
+    "kinds": {
+      "structure": 1,
+      "chain": 5,
+      "residue": 1687,
+      "atom": 13784,
+      "region": 812,
+      "post_endpoint": 10928,
+      "segment": 2,
+      "fly_body": 79,
+      "fly_partner": 6244,
+      "fly_path": 769,
+      "gene": 15,
+      "process_annotation": 12,
+      "grid": 10,
+      "mask_crop": 4,
+      "stage": 8,
+      "term": 1047
+    },
+    "predicates": {
+      "labels_volume": 812,
+      "source_term": 812,
+      "ontology_parent": 1045,
+      "shares_voxel_face": 5942,
+      "annotated_process": 12,
+      "next_topic": 7,
+      "topic_link": 12,
+      "predicted_post": 10928,
+      "model_component": 15476,
+      "reference_symbol": 5,
+      "pre_body": 6244,
+      "post_body": 6244,
+      "partner_annotations": 857,
+      "path_member": 2307
+    },
+    "unreviewedUberon": 426,
+    "unreviewedHRA": 122
+  },
+  "version": "1.0.0",
+  "sourceSHA256": "dbc8a6c8ada54950fac171351d1e2049a606f11d6cc8f9be298e5a8e6b9728b1",
+  "hraSHA256": "fbceb2fffcb6995ee1dbfdda0c906f56c2a5c3c9b48651731dad7d6934aef1c3",
+  "omitted": [
+    "hs.electrodes",
+    "hs.pair",
+    "hs.session"
+  ],
+  "credits": {
+    "NOTICE.md": {
+      "path": "graph/NOTICE.md",
+      "sha256": "1073577f864080f8662913c1dff084ba6e5fca128e7d62a53461f852a2e1f90b"
+    },
+    "sources.json": {
+      "path": "graph/sources.json",
+      "sha256": "6c2b1767ee5bd4f8664c47561b42a94e18dd10b1c446ce45b822225b6344ca09"
+    },
+    "inputs.json": {
+      "path": "graph/inputs.json",
+      "sha256": "7db83e55152bcd39e4f829c0ced5fdaf20ca27ba25d5e37beb1efa2712644316"
+    },
+    "contract.json": {
+      "path": "graph/contract.json",
+      "sha256": "bb1f4a0091113a6f80a164a29ff7d309f01b12065670c29406bdab730376f17c"
+    },
+    "LICENSE-BigBrainSym.txt": {
+      "path": "digital/data/LICENSE-BigBrainSym.txt",
+      "sha256": "2ce1913364397aa9250dbd78ecd86a44bc5074c0b5cb5355538b75382b738511"
+    },
+    "LICENSE-MNI.txt": {
+      "path": "digital/data/LICENSE-MNI.txt",
+      "sha256": "5915d16f84d99c3cedc8290b09da72f6f92e5dde1ba1c9859ee186aa952b66a4"
+    },
+    "LICENSE-CellLocator.txt": {
+      "path": "digital/data/LICENSE-CellLocator.txt",
+      "sha256": "6ac917a563f9c9102253a99b300045e03eb08b4b63e14b4de9868cb910b5ef5c"
+    },
+    "LICENSE-Uberon.txt": {
+      "path": "digital/data/LICENSE-Uberon.txt",
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    },
+    "LICENSE-CZI.txt": {
+      "path": "origins/data/LICENSE-CZI",
+      "sha256": "b6971377d06ffc8b1a4ba615b49a851488de45c26418d202bbc19b54b887d0f1"
+    },
+    "LICENSE-open2c.txt": {
+      "path": "origins/data/LICENSE-open2c",
+      "sha256": "9f2b33d0b9a671ddbe92a50e118b6202c945cab5539bbd6606e9284afc07ea8f"
+    },
+    "LICENSE-Listening.txt": {
+      "path": "listening/LICENSE",
+      "sha256": "a2f4a42c3515716226c2f42e6350803855adfaf87a651c191bfca611ae0e4316"
+    }
+  },
+  "scope": "Holdings describe the reference graph. Recording and contact records are excluded here. An undirected boundary only marks touching voxel labels. HRA and Uberon leads are unresolved name candidates outside the graph. No anatomical or cross-species registration is implied."
+}

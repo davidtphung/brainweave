@@ -1,0 +1,164 @@
+[
+  {
+    "id": "c3.20210601",
+    "url": "https://raw.githubusercontent.com/shoo99/which-h01/600cf2303faa37dede356845d85d6c8290f754fb/data/h01-inputs-6644185383.0601.json",
+    "revision": "20210601 · 600cf2303faa37dede356845d85d6c8290f754fb",
+    "license": "CC BY 4.0",
+    "sha256": "f52e077cdf9b5cae3f9b2d1576e60795c4e4676b5839f712144ddcb747ae9c6b",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. Byeongsoo Kang (SYSOFT). Which H01 is it? Code, saved outputs and supplementary data. v1.0.0 (2026). https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/c3/snapshots/1"
+  },
+  {
+    "id": "c3.20210729",
+    "url": "https://raw.githubusercontent.com/shoo99/which-h01/600cf2303faa37dede356845d85d6c8290f754fb/data/h01-inputs-6644185383.json",
+    "revision": "20210729 · 600cf2303faa37dede356845d85d6c8290f754fb",
+    "license": "CC BY 4.0",
+    "sha256": "9013f0d6f7c885269f54af341e0cd42fd745a801cc254ae1c236fa21ee0866c2",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. Byeongsoo Kang (SYSOFT). Which H01 is it? Code, saved outputs and supplementary data. v1.0.0 (2026). https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/c3/snapshots/0"
+  },
+  {
+    "id": "cell",
+    "url": "https://github.com/BICCN/cell-locator/releases/download/0.3.0-2022-07-25/CellLocator-0.3.0-2022-07-25-win-amd64.exe",
+    "revision": "0.3.0-2022-07-25",
+    "license": "BSD-3-Clause Cell Locator distribution with separate McGill MNI terms",
+    "sha256": "18a1df16db3b2c22aa00f1f06a67954940b88d526af0b27cd9402839f79788ce",
+    "credit": "© 2018 Allen Institute. Modified components of Cell Locator. MNI MRI © Louis Collins, McGill University.",
+    "pointer": "digital/data/atlas.json#/sources/cell"
+  },
+  {
+    "id": "fly.bodies",
+    "url": "https://raw.githubusercontent.com/janelia-flyem/SevenMedullaColumnConnectome/439778c13728a1314956d65579b33b73a9268bf4/neuronsinfo.json",
+    "revision": "439778c13728a1314956d65579b33b73a9268bf4",
+    "license": "ODC-By 1.0",
+    "sha256": "dcbf90cea45bc817b3885ad2073029ece3dcc3ee263b0ebebd332e67447d1faa",
+    "credit": "Contains information from Seven Medulla Column Connectome by Janelia FlyEM, Howard Hughes Medical Institute, made available under the Open Data Commons Attribution License (ODC-By). https://opendatacommons.org/licenses/by/1-0/ https://doi.org/10.1073/pnas.1509820112",
+    "pointer": "circuits/manifest.json#/files"
+  },
+  {
+    "id": "fly.synapses",
+    "url": "https://raw.githubusercontent.com/janelia-flyem/SevenMedullaColumnConnectome/439778c13728a1314956d65579b33b73a9268bf4/synapses.json",
+    "revision": "439778c13728a1314956d65579b33b73a9268bf4",
+    "license": "ODC-By 1.0",
+    "sha256": "2c0f799a211e4d50f7f6bd174ced734f8621da910e4e713ada7685e5443e289e",
+    "credit": "Contains information from Seven Medulla Column Connectome by Janelia FlyEM, Howard Hughes Medical Institute, made available under the Open Data Commons Attribution License (ODC-By). https://opendatacommons.org/licenses/by/1-0/ https://doi.org/10.1073/pnas.1509820112",
+    "pointer": "circuits/manifest.json#/files"
+  },
+  {
+    "id": "gencode",
+    "url": "https://raw.githubusercontent.com/chanzuckerberg/single-cell-curation/c843f93e8c93b36ae22374cbf950524ad0031c99/cellxgene_schema_cli/cellxgene_schema/gencode_files/gene_coordinates_homo_sapiens.csv.gz",
+    "revision": "GENCODE 48 · GRCh38",
+    "license": "CZI CELLxGENE MIT notice",
+    "sha256": "4aa0b6d03672ab49f1b772586e1ac389b199650dcbe3bfc4df1c0dab02688cf1",
+    "credit": "GENCODE 48 through Chan Zuckerberg Initiative CELLxGENE. Intervals converted to inclusive coordinates.",
+    "pointer": "origins/sources.json#/gene_coordinates_homo_sapiens.csv.gz"
+  },
+  {
+    "id": "go",
+    "url": "https://raw.githubusercontent.com/ELELAB/DDR-candidates/5e2425d025fd3574872a577beeb1f8b22dbc47dc/go/goa_human.gaf",
+    "revision": "GO Central 2018-05-22 · GAF 2.1",
+    "license": "CC BY 4.0",
+    "sha256": "867a798a934a3b5225551772471f726161e962a3f78b060f68ff49c1bf681d99",
+    "credit": "Gene Ontology Consortium, historical human file via ELELAB, selected process annotations.",
+    "pointer": "origins/sources.json#/goa.gaf"
+  },
+  {
+    "id": "go-names",
+    "url": "https://raw.githubusercontent.com/geneontology/go-ontology/9d4a3804399d78c3f32e35e1753158f2453f2089/src/ontology/go-edit.obo",
+    "revision": "9d4a3804399d78c3f32e35e1753158f2453f2089",
+    "license": "CC BY 4.0",
+    "sha256": "6707995998c64b44faf995ce7130eb8dca4bdc292b5c61573370e500360b4579",
+    "credit": "Gene Ontology Consortium, term labels.",
+    "pointer": "origins/sources.json#/go-edit.obo"
+  },
+  {
+    "id": "hist",
+    "url": "https://raw.githubusercontent.com/ataha24/tpl-BigBrainSym/046011644b7ffe3f26bc385774b26bf5df5f0681/BigBrain_space-ICBM2009sym_T1w.nii.gz",
+    "revision": "046011644b7ffe3f26bc385774b26bf5df5f0681",
+    "license": "CC BY 4.0 for co-registration product only. Original BigBrain separate CC BY-NC-SA 4.0.",
+    "sha256": "86ea4dbbf62acbea98b7074b9fcdcedad37c61c18366b67fa8b1540e2e7b901d",
+    "credit": "BigBrain by K. Amunts et al., Science 2013. Registration by Y. Xiao et al., Scientific Data 2019. Via tpl-BigBrainSym.",
+    "pointer": "digital/data/atlas.json#/sources/hist"
+  },
+  {
+    "id": "mask:1874244336_05335",
+    "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/1874244336_05335.npz",
+    "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+    "license": "CC BY 4.0",
+    "sha256": "b0dc9c17ee75e8e816fa6b3a3bdf261bfb76b4fb61d7c808c9f6be58614f5af6",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included. https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/proofread104/crops/3"
+  },
+  {
+    "id": "mask:1930502394_02960",
+    "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/1930502394_02960.npz",
+    "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+    "license": "CC BY 4.0",
+    "sha256": "373890b20dc253c13fc77b258abd0f98e0a201f412964dd8190a962ce8b4b190",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included. https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/proofread104/crops/1"
+  },
+  {
+    "id": "mask:4711567524_01121",
+    "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/4711567524_01121.npz",
+    "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+    "license": "CC BY 4.0",
+    "sha256": "52b752aae10394cc5c59a042e6eec9777c86180f97676c19bd196ccf32989ef7",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included. https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/proofread104/crops/0"
+  },
+  {
+    "id": "mask:620880207_05515",
+    "url": "https://raw.githubusercontent.com/InquilineKea/spine-neck-tortuosity/e861486f08baed8663dcb1c02dab3a841cc199c2/h01_data/cutouts/620880207_05515.npz",
+    "revision": "e861486f08baed8663dcb1c02dab3a841cc199c2",
+    "license": "CC BY 4.0",
+    "sha256": "7c86a5fdbabffc2d7232fa7080b84b26f3afafd01ca51be7f32a9bd14722d384",
+    "credit": "Lichtman laboratory, Harvard University and Connectomics at Google. InquilineKea. Dendritic spine neck: when does tortuosity change a signal? H01 cutouts only. The upstream secondary extraction is AI-assisted and preliminary. No simulations or claims from its models are included. https://doi.org/10.1126/science.adk4858",
+    "pointer": "micro/sources.json#/proofread104/crops/2"
+  },
+  {
+    "id": "openstax",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-anatomy-physiology/b0058a743bdd2cc08196abaaa7d5469970c0d80c/collections/anatomy-and-physiology-2e.collection.xml",
+    "revision": "b0058a743bdd2cc08196abaaa7d5469970c0d80c",
+    "license": "CC BY 4.0",
+    "sha256": "5a564a7e28abffaabc2563be429b044fe71406782a8486ca360a450108ec81bf",
+    "credit": "OpenStax Anatomy and Physiology 2e, Rice University. Educational synthesis by NeuroAtlas.",
+    "pointer": "origins/sources.json#/txcontents.xml"
+  },
+  {
+    "id": "p01",
+    "url": "https://raw.githubusercontent.com/djordjeivanovic11/neuro120-project/2ca894bac9e928f1f78053aa137536ede02b976b/data/bellier_2023/hfa/P1_HFA_data.mat",
+    "revision": "2ca894bac9e928f1f78053aa137536ede02b976b",
+    "license": "CC-BY-4.0",
+    "sha256": "b979d195c20ee2c25862c6931120969e4b9a1a480918cfff66d9176782252392",
+    "credit": "Bellier et al. 2023 · https://doi.org/10.1371/journal.pbio.3002176 · https://doi.org/10.5281/zenodo.7876019",
+    "pointer": "listening/sources.json#/P1_HFA_data.mat"
+  },
+  {
+    "id": "p01.contacts",
+    "url": "https://raw.githubusercontent.com/nemarDatasets/nm000356/40c5b9c4c7f02c41f4ddaab2437773262f6d8a70/sub-P01/ieeg/sub-P01_space-Other_electrodes.tsv",
+    "revision": "40c5b9c4c7f02c41f4ddaab2437773262f6d8a70",
+    "license": "CC-BY-4.0",
+    "sha256": "11cfb69aae85adf1290fcfa10edd52b9b45cbd5e8407222f54863656fc5b2fc9",
+    "credit": "Bellier et al. 2023 · https://doi.org/10.1371/journal.pbio.3002176 · https://doi.org/10.5281/zenodo.7876019",
+    "pointer": "listening/sources.json#/sub-P01~1ieeg~1sub-P01_space-Other_electrodes.tsv"
+  },
+  {
+    "id": "pdb",
+    "url": "https://raw.githubusercontent.com/impressio/Benzodiazepines/58a72355f1c35aa379940947208df5f157a40189/assets/models/6HUP.pdb.gz",
+    "revision": "7, 2024-11-13",
+    "license": "CC0-1.0",
+    "sha256": "28379540228b21e5f63d9a1d88d71c577ea3f28dd1fb23c3daa59b93ebf79dd1",
+    "credit": "Worldwide Protein Data Bank · https://doi.org/10.2210/pdb6hup/pdb · https://doi.org/10.1038/s41586-018-0832-5",
+    "pointer": "molecular/sources.json#/mirror"
+  },
+  {
+    "id": "uberon",
+    "url": "https://raw.githubusercontent.com/obophenotype/uberon/ccb07bf73a994d451e0eea9ee6b08a3a9ad5ae03/src/ontology/uberon-edit.obo",
+    "revision": "ccb07bf73a994d451e0eea9ee6b08a3a9ad5ae03",
+    "license": "CC BY 3.0",
+    "sha256": "845e9171845094fe1fc3fa1ef1cc98ef51beb61c3c48ceecfce2981f9a23d9ae",
+    "credit": "Uberon contributors, selected cross-references and preferred names.",
+    "pointer": "digital/data/atlas.json#/sources/uberon"
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "id": "meg-sensitivity",
+  "version": 1,
+  "utc": "2026-12-31T08:48:43+00:00",
+  "scope": "Exploratory reanalysis, same phantom",
+  "input": "meg.json",
+  "drives": 32,
+  "participants": 0,
+  "seed": 143,
+  "bootstrapUnit": "drive",
+  "resamples": 10000,
+  "measure": "Median per-drive normalized L2 error, by sensor type across held-out sites and time",
+  "training": "68 magnetometers, same source point, fresh moments and nuisance coefficients at each sample",
+  "evoked": {
+    "samples": 101,
+    "mag": {
+      "medianNrmse": {
+        "uniform": 1.0359194708691997,
+        "primary": 0.9364280989388412,
+        "sphere": 0.970106480449235,
+        "primaryUniform": 0.941264056999287,
+        "sphereUniform": 0.7606157743520275,
+        "wrongSphereUniform": 0.8230269020474954
+      },
+      "uniformVsJoint": {
+        "medianReduction": 0.28486610410269747,
+        "better": 32,
+        "interval": [
+          0.2432749246124759,
+          0.33691042390336345
+        ]
+      },
+      "sphereVsJoint": {
+        "medianReduction": 0.18845842645718885,
+        "better": 32,
+        "interval": [
+          0.1632005548216796,
+          0.24792606296460712
+        ]
+      },
+      "primaryVsSphereWithBackground": {
+        "medianReduction": 0.12513025897648594,
+        "better": 29,
+        "interval": [
+          0.08330913586699179,
+          0.17764672527516367
+        ]
+      },
+      "shiftedVsCorrect": {
+        "medianReduction": 0.019781221847476715,
+        "better": 20,
+        "interval": [
+          -0.010670994008429191,
+          0.07142353890458591
+        ]
+      }
+    },
+    "grad": {
+      "medianNrmse": {
+        "uniform": 1.0,
+        "primary": 1.1193154464082462,
+        "sphere": 0.8908568229823074,
+        "primaryUniform": 1.0351763575926,
+        "sphereUniform": 0.6049464670112132,
+        "wrongSphereUniform": 0.6637356139336721
+      },
+      "uniformVsJoint": {
+        "medianReduction": 0.3950535329887867,
+        "better": 32,
+        "interval": [
+          0.34073696202973175,
+          0.4789374503906427
+        ]
+      },
+      "sphereVsJoint": {
+        "medianReduction": 0.254592001113346,
+        "better": 32,
+        "interval": [
+          0.22376019667126112,
+          0.3030818328558015
+        ]
+      },
+      "primaryVsSphereWithBackground": {
+        "medianReduction": 0.48271733115069504,
+        "better": 32,
+        "interval": [
+          0.36528392672706234,
+          0.5767479130969984
+        ]
+      },
+      "shiftedVsCorrect": {
+        "medianReduction": 0.03788592365365284,
+        "better": 22,
+        "interval": [
+          0.005072619241755394,
+          0.10678534701886777
+        ]
+      }
+    }
+  },
+  "pre": {
+    "samples": 50,
+    "mag": {
+      "medianNrmse": {
+        "uniform": 1.050421913589661,
+        "primary": 1.0011285010915485,
+        "sphere": 1.0134426476600709,
+        "primaryUniform": 1.0091519048978035,
+        "sphereUniform": 1.0210990402831253,
+        "wrongSphereUniform": 1.0141405967467105
+      },
+      "uniformVsJoint": {
+        "medianReduction": 0.020284368143041798,
+        "better": 21,
+        "interval": [
+          0.0009150139615301534,
+          0.04710338207510878
+        ]
+      },
+      "sphereVsJoint": {
+        "medianReduction": -0.01060631347079316,
+        "better": 12,
+        "interval": [
+          -0.018014842451787416,
+          0.0015395201100354416
+        ]
+      },
+      "primaryVsSphereWithBackground": {
+        "medianReduction": -0.022272910432843906,
+        "better": 11,
+        "interval": [
+          -0.03621234774456672,
+          -4.899952523018669e-05
+        ]
+      },
+      "shiftedVsCorrect": {
+        "medianReduction": -0.001494950500446679,
+        "better": 15,
+        "interval": [
+          -0.007633027979871088,
+          0.01427163987966823
+        ]
+      }
+    },
+    "grad": {
+      "medianNrmse": {
+        "uniform": 1.0,
+        "primary": 1.0088652939152658,
+        "sphere": 0.9963340109315265,
+        "primaryUniform": 1.0625812398802221,
+        "sphereUniform": 0.9951288423975098,
+        "wrongSphereUniform": 0.9944149987991735
+      },
+      "uniformVsJoint": {
+        "medianReduction": 0.004871157602490295,
+        "better": 22,
+        "interval": [
+          0.0007940513698779794,
+          0.01436361359261662
+        ]
+      },
+      "sphereVsJoint": {
+        "medianReduction": 0.0019760565495957616,
+        "better": 18,
+        "interval": [
+          -0.0004704719631828391,
+          0.006861867700999169
+        ]
+      },
+      "primaryVsSphereWithBackground": {
+        "medianReduction": 0.06891704200151522,
+        "better": 31,
+        "interval": [
+          0.039103064361676765,
+          0.10123086337568232
+        ]
+      },
+      "shiftedVsCorrect": {
+        "medianReduction": 0.0022069759067456785,
+        "better": 21,
+        "interval": [
+          -0.0003291413730437398,
+          0.004146330277897418
+        ]
+      }
+    }
+  }
+}

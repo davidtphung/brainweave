@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "utc": "2026-12-31T09:47:48+00:00",
+  "method": "Targeted reading of relevant results, methods and corrections. Match checks verify text presence. Interpretations are editorial. Each evidence flag describes the primary quantity cited.",
+  "records": [
+    {
+      "heading": "A change of direction during verbal memory",
+      "anatomy": [
+        "Hippocampus",
+        "Auditory cortex"
+      ],
+      "method": "Hippocampal LFP, scalp EEG beamforming, spectral Granger analysis",
+      "species": "human",
+      "n": 15,
+      "unit": "participants, four with additional ECoG",
+      "flag": "MODELED",
+      "result": "During letter encoding the mean net hippocampus-to-cortex contrast was −0.049. During maintenance it was +0.034. The sign describes a change in directed temporal predictability.",
+      "evidence": "Results 2.4–2.6, Figures 2–4",
+      "dataset": "ds004752",
+      "limit": "The group measure uses estimated cortical sources. Direct ECoG coverage varied. One participant had right parietal coverage with no significant effect there. This supports no claim of a direct tract or universal memory circuit.",
+      "action": "Preserve task phase and sensor origin on every association.",
+      "article": {
+        "id": "78677",
+        "url": "https://doi.org/10.7554/eLife.78677",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-78677-v1.xml",
+        "date": "2022-08-12",
+        "revision": 1,
+        "sha256": "3e61665a36b007e0c07138fe64cf5e8a4fc5b6db62258bd69e51ad81ec9a4336",
+        "license": "CC BY 4.0",
+        "author": "Dimakopoulos",
+        "sections": [
+          "s2-6",
+          "s2-2"
+        ],
+        "matches": 4
+      },
+      "notices": [],
+      "fullTitle": "Information flows from hippocampus to auditory cortex during replay of verbal working memory items"
+    },
+    {
+      "heading": "How timing changes a vessel map",
+      "anatomy": [
+        "Cortical microvasculature",
+        "Capillary"
+      ],
+      "method": "Two-photon microscopy, mask registration and segmentation",
+      "species": "mouse",
+      "n": 28,
+      "unit": "mice in the study, 107 fields in the segment analysis",
+      "flag": "PREDICTED",
+      "result": "After registering repeated images of each field and combining their masks, the authors found 412 ± 281 vessel segments per field, versus 241 ± 174 in a single time point.",
+      "evidence": "Results 3.1–3.2",
+      "limit": "These are extracted segments. A combined mask can bridge transient signal gaps, and segmentation can introduce branches. Counts do not measure the growth of new vessels. The study cannot supply human vessel paths.",
+      "action": "Store the time points, registration residual and segmentation version with any future microvascular reconstruction.",
+      "article": {
+        "id": "95525",
+        "url": "https://doi.org/10.7554/eLife.95525",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-95525-v1.xml",
+        "date": "2026-03-24",
+        "revision": 1,
+        "sha256": "adc4091815b8a86342b91e7f7bc16a75a875942c3f3decf81edd9357bf4cf363",
+        "license": "CC BY 4.0",
+        "author": "Rozak",
+        "sections": [
+          "s2-1-1",
+          "s3-2",
+          "s3-1"
+        ],
+        "matches": 5
+      },
+      "notices": [],
+      "fullTitle": "A deep learning pipeline for mapping in situ network-level neurovascular coupling in multi-photon fluorescence microscopy"
+    },
+    {
+      "heading": "Where a trace ends and a synapse begins",
+      "anatomy": [
+        "Barrel cortex",
+        "Axon",
+        "Bouton"
+      ],
+      "method": "Correlative light and electron microscopy",
+      "species": "mouse",
+      "n": 4,
+      "unit": "axon segments in the EM comparison, animal count unresolved for this subset",
+      "flag": "PREDICTED",
+      "result": "Light microscopy yielded 18 putative boutons. The EM comparison reported two false positives and zero missed en passant boutons after exclusion of a terminal bouton.",
+      "evidence": "Results 2.2, Figures 3–4 and Table 1",
+      "limit": "A small mouse comparison of boutons along an axon does not validate labeling cut ends of a human SWC trace as synapses. It does not establish postsynaptic partners.",
+      "action": "Keep traced ends, bouton candidates and verified contacts as different object types.",
+      "article": {
+        "id": "29315",
+        "url": "https://doi.org/10.7554/eLife.29315",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-29315-v2.xml",
+        "date": "2017-10-23",
+        "revision": 2,
+        "sha256": "3f6776057b8afe6ca83e1b26d5aec9acfa2ed9eea3267fa64bcbd351c8eab060",
+        "license": "CC BY 4.0",
+        "author": "Gala",
+        "sections": [
+          "s2-2"
+        ],
+        "matches": 3
+      },
+      "notices": [],
+      "fullTitle": "Computer assisted detection of axonal bouton structural plasticity in in vivo time-lapse images"
+    },
+    {
+      "heading": "Age and estimated magnetic connectivity",
+      "anatomy": [
+        "Somatosensory cortex",
+        "Cerebral cortex"
+      ],
+      "method": "OPM-MEG and amplitude envelope correlations",
+      "species": "human",
+      "n": 51,
+      "unit": "included participants, 53 recruited",
+      "flag": "MODELED",
+      "result": "The paper reports R² = 0.42 between age and mean beta-band connectivity in 78 cortical regions. A correction replaces one duplicated Figure 4A panel. The authors state that the reported statistics were unaffected.",
+      "evidence": "Results 2.2 and Figure 4, with correction 103993",
+      "experiment": "opm",
+      "limit": "Brainwave reproduced a positive pooled association from the released tables, with a different numerical result. The two age ranges are separated. Within-person change and direct axonal wiring are unknown.",
+      "action": "Report pooled and separate age-group results and retain both publication and replay values.",
+      "article": {
+        "id": "94561",
+        "url": "https://doi.org/10.7554/eLife.94561",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-94561-v2.xml",
+        "date": "2024-06-04",
+        "revision": 2,
+        "sha256": "93d7d566be3be31c6a53db517841a7f06f42f94abcfe9ee20c7a4893a9b643d2",
+        "license": "CC BY 4.0",
+        "author": "Rier",
+        "sections": [
+          "s2",
+          "s2-2"
+        ],
+        "matches": 3
+      },
+      "notices": [
+        {
+          "id": "103993",
+          "url": "https://doi.org/10.7554/eLife.103993",
+          "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-103993-v1.xml",
+          "date": "2024-10-03",
+          "revision": 1,
+          "sha256": "878c3cfeab8d224291eadd211799c009afe3ddb924a1d06dec71aa41189e4e5b",
+          "license": "CC BY 4.0",
+          "author": "Rier",
+          "sections": [
+            "body"
+          ],
+          "matches": 2
+        }
+      ],
+      "fullTitle": "Tracking the neurodevelopmental trajectory of beta band oscillations with optically pumped magnetometer-based magnetoencephalography"
+    },
+    {
+      "heading": "Why an amplitude convention matters",
+      "anatomy": [
+        "Cerebral cortex",
+        "Intracranial recordings"
+      ],
+      "method": "Human potential recordings and current-flow models",
+      "species": "human",
+      "n": 10,
+      "unit": "patients",
+      "flag": "MODELED",
+      "result": "The study compared intracranial potential measurements with model predictions. A formal correction identified a peak-to-peak versus zero-to-peak calibration error and doubled the originally reported measured voltage and field magnitudes.",
+      "evidence": "Results and Methods, with correction 35178",
+      "limit": "This correction is specific to the original calibration. Do not multiply already corrected values again. A model fitted to these measurements is distinct from the MEG phantom replay.",
+      "action": "Record physical units, reference, waveform convention and calibration version. Preserve both revisions.",
+      "article": {
+        "id": "18834",
+        "url": "https://doi.org/10.7554/eLife.18834",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-18834-v3.xml",
+        "date": "2017-02-07",
+        "revision": 3,
+        "sha256": "f6e99d5605a7ef3d485626c8f526c4a975365fdfdb34bdcbc825ac8fcfbee4ba",
+        "license": "CC BY 4.0",
+        "author": "Huang",
+        "sections": [
+          "abstract"
+        ],
+        "matches": 2
+      },
+      "notices": [
+        {
+          "id": "35178",
+          "url": "https://doi.org/10.7554/eLife.35178",
+          "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-35178-v1.xml",
+          "date": "2018-02-15",
+          "revision": 1,
+          "sha256": "fd1ccceafaa6fae52451f3a48c0afeed1b7fb9287be06391646cbd90c0d2fcf1",
+          "license": "CC BY 4.0",
+          "author": "Huang",
+          "sections": [
+            "body"
+          ],
+          "matches": 2
+        }
+      ],
+      "fullTitle": "Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation"
+    },
+    {
+      "heading": "The denominator changes what overlap means",
+      "anatomy": [
+        "Ventral occipitotemporal cortex",
+        "Face processing"
+      ],
+      "method": "Depth EEG during face-selective visual stimulation",
+      "species": "human",
+      "n": 121,
+      "unit": "people, 2,130 face-selective contacts in 118 people",
+      "flag": "MEASURED",
+      "result": "569 contacts met both frequency criteria. Among high-frequency positives, 91.9% were also low-frequency positives. Among low-frequency positives, 27.3% were also high-frequency positives.",
+      "evidence": "Results 2.1, Table 1 and Figure 2",
+      "limit": "The denominators are contacts, clustered within people. Contact coverage and response thresholds shape the comparison. Frequency preference alone cannot reveal identity or intent.",
+      "action": "Keep frequency band, significance rule, contact count and person count as separate fields.",
+      "article": {
+        "id": "76544",
+        "url": "https://doi.org/10.7554/eLife.76544",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-76544-v1.xml",
+        "date": "2022-09-08",
+        "revision": 1,
+        "sha256": "f8d8f314b41bf09ac0de777db947c04fc0f78b312fc34cba14d62ed00f7a7579",
+        "license": "CC BY 4.0",
+        "author": "Jacques",
+        "sections": [
+          "s2"
+        ],
+        "matches": 4
+      },
+      "notices": [],
+      "fullTitle": "Low and high frequency intracranial neural signals match in the human associative cortex"
+    },
+    {
+      "heading": "What an insular recording can support",
+      "anatomy": [
+        "Insula"
+      ],
+      "method": "Intracranial EEG and selected single-cell recordings during film ratings",
+      "species": "human",
+      "n": 7,
+      "unit": "patients in the intracranial sample",
+      "flag": "MEASURED",
+      "result": "Insula broadband activity in the 20–190 Hz range correlated with participants’ ratings of observed intensity. The response pattern varied across recording locations and video cues.",
+      "evidence": "Results, Figures 1 and 3–6",
+      "limit": "A rating in a controlled task is a behavioral label. It cannot establish another person’s subjective state. The single-unit and broadband observations are different measurements.",
+      "action": "Retain the stimulus, time window, observable rating and uncertainty with any task label.",
+      "article": {
+        "id": "75197",
+        "url": "https://doi.org/10.7554/eLife.75197",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-75197-v2.xml",
+        "date": "2022-11-03",
+        "revision": 2,
+        "sha256": "93a4421415b0bd5e9f25fefb7a6b31d75f4274e07f1d9efe26ca166ebeba7d9e",
+        "license": "CC BY 4.0",
+        "author": "Soyman",
+        "sections": [
+          "abstract",
+          "s2-6"
+        ],
+        "matches": 3
+      },
+      "notices": [],
+      "fullTitle": "Intracranial human recordings reveal association between neural activity and perceived intensity for the pain of others in the insula"
+    },
+    {
+      "heading": "How to test an EEG reconstruction claim",
+      "anatomy": [
+        "Occipital pole",
+        "Cerebellum"
+      ],
+      "method": "SPECTRE estimates compared with fMRI activation",
+      "species": "human",
+      "n": 2,
+      "unit": "participants in the Figure 6 comparison only",
+      "flag": "MODELED",
+      "result": "For two participants, regional correlations between activation maps ranged from 0.70 to 0.84 in the reported cerebellar and occipital comparisons.",
+      "evidence": "Results 3.3.2, Figure 6",
+      "limit": "fMRI is a hemodynamic comparison, not ground truth for every electrical source. This panel cannot establish a unique inverse solution, anatomical resolution, or cross-person accuracy.",
+      "action": "Evaluate on held-out participants against a matched baseline and retain the timing offset. No transfer to ds007216 has been demonstrated.",
+      "article": {
+        "id": "100123",
+        "url": "https://doi.org/10.7554/eLife.100123",
+        "source": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/89687cf9fe0a32e540102b8824698307dfa37bf3/articles/elife-100123-v1.xml",
+        "date": "2025-06-05",
+        "revision": 1,
+        "sha256": "6a209fd82875ac627b83a3551a50e3792a055946822f3d67f33178aea59f2ad3",
+        "license": "CC BY 4.0",
+        "author": "Frank",
+        "sections": [
+          "s3-3-2"
+        ],
+        "matches": 3
+      },
+      "notices": [],
+      "fullTitle": "Imaging of brain electric field networks with spatially resolved EEG"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com/davidtphung/brainweave/; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <script src="./secure.js"></script>
+    <title>Lattice · Brainwave</title>
+    <meta
+      name="description"
+      content="Explore human and animal brain structures, signal benchmarks, primary studies and missing evidence. Every connection retains its source."
+    />
+    <meta property="og:title" content="Brainwave · Evidence Lattice" />
+    <meta
+      property="og:image"
+      content="https://brainwave.davidtphung.com/brainwave-share.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="../brainwave-tab.svg" />
+    <link rel="stylesheet" href="./lattice.css" />
+  </head>
+  <body>
+    <a href="#content" class="skip" id="skip">Skip to data</a>
+    <header>
+      <a class="brand" href="../"
+        ><img src="../brainwave-tab.svg" alt="" />Brainwave<span
+          >Lattice</span
+        ></a
+      >
+      <nav aria-label="Lattice" id="pages">
+        <a href="#view=map">Map</a><a href="#view=gaps">Gaps</a
+        ><a href="#view=sources">Sources</a><a href="#view=studies">Studies</a
+        ><a href="#view=tests">Tests</a><a href="#view=harness">Harness</a>
+      </nav>
+      <a class="return" href="../anatomy/"
+        >Anatomy <span aria-hidden="true">→</span></a
+      >
+    </header>
+    <main tabindex="-1" id="content">
+      <div class="wait" role="status">Opening the evidence index…</div>
+    </main>
+    <aside id="toast" role="status" hidden></aside>
+    <footer>
+      <span
+        ><strong>NLT143 RESEARCH</strong> &nbsp;
+        <a href="https://x.com/davidtphung">@davidtphung</a></span
+      >
+      <span>Research and education only. No clinical guidance.</span>
+      <span
+        ><a href="../monitor/">Observatory</a
+        ><a href="../signal.html">Signal Lab</a
+        ><a href="./credits/NOTICE.md">Credits</a></span
+      >
+    </footer>
+    <noscript
+      >Enable JavaScript to browse locally or see the
+      <a href="./data/atlas.json">data receipts</a>.</noscript
+    >
+    <script type="module" src="./lattice.js"></script>
+  </body>
+</html>

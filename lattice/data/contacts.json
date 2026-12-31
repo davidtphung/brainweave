@@ -1,0 +1,274 @@
+[
+  {
+    "id": "ds004752",
+    "sha": "234fd4c04dea66ab9b0fd5ddbf4ec51f56b6ad02",
+    "url": "https://openneuro.org/datasets/ds004752",
+    "origin": "https://github.com/OpenNeuroDatasets/ds004752/tree/234fd4c04dea66ab9b0fd5ddbf4ec51f56b6ad02",
+    "description": "https://github.com/OpenNeuroDatasets/ds004752/blob/234fd4c04dea66ab9b0fd5ddbf4ec51f56b6ad02/dataset_description.json",
+    "readme": "https://github.com/OpenNeuroDatasets/ds004752/blob/234fd4c04dea66ab9b0fd5ddbf4ec51f56b6ad02/README",
+    "doi": "doi:10.18112/openneuro.ds004752.v1.0.1",
+    "license": "CC0",
+    "name": "Dataset of intracranial EEG, scalp EEG and beamforming sources from epilepsy patients performing a verbal working memory task",
+    "utc": "2026-12-31T08:58:00+00:00",
+    "bytes": 823721,
+    "metadataFiles": 411,
+    "manifestSha256": "7d8341945cfa585b0b98c59e6f1599a406df785d366ce759343446965ad80331",
+    "descriptionSha256": "c676a05397df5ae595a3166b697ff119b3abe2e9d5d8549ca55e06e83da2aed3",
+    "counts": {
+      "CHANGES": 1,
+      "README": 1,
+      "channels.tsv": 136,
+      "dataset_description.json": 1,
+      "eeg.json": 68,
+      "electrodes.json": 68,
+      "electrodes.tsv": 68,
+      "ieeg.json": 68
+    },
+    "revisionDate": "2023-09-20T10:40:50Z",
+    "species": "human",
+    "scope": "BIDS metadata. No signal or image files downloaded.",
+    "institution": "Schweizerische Epilepsie-Klinik",
+    "task": "Verbal working memory",
+    "ethics": "Institutional ethics PB 2016–02055. The authors report written informed consent.",
+    "reportedPeople": 15,
+    "reportedEvents": null,
+    "representedPeople": 15,
+    "sessions": 68,
+    "signalReferences": 68,
+    "scalpReferences": 68,
+    "channelTypes": {
+      "SEEG": 3584,
+      "ECOG": 308
+    },
+    "samplingHz": {
+      "2000": 38,
+      "4000": 20,
+      "4096": 10
+    },
+    "frame": "MNI coordinates named in electrode sidecar. Reference version and error unspecified.",
+    "method": "Single contact name",
+    "limits": "Contacts repeat across sessions. A name within a participant is a key, not a confirmed cell or independent observation. Clinical fields excluded.",
+    "link": "Source-provided anatomical text only. No functional response inferred.",
+    "channelRows": 3892,
+    "contactRows": 3892,
+    "rowsWithCoordinates": 3874,
+    "unmatchedChannelRows": 0,
+    "matchedChannelRows": 3892,
+    "cutoffPairs": 3892,
+    "reversedCutoffs": 3892,
+    "sidecarCountDisagreements": 3,
+    "rateDisagreements": 0,
+    "contactKeys": 860,
+    "consistentLocatedKeys": 857,
+    "coordinateConflicts": 0,
+    "labelConflicts": 0,
+    "assigned": 598,
+    "unlabeled": 262,
+    "regions": [
+      {
+        "code": "MTG",
+        "label": "Middle temporal gyrus",
+        "keys": 198
+      },
+      {
+        "code": "Hipp",
+        "label": "Hippocampus",
+        "keys": 97
+      },
+      {
+        "code": "ITG",
+        "label": "Inferior temporal gyrus",
+        "keys": 64
+      },
+      {
+        "code": "STG",
+        "label": "Superior temporal gyrus",
+        "keys": 58
+      },
+      {
+        "code": "FuG",
+        "label": "Fusiform gyrus",
+        "keys": 45
+      },
+      {
+        "code": "Amyg",
+        "label": "Amygdala",
+        "keys": 39
+      },
+      {
+        "code": "PhG",
+        "label": "Parahippocampal gyrus",
+        "keys": 31
+      },
+      {
+        "code": "IPL",
+        "label": "Inferior parietal lobule",
+        "keys": 29
+      },
+      {
+        "code": "pSTS",
+        "label": "Posterior superior temporal sulcus",
+        "keys": 12
+      },
+      {
+        "code": "LOcC",
+        "label": "Lateral occipital cortex",
+        "keys": 9
+      },
+      {
+        "code": "INS",
+        "label": "Insular gyrus",
+        "keys": 8
+      },
+      {
+        "code": "PoG",
+        "label": "Postcentral gyrus",
+        "keys": 4
+      },
+      {
+        "code": "PrG",
+        "label": "Precentral gyrus",
+        "keys": 2
+      },
+      {
+        "code": "BG",
+        "label": "Basal ganglia",
+        "keys": 1
+      },
+      {
+        "code": "OrG",
+        "label": "Orbital gyrus",
+        "keys": 1
+      }
+    ]
+  },
+  {
+    "id": "ds005169",
+    "sha": "ff529027bef934f384e7385f1b83d7190ef307d0",
+    "url": "https://openneuro.org/datasets/ds005169",
+    "origin": "https://github.com/OpenNeuroDatasets/ds005169/tree/ff529027bef934f384e7385f1b83d7190ef307d0",
+    "description": "https://github.com/OpenNeuroDatasets/ds005169/blob/ff529027bef934f384e7385f1b83d7190ef307d0/dataset_description.json",
+    "readme": "https://github.com/OpenNeuroDatasets/ds005169/blob/ff529027bef934f384e7385f1b83d7190ef307d0/README",
+    "doi": "doi:10.18112/openneuro.ds005169.v1.0.0",
+    "license": "CC0",
+    "name": "Dataset of intracranial EEG during cortical stimulation evoking visual effects",
+    "utc": "2026-12-31T08:58:00+00:00",
+    "bytes": 1742061,
+    "metadataFiles": 563,
+    "manifestSha256": "8d93c8d8225f69a099709371a649967a33408a98ef3c5ceede801770d6415672",
+    "descriptionSha256": "4480a25472c409cb879d3207e9daf7fffbdf164f6cbb446de86bf649b83f8d97",
+    "counts": {
+      "CHANGES": 1,
+      "README": 1,
+      "channels.tsv": 112,
+      "coordsystem.json": 112,
+      "dataset_description.json": 1,
+      "electrodes.json": 112,
+      "electrodes.tsv": 112,
+      "ieeg.json": 112
+    },
+    "revisionDate": "2024-05-22T10:58:35Z",
+    "species": "human",
+    "scope": "BIDS metadata. No signal or image files downloaded.",
+    "institution": "University Emergency Hospital Bucharest",
+    "task": "Visual responses",
+    "ethics": "The dataset lists Bucharest University CEC 45/11.06.2020.",
+    "reportedPeople": 22,
+    "reportedEvents": 115,
+    "representedPeople": 20,
+    "sessions": 112,
+    "signalReferences": 112,
+    "scalpReferences": 0,
+    "channelTypes": {
+      "SEEG": 11082
+    },
+    "samplingHz": {
+      "4096": 112
+    },
+    "frame": "ScanRAS millimetres in each person’s own T1 image. No template transform here.",
+    "method": "Bipolar channel endpoints within the same session",
+    "limits": "Contacts repeat across sessions. A name within a participant is a key, not a confirmed cell or independent observation. Clinical fields excluded.",
+    "link": "The README describes exclusions. No region labels were derived from native image coordinates.",
+    "channelRows": 11082,
+    "contactRows": 14797,
+    "rowsWithCoordinates": 11082,
+    "unmatchedChannelRows": 0,
+    "matchedChannelRows": 11082,
+    "cutoffPairs": 0,
+    "reversedCutoffs": 0,
+    "sidecarCountDisagreements": 0,
+    "rateDisagreements": 0,
+    "contactKeys": 2492,
+    "consistentLocatedKeys": 2492,
+    "coordinateConflicts": 0,
+    "labelConflicts": null,
+    "assigned": null,
+    "unlabeled": null,
+    "regions": []
+  },
+  {
+    "id": "ds006519",
+    "sha": "7f2a65fac46e24ba2fe7f4ff39dc0ebb2956a77d",
+    "url": "https://openneuro.org/datasets/ds006519",
+    "origin": "https://github.com/OpenNeuroDatasets/ds006519/tree/7f2a65fac46e24ba2fe7f4ff39dc0ebb2956a77d",
+    "description": "https://github.com/OpenNeuroDatasets/ds006519/blob/7f2a65fac46e24ba2fe7f4ff39dc0ebb2956a77d/dataset_description.json",
+    "readme": "https://github.com/OpenNeuroDatasets/ds006519/blob/7f2a65fac46e24ba2fe7f4ff39dc0ebb2956a77d/README",
+    "doi": "doi:10.18112/openneuro.ds006519.v1.0.0",
+    "license": "CC0",
+    "name": "Dataset of intracranial EEG during cortical stimulations evoking negative motor responses",
+    "utc": "2026-12-31T08:58:00+00:00",
+    "bytes": 380159,
+    "metadataFiles": 178,
+    "manifestSha256": "0ed4302e30916dad413b3d5d5309a9da43f11081c971a43c09a59a65d19deb9d",
+    "descriptionSha256": "90c2a9f76be51b2e8dcb759935017219b1c40f6343d80a38a0f238e2b2f26370",
+    "counts": {
+      "CHANGES": 1,
+      "README": 1,
+      "channels.tsv": 35,
+      "coordsystem.json": 35,
+      "dataset_description.json": 1,
+      "electrodes.json": 35,
+      "electrodes.tsv": 35,
+      "ieeg.json": 35
+    },
+    "revisionDate": "2025-07-31T09:16:09Z",
+    "species": "human",
+    "scope": "BIDS metadata. No signal or image files downloaded.",
+    "institution": "University Emergency Hospital Bucharest",
+    "task": "Negative motor responses",
+    "ethics": "The dataset lists Bucharest University CEC 45/11.06.2020.",
+    "reportedPeople": 23,
+    "reportedEvents": 41,
+    "representedPeople": 21,
+    "sessions": 35,
+    "signalReferences": 35,
+    "scalpReferences": 0,
+    "channelTypes": {
+      "SEEG": 1754
+    },
+    "samplingHz": {
+      "512": 4,
+      "4096": 31
+    },
+    "frame": "ScanRAS millimetres in each person’s own T1 image. No template transform here.",
+    "method": "Bipolar channel endpoints within the same session",
+    "limits": "Contacts repeat across sessions. A name within a participant is a key, not a confirmed cell or independent observation. Clinical fields excluded.",
+    "link": "The README describes exclusions. No region labels were derived from native image coordinates.",
+    "channelRows": 1754,
+    "contactRows": 3614,
+    "rowsWithCoordinates": 1747,
+    "unmatchedChannelRows": 7,
+    "matchedChannelRows": 1747,
+    "cutoffPairs": 0,
+    "reversedCutoffs": 0,
+    "sidecarCountDisagreements": 0,
+    "rateDisagreements": 0,
+    "contactKeys": 2235,
+    "consistentLocatedKeys": 2235,
+    "coordinateConflicts": 0,
+    "labelConflicts": null,
+    "assigned": null,
+    "unlabeled": null,
+    "regions": []
+  }
+]

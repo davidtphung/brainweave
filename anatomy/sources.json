@@ -1,0 +1,131 @@
+{
+  "repo": "musi27/live-anatomy-atlas",
+  "revision": "7a4eb8d1d3f7f0f056ba2a036fd5a1dc51598c2a",
+  "files": {
+    "CC-BY-SA-4.0.txt": {
+      "path": "LICENSES/CC-BY-SA-4.0.txt",
+      "bytes": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    "CREDITS.md": {
+      "path": "LICENSES/CREDITS.md",
+      "bytes": 17258,
+      "sha256": "bf9ad1b7d704e96cfdfe311ef534c079505830338c45ff0d548af2aa6c4a63d1"
+    },
+    "arteries.deep.glb": {
+      "path": "public/models/body-rest/arteries.deep.glb",
+      "bytes": 1089772,
+      "sha256": "196e2a41b987a332563084c6d8e9931b2f310f620283f00fc51cb57c3832985e"
+    },
+    "arteries.outer.glb": {
+      "path": "public/models/body-rest/arteries.outer.glb",
+      "bytes": 316828,
+      "sha256": "69d3c7f83cf8b654c653fc33dec0d1f643d65a113f415ae6b608e2c991a8a5e1"
+    },
+    "nerves.deep.glb": {
+      "path": "public/models/body-rest/nerves.deep.glb",
+      "bytes": 2213852,
+      "sha256": "73c99153a21cd734613273f184e4532a8fdf9d42ff6c01a29521e0666e083b4e"
+    },
+    "nerves.outer.glb": {
+      "path": "public/models/body-rest/nerves.outer.glb",
+      "bytes": 307776,
+      "sha256": "85026f98fee0d9bf2e7fda191f373b186ae551a72aba4cc600693d8dc68c238e"
+    },
+    "organs.deep.glb": {
+      "path": "public/models/body-rest/organs.deep.glb",
+      "bytes": 849552,
+      "sha256": "e54f1674f28499c410bb17211d4fa47fd72e140ce950cab5ec94bc17118927e1"
+    },
+    "organs.outer.glb": {
+      "path": "public/models/body-rest/organs.outer.glb",
+      "bytes": 142176,
+      "sha256": "338999b680cf178de4bb1e784a27c6b181b15e4b6d5630d803ef4070408b2537"
+    },
+    "veins.deep.glb": {
+      "path": "public/models/body-rest/veins.deep.glb",
+      "bytes": 539696,
+      "sha256": "0c0841041112184fda1b26d48e37f0383fc2ccfdf1673be26353267955bc7d1d"
+    },
+    "veins.outer.glb": {
+      "path": "public/models/body-rest/veins.outer.glb",
+      "bytes": 228000,
+      "sha256": "7c7c61a5e546f386fd5dd3d7e0af86856e8741e0c9ab15165f12f65ee423e6f8"
+    },
+    "README.md": {
+      "path": "public/mri/human-phantom-brain-250um/README.md",
+      "bytes": 1358,
+      "sha256": "03bef6d761ab73d3cbb0d882b3eee5d63643e37cbd612092aa376afa72cca64a"
+    },
+    "labels.bin": {
+      "path": "public/mri/human-phantom-brain-250um/labels.bin",
+      "bytes": 1622533,
+      "sha256": "7d5d223aa00d8f67623dd91a510050b8d67cfc8c3725e6904587b57dc26983f9"
+    },
+    "meta-male.json": {
+      "path": "public/mri/human-phantom-brain-250um/meta-male.json",
+      "bytes": 44091,
+      "sha256": "380b524b4986ce6b33f00f069c5878f695c1d2b23882d15b4451307d5c0925c6"
+    },
+    "mri-0.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-0.webp",
+      "bytes": 15854,
+      "sha256": "8bdb0dd9897c1de34235ee07b7cdec7e16c9d2b00c6db9b62e9eb3d3951ff8a9"
+    },
+    "mri-1.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-1.webp",
+      "bytes": 80360,
+      "sha256": "b5776c9f6cbb0da340f917766dd40fe187459734523058fb4651cea3378e4de7"
+    },
+    "mri-10.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-10.webp",
+      "bytes": 12678,
+      "sha256": "6d343f82548a8d6dedd1955c6deb711f9ac9e4f0dcb785a641895cb710393673"
+    },
+    "mri-2.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-2.webp",
+      "bytes": 187008,
+      "sha256": "76367b4955b8728685db8d2f26abf10bda95368e980ec57f121836c6852f2b74"
+    },
+    "mri-3.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-3.webp",
+      "bytes": 329704,
+      "sha256": "53c01e29860e9a4e09472a70a8207e56fd13a3ec1a25305470be6b121d3c5d3f"
+    },
+    "mri-4.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-4.webp",
+      "bytes": 483022,
+      "sha256": "9c8744688e9cbd1fa32bcbcdbb6b911db42142691cb30144411770d2c5579f27"
+    },
+    "mri-5.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-5.webp",
+      "bytes": 516172,
+      "sha256": "c2b688259c90dbb3de44ea99d0cb0126e65f58afcdcb75f3838cbeac6aa64ab2"
+    },
+    "mri-6.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-6.webp",
+      "bytes": 473992,
+      "sha256": "7b84e98730348064b3e361b46c8c734ac8c001370bd43761725f3842b2a4824b"
+    },
+    "mri-7.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-7.webp",
+      "bytes": 431046,
+      "sha256": "479e5fd95d227cf19335710eca0c251fbc74edf5b415babfb55f2142090abe06"
+    },
+    "mri-8.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-8.webp",
+      "bytes": 336826,
+      "sha256": "fae8f2345e54ccdbd71455f358a6b1e6712975e87fed7959fcbfe99f598a1944"
+    },
+    "mri-9.webp": {
+      "path": "public/mri/human-phantom-brain-250um/mri-9.webp",
+      "bytes": 155796,
+      "sha256": "e2fadf8907ead5c5b8776480ca10f6418e091295836a8c5026f0a5e8b9f91002"
+    },
+    "body-manifest.json": {
+      "path": "src/data/generated/body-manifest.json",
+      "bytes": 523305,
+      "sha256": "79716babd5070bcf87ca912feeb98ee29718de8fb733845a902abb39d5351332"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "files": {
+    "meg.json": {
+      "bytes": 22196,
+      "sha256": "79f1baa5ceb462eb884aa2dfecba9defcaa25dc0786eaef7b0e241438da6ddd8"
+    },
+    "background.json": {
+      "bytes": 4997,
+      "sha256": "d60a6e362a32305fd038875f0eddaf871fbd86b13375d8760997883c7c1b10e7"
+    },
+    "graz.json": {
+      "bytes": 22353,
+      "sha256": "f1d0d6d4d633f3763f108a7653470aa01b656492c58e143ef0bfc111aed41420"
+    },
+    "transfer.json": {
+      "bytes": 19071,
+      "sha256": "a1397098c4acf4a5a67a3eb538fb78e5609efa5625584f1fc9f9972443b2614f"
+    },
+    "opm.json": {
+      "bytes": 11212,
+      "sha256": "d30d650185cfc8cb36dbf8a6c0b13799c33e5d15ca86458ba0f45388b03de0ef"
+    },
+    "contacts.json": {
+      "bytes": 9412,
+      "sha256": "e9ebec56603e14f547d173a498083f9c906747fb8fcfe9aec0dce9d3ef1c0ffd"
+    },
+    "imaging.json": {
+      "bytes": 7366,
+      "sha256": "a3d98c8579e7e5808b637ce5fa3949ac8b78ea6efe063b99b6acaa3c10795e59"
+    },
+    "sources.json": {
+      "bytes": 11879,
+      "sha256": "31ee61da204d2d4714c08c925b9934859ae432f0fa3a0a36e3d724a9c2d96a15"
+    },
+    "admissions.json": {
+      "bytes": 9855,
+      "sha256": "dfda56e3e9d8acc10f6c2d8bb73b0e2e713ee4c29185cdb03f17a3c12bb5ca58"
+    },
+    "atlas.json": {
+      "bytes": 3561,
+      "sha256": "983075fa02c0d9bb9ad0d60226523e0c04867ecd973db6d52b4d2b530c5b73c5"
+    },
+    "atlas.bin": {
+      "bytes": 1541399,
+      "sha256": "62078afe3c18a8aa61a70d380833d01099a300f55c4f7fc131fa52695b89bbc8"
+    },
+    "hra.json": {
+      "bytes": 5167,
+      "sha256": "cbac144ac903d294bf6e3ba44718fdd11d0559bcd3a6c3bb92018468d62db9b9"
+    },
+    "hra.bin": {
+      "bytes": 219171,
+      "sha256": "fbceb2fffcb6995ee1dbfdda0c906f56c2a5c3c9b48651731dad7d6934aef1c3"
+    },
+    "studies.json": {
+      "bytes": 14488,
+      "sha256": "a3c94a249b499422ac9948863191d767866b5b7d5886246309c38aff3ff4c267"
+    },
+    "papers.json": {
+      "bytes": 6775,
+      "sha256": "4e67d2aac15d104703c7b879db92fd678bff7f3af70f31943f45affcc726338d"
+    },
+    "papers.bin": {
+      "bytes": 2293580,
+      "sha256": "71b8fe070a5b74ae439a55ebe1a3610218e90949c8ce6f3c2994524b56d40e17"
+    },
+    "harness.json": {
+      "bytes": 11986,
+      "sha256": "2728762d03ef3a1bed5c1900626097be75979249e06328616fe0e7480e26987e"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 382" role="img" aria-labelledby="title desc">
+<title id="title">Brainwave research and release cycle</title>
+<desc id="desc">Two scheduled GitHub workflows read public sources and check signals. Reviewed metadata and models feed a graph, tests and a human release review. Failed checks and unresolved questions go back to intake. Publication never feeds generated values back as observations.</desc>
+<defs>
+ <linearGradient id="track"><stop stop-color="#6c4cf1"/><stop offset="1" stop-color="#4f7cff"/></linearGradient>
+ <pattern id="field" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".66" fill="#444451"/></pattern>
+ <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="none" stroke="#aaaab5" stroke-width="1.3"/></marker>
+ <style>
+ text{font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#fff;font-size:18px;font-weight:550}
+ .note text{fill:#b0b0bf;font-size:14px;font-weight:400}
+ .small text{fill:#acadb9;font-size:12px;letter-spacing:1.4px;font-weight:550}
+ .card{stroke:#3b3b42;fill:#101013}
+ .h{fill:none;stroke:#8a8996;stroke-width:1.6;marker-end:url(#arrow)}
+ .f{fill:#fff}
+ </style>
+</defs>
+<rect width="1120" height="382" fill="#09090c" rx="20"/>
+<rect x="0" width="1120" height="382" fill="url(#field)" rx="20"/>
+<g class="small"><text x="30" y="36">01   SCHEDULED</text><text x="325" y="36">02   REVIEWED SOURCES</text><text x="595" y="36">03   VALIDATION</text><text x="868" y="36">04   RELEASE</text></g>
+<g class="card">
+ <rect x="26" y="65" width="212" height="82" rx="14"/><rect x="26" y="203" width="212" height="82" rx="14"/>
+ <rect x="320" y="65" width="218" height="82" rx="14"/><rect x="320" y="203" width="218" height="82" rx="14"/>
+ <rect x="590" y="65" width="216" height="82" rx="14"/><rect x="590" y="203" width="216" height="82" rx="14"/>
+ <rect x="865" y="65" width="228" height="82" rx="14"/><rect x="865" y="203" width="228" height="82" rx="14"/>
+</g>
+<path class="h" d="M238 106H308"/><path class="h" d="M538 106H578"/><path class="h" d="M806 106H853"/>
+<path class="h" d="M238 244H308"/><path class="h" d="M538 244H578"/><path class="h" d="M806 244H824Q839 244 839 229V123Q839 106 853 106"/>
+<path class="h" d="M698 147V191"/><path class="h" d="M979 147V191"/>
+<path d="M698 286V322Q698 341 678 341H286Q273 341 273 326V124Q273 106 288 106" fill="none" stroke="url(#track)" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="273" cy="106" r="5" fill="#7b78ff"/><circle cx="839" cy="106" r="4.2" fill="#fff"/>
+<g>
+<text x="45" y="98">Dataset scout</text><text x="45" y="236">Observatory</text>
+<text x="340" y="98">Check access</text><text x="340" y="236">Replay signals</text>
+<text x="610" y="98">Evidence graph</text><text x="610" y="236">Compare results</text>
+<text x="886" y="98">Human review</text><text x="886" y="236">Brainwave</text></g>
+<g class="note">
+<text x="45" y="123">Public BIDS descriptors</text><text x="45" y="260">EEG, models and HTTPS</text>
+<text x="340" y="123">License · scope · SHA-256</text><text x="340" y="260">Expert labels · controls</text>
+<text x="610" y="123">Source · sample · frame</text><text x="610" y="260">Fixed tests · held-out data</text>
+<text x="886" y="123">Approve, defer or roll back</text><text x="886" y="260">Atlas · reports · receipts</text>
+<text x="360" y="326">Failed checks and open questions</text>
+</g>
+</svg>

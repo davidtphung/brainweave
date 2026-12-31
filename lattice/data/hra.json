@@ -1,0 +1,94 @@
+{
+  "file": "hra.bin",
+  "bytes": 219171,
+  "sha256": "fbceb2fffcb6995ee1dbfdda0c906f56c2a5c3c9b48651731dad7d6934aef1c3",
+  "decodedBytes": 1551626,
+  "decodedSHA256": "9d0b71297f52c860691f58820fab201280ee0699460a5cb8a8e9aba3fc22bf38",
+  "summary": {
+    "nodes": 4503,
+    "edges": 11135,
+    "rows": 5821,
+    "citations": 644,
+    "kinds": {
+      "AS": 2463,
+      "CT": 953,
+      "BGene": 1016,
+      "FTU": 27,
+      "BProtein": 44
+    },
+    "predicates": {
+      "table_order": 2468,
+      "cell_in_row": 4588,
+      "marker_in_row": 4030,
+      "unit_in_row": 49
+    },
+    "authorityIDs": 3729,
+    "sharedAuthorities": 21,
+    "unresolvedNodes": 547,
+    "issues": {
+      "unresolvedOccurrences": 2269,
+      "repeatedNeighbor": 1,
+      "noStructurePath": 183
+    }
+  },
+  "sources": [
+    {
+      "id": "allen-brain",
+      "credit": "Jeremy A. Miller; Kimberly Siletti; Richard H. Scheuermann",
+      "doi": "https://doi.org/10.48539/HBM557.CQWB.632",
+      "version": "v1.10",
+      "date": "12/15/2026",
+      "sha256": "b82efdb3b9acf2c414badf1938549e13132f7cce716da5b81221ef62aff24733",
+      "license": "CC BY 4.0",
+      "publisher": "HuBMAP",
+      "revision": "7950003fff8a837f252551eb777055cfd8186e6d",
+      "gitBlob": "33d0793cf7b3cb80e76b560f92347d837a661495",
+      "manifestSha256": "37ff5c1d616b30716f3d78aacecde0769343f62f14332aa322594421f68a554c",
+      "metadataSha256": "cd4e86894f3e485e463a74876b649b15f008a676fd239b3071d973080b13f0b9",
+      "source": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/allen-brain/v1.10/raw/asct-b-allen-brain.csv",
+      "metadata": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/allen-brain/v1.10/raw/metadata.yaml",
+      "manifest": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/allen-brain/v1.10/raw/raw.manifest.csv",
+      "raw": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/allen-brain/v1.10/raw/asct-b-allen-brain.csv",
+      "rows": 917
+    },
+    {
+      "id": "blood-vasculature",
+      "credit": "Griffin Weber; Sujin Lee; Rajeev Malhotra",
+      "doi": "https://doi.org/10.48539/HBM837.SFMZ.439",
+      "version": "v1.11",
+      "date": "12/15/2026",
+      "sha256": "28fcc6ed78520fa66d702538411a4b5cce67c85537d607e5e0db939beb894f7b",
+      "license": "CC BY 4.0",
+      "publisher": "HuBMAP",
+      "revision": "7950003fff8a837f252551eb777055cfd8186e6d",
+      "gitBlob": "0d235738d9edfd1b3a46feabc40cb20903abcc53",
+      "manifestSha256": "8655c2d05a885272faf188c61c01b1fd4cf414d9f3291e955865fe02a1f1881c",
+      "metadataSha256": "304a3624b1a4fc867a50cd2e1f3047d74cfdf5dc9e849944d4fdb86211bf013f",
+      "source": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/blood-vasculature/v1.11/raw/asct-b-vh-blood-vasculature.csv",
+      "metadata": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/blood-vasculature/v1.11/raw/metadata.yaml",
+      "manifest": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/blood-vasculature/v1.11/raw/raw.manifest.csv",
+      "raw": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/blood-vasculature/v1.11/raw/asct-b-vh-blood-vasculature.csv",
+      "rows": 3648
+    },
+    {
+      "id": "peripheral-nervous-system",
+      "credit": "Ilias Ziogas; Fahim Imam; Nazanin Ebrahimi; Bernard de Bono",
+      "doi": "https://doi.org/10.48539/HBM522.KSSW.474",
+      "version": "v1.4",
+      "date": "12/15/2026",
+      "sha256": "ff837685a67d6558ee774f0a041c63f1a7a769ae9fb872492e92d2fcdc6bf91a",
+      "license": "CC BY 4.0",
+      "publisher": "HuBMAP",
+      "revision": "7950003fff8a837f252551eb777055cfd8186e6d",
+      "gitBlob": "37c65fe30609500de5ab75b760312b2ba1d5383f",
+      "manifestSha256": "757bd3e7d6185f5ac6fdd994aaa91ea76f4c1665abbb5ac727cea6a1771f736d",
+      "metadataSha256": "3adc777bdf43a2d8e3ac76973389b5553a573d5c12fac1e467f8f472d95a9e22",
+      "source": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/peripheral-nervous-system/v1.4/raw/asct-b-vh-peripheral-nervous-system.csv",
+      "metadata": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/peripheral-nervous-system/v1.4/raw/metadata.yaml",
+      "manifest": "https://github.com/hubmapconsortium/hra-kg/blob/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/peripheral-nervous-system/v1.4/raw/raw.manifest.csv",
+      "raw": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/7950003fff8a837f252551eb777055cfd8186e6d/digital-objects/asct-b/peripheral-nervous-system/v1.4/raw/asct-b-vh-peripheral-nervous-system.csv",
+      "rows": 1256
+    }
+  ],
+  "utc": "2026-12-31T09:36:46+00:00"
+}

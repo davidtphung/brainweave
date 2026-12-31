@@ -1,0 +1,211 @@
+[
+  {
+    "id": "ds007216",
+    "sha": "5be43ae5b138a2f4f17ebecbf717b1e8d6ccf0cb",
+    "url": "https://openneuro.org/datasets/ds007216",
+    "origin": "https://github.com/OpenNeuroDatasets/ds007216/tree/5be43ae5b138a2f4f17ebecbf717b1e8d6ccf0cb",
+    "description": "https://github.com/OpenNeuroDatasets/ds007216/blob/5be43ae5b138a2f4f17ebecbf717b1e8d6ccf0cb/dataset_description.json",
+    "readme": "https://github.com/OpenNeuroDatasets/ds007216/blob/5be43ae5b138a2f4f17ebecbf717b1e8d6ccf0cb/README",
+    "doi": "doi:10.18112/openneuro.ds007216.v1.3.0",
+    "license": "CC0",
+    "name": "A multi-session simultaneous EEG-fMRI dataset with online experience sampling",
+    "utc": "2026-12-31T08:56:51+00:00",
+    "bytes": 8678617,
+    "metadataFiles": 885,
+    "manifestSha256": "a570dcf8806eabb204fe67087ca10fa93984141f1f6e4d49382daad602cee9d0",
+    "descriptionSha256": "2a80c6358fcd938066102a6c56975552a5efb1e77e2aa14f602397e528bdfde5",
+    "counts": {
+      "CHANGES": 1,
+      "README": 1,
+      "bold.json": 187,
+      "channels.tsv": 186,
+      "coordsystem.json": 47,
+      "dataset_description.json": 1,
+      "eeg.json": 186,
+      "eeg_events.tsv": 186,
+      "electrodes.tsv": 47,
+      "func_events.tsv": 43
+    },
+    "revisionDate": "2026-12-28T17:19:08Z",
+    "species": "human",
+    "scope": "BIDS metadata. No signal or image files downloaded.",
+    "n": 24,
+    "sessions": 47,
+    "institution": "Temple University",
+    "ethics": "The README reports institutional review and consent.",
+    "frame": "EEG CapTrak head coordinates and separate MRI image space. No EEG to MRI transform verified.",
+    "eegReferences": 186,
+    "boldReferences": 187,
+    "extraNifti": 1,
+    "duplicateExtension": 1,
+    "eegOnly": 0,
+    "boldOnly": 1,
+    "paired": 186,
+    "tasks": {
+      "ExperienceSampling": {
+        "eeg": 140,
+        "bold": 140,
+        "paired": 140,
+        "funcEvents": 111,
+        "noStandardEvents": 29,
+        "correctedFileReferences": 29,
+        "correctedAndOriginal": 29,
+        "noStandardOrCorrected": 0
+      },
+      "GradCPT": {
+        "eeg": 46,
+        "bold": 47,
+        "paired": 46,
+        "funcEvents": 43,
+        "noStandardEvents": 4,
+        "correctedFileReferences": 0,
+        "correctedAndOriginal": 0,
+        "noStandardOrCorrected": 4
+      }
+    },
+    "mriSoftware": {
+      "syngo MR E11": 175,
+      "syngo MR XA30": 12
+    },
+    "eegHz": {
+      "5000.0": 186
+    },
+    "repetitionSeconds": {
+      "2": 187
+    },
+    "channelLayouts": {
+      "31 EEG, 5 MISC": 186
+    },
+    "ecgNames": {
+      "MISC with ECGChannelCount=0": 186
+    },
+    "electrodeFiles": 47,
+    "coordinateSystems": {
+      "CapTrak · m": 47
+    },
+    "distinctElectrodeLayouts": 1,
+    "metadataWarnings": {
+      "unplacedAuxiliaryRows": 235
+    },
+    "triggerCheck": {
+      "markers": 53829,
+      "intervals": 53647,
+      "offTR": 2,
+      "runsOffTR": 2,
+      "noMarkers": 4,
+      "fewerThanTwo": 4,
+      "maxTrErrorSamples": 44024.0,
+      "onsetMismatches": 0,
+      "maxOnsetErrorSamples": 4.656612873077393e-10
+    },
+    "gradCPT": {
+      "checked": 43,
+      "firstOnsetSeconds": [
+        20.06511280000268,
+        28.69385278801201
+      ],
+      "versionCorrection": "v1.3.0 documents a 20 s error in early versions.",
+      "inCorrectionGroup": 14,
+      "under20Seconds": 0
+    },
+    "interpretation": "A run match uses participant, session, task and run. Tolerance is one EEG sample. The authors document extra and missing scan markers at acquisition end. Intervals cannot establish the number of completed volumes.",
+    "next": "Compare each sequence of triggers with NIfTI volume counts and independent device clocks. Resolve the duplicate extension and unpaired run before synchronized playback."
+  },
+  {
+    "id": "ds004910",
+    "sha": "8aa922b1ad2a947ce6566cc93e2c401293a8a67a",
+    "url": "https://openneuro.org/datasets/ds004910",
+    "origin": "https://github.com/OpenNeuroDatasets/ds004910/tree/8aa922b1ad2a947ce6566cc93e2c401293a8a67a",
+    "description": "https://github.com/OpenNeuroDatasets/ds004910/blob/8aa922b1ad2a947ce6566cc93e2c401293a8a67a/dataset_description.json",
+    "readme": "https://github.com/OpenNeuroDatasets/ds004910/blob/8aa922b1ad2a947ce6566cc93e2c401293a8a67a/README",
+    "doi": "doi:10.18112/openneuro.ds004910.v2.0.2",
+    "license": "CC0",
+    "name": "An open relaxation-diffusion MRI dataset in neurosurgical studies",
+    "utc": "2026-12-31T08:56:52+00:00",
+    "bytes": 394591,
+    "metadataFiles": 405,
+    "manifestSha256": "f01f89fddcef20b73b7d308715a348a6830de854d4429b4f63c84f1843954a80",
+    "descriptionSha256": "6cbbea2f73d70987488c5357f56aedf6c416efab18b2f813ed3c7670d611cb3c",
+    "counts": {
+      "CHANGES": 1,
+      "README": 1,
+      "dataset_description.json": 1,
+      "dwi.bval": 134,
+      "dwi.bvec": 134,
+      "dwi.json": 134
+    },
+    "revisionDate": "2026-12-23T02:10:30Z",
+    "species": "human",
+    "scope": "BIDS metadata. No signal or image files downloaded.",
+    "frame": "BIDS image axes. Header orientation and registration unverified.",
+    "n": 20,
+    "sample": "18 patients and two healthy volunteers, according to the README",
+    "ethics": "Source reports research ethics approval and written consent including publication.",
+    "institution": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+    "references": 134,
+    "imageHeadersRead": 0,
+    "t1References": 20,
+    "flairReferences": 20,
+    "readmeExpected": 136,
+    "perPerson": {
+      "5": 2,
+      "6": 2,
+      "7": 16
+    },
+    "echoMs": {
+      "75.0": 18,
+      "85.0": 20,
+      "95.0": 20,
+      "105.0": 20,
+      "115.0": 20,
+      "125.0": 18,
+      "135.0": 18
+    },
+    "echoSessionDisagreements": 0,
+    "gradients": 5360,
+    "baselines": 536,
+    "planNonzeroLowB": 536,
+    "weightedNormFailures": 0,
+    "lowBValues": {
+      "0.0": 134,
+      "0.001": 134,
+      "0.01": 134,
+      "0.1": 134
+    },
+    "bidsNormFailures": 0,
+    "specification": "https://github.com/bids-standard/bids-specification/blob/fbe1af9aa1fa1bb32811d0e5f4be4bee3130bc3b/src/modality-specific-files/magnetic-resonance-imaging-data.md#L750-L766",
+    "convention": "The plan flags any low-b direction above 0.01. BIDS v1.11.2 permits unit vectors or zero for low-b volumes. Our BIDS norm check uses an absolute tolerance of 0.01 and does not evaluate the whole dataset.",
+    "largestBaselineNorm": 1.0000005903869602,
+    "largestUnitError": 6.918027606328536e-07,
+    "tableLengths": {
+      "40": 134
+    },
+    "rank": {
+      "6": 134
+    },
+    "rankAfterNormExclusions": {
+      "6": 134
+    },
+    "flaggedTables": 134,
+    "uniqueTables": 20,
+    "exactTableMultiplicity": {
+      "5": 2,
+      "6": 2,
+      "7": 16
+    },
+    "protocols": [
+      {
+        "scans": 134,
+        "entries": {
+          "400": 4,
+          "800": 8,
+          "1600": 8,
+          "3200": 16
+        },
+        "baselines": 4
+      }
+    ],
+    "interpretation": "Rounded b-values in s/mm². Baseline ≤50. Vector norm tolerance 0.01. Repeated gradient designs are expected across scans. Rank checks cannot establish spatial alignment.",
+    "next": "Reconcile the README count. Check b-vector conventions, actual fourth dimensions, motion, distortion and gradient orientation before any diffusion fit."
+  }
+]

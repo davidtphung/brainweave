@@ -1,0 +1,881 @@
+{
+  "version": "1.0.0",
+  "database": "atlas.sqlite",
+  "credit": "NLT143 RESEARCH · @davidtphung",
+  "reader": {
+    "default_limit": 25,
+    "maximum_limit": 100,
+    "maximum_offset": 100000,
+    "sample_example": [
+      "samples",
+      "--contact",
+      "7",
+      "--offset",
+      "2220",
+      "--limit",
+      "5"
+    ]
+  },
+  "scale_labels": {
+    "L0": "Whole brain and body context",
+    "L1": "Regions, nuclei and layers",
+    "L2": "Tracts and connectome",
+    "L3": "Circuits and cell-type networks",
+    "L4": "Single cells and segments",
+    "L5": "Synapses and ultrastructure",
+    "L6": "Molecular structures and gene references",
+    "L7": "Atomic coordinates from structure files",
+    "T": "Recordings, development and aging"
+  },
+  "states": {
+    "MODELED": "Template, reconstruction, calculated comparison or illustrative summary.",
+    "MEASURED": "Recorded quantity or a literature annotation based on an observation. See modality and sample.",
+    "PREDICTED": "Inferred label, association or endpoint. Confirm the method and release.",
+    "GAP": "A requested observation, mapping or kind of coverage is unavailable here."
+  },
+  "relations": {
+    "ontology_parent": "Child term to its source parent. This is a hierarchy, not a developmental path.",
+    "shares_voxel_face": "Undirected, stored lower code first. Geometry at one or both pitches.",
+    "labels_volume": "Label to the local categorical grid in which it occurs.",
+    "source_term": "Coded anatomical region to the namespaced source term of that region.",
+    "annotated_process": "Human reference gene to a selected GO process. The code describes the evidence.",
+    "topic_link": "Teaching stage to a related gene. No timing of expression inferred.",
+    "next_topic": "Reading order. Overlapping stages may be active together.",
+    "predicted_post": "C3 annotation to its target segment in that release only.",
+    "recorded_channel": "Session to an included contact in the same source.",
+    "descriptive_pair": "Undirected split-half correlation. No connection or causal attribution.",
+    "model_component": "Coordinate to residue, residue to chain or chain to its structure model.",
+    "reference_symbol": "Structure-chain gene symbol to a unique reference gene. No donor correspondence.",
+    "partner_annotations": "Ordered fly body IDs with grouped source annotations. Same-ID rows preserved.",
+    "pre_body": "FlyEM partner row to source T-bar body ID.",
+    "post_body": "FlyEM partner row to source partner body ID.",
+    "path_member": "Computed fly path to a constituent body. Position follows the order of annotations."
+  },
+  "counts": {
+    "nodes": 35472,
+    "edges": 50759,
+    "genes": 78649,
+    "xrefs": 426,
+    "coverage": 52,
+    "transforms": 16,
+    "sources": 18,
+    "inputs": 33
+  },
+  "key_rules": [
+    "Coverage describes local evidence by species, modality and scale. Do not add across snapshots, frames or units.",
+    "GAP is local absence, not zero observations in nature. No gap edges or inferred joins.",
+    "Pointers are workspace-relative paths. #/ follows a JSON pointer. ! selects an archive member.",
+    "A source SHA-256 belongs to its versioned upstream input. An input SHA-256 belongs to a file read locally.",
+    "A sample field describes the cohort, target or model. Counts describe the unit named on that row.",
+    "Computed paths, process evidence and symbol matches never register cells, individuals or species to each other."
+  ],
+  "columns": {
+    "coverage": [
+      "id",
+      "species",
+      "scale",
+      "modality",
+      "state",
+      "scope",
+      "source",
+      "count",
+      "unit",
+      "frame",
+      "sample",
+      "example",
+      "pointer",
+      "url",
+      "license",
+      "sha256",
+      "revision"
+    ],
+    "nodes": [
+      "id",
+      "holding",
+      "kind",
+      "label",
+      "pointer",
+      "attributes",
+      "species",
+      "scale",
+      "modality",
+      "state",
+      "source",
+      "frame",
+      "sample",
+      "scope"
+    ],
+    "edges": [
+      "id",
+      "holding",
+      "a",
+      "b",
+      "kind",
+      "directed",
+      "pointer",
+      "attributes",
+      "species",
+      "scale",
+      "modality",
+      "state",
+      "source",
+      "frame",
+      "sample",
+      "scope"
+    ],
+    "genes": [
+      "id",
+      "symbol",
+      "chrom",
+      "start",
+      "end",
+      "strand",
+      "species",
+      "scale",
+      "state",
+      "source",
+      "frame",
+      "scope"
+    ],
+    "xrefs": [
+      "id",
+      "node",
+      "uberon",
+      "label",
+      "support",
+      "source",
+      "species",
+      "scale",
+      "state",
+      "scope"
+    ],
+    "sources": [
+      "id",
+      "url",
+      "revision",
+      "license",
+      "sha256",
+      "credit",
+      "pointer"
+    ],
+    "transforms": [
+      "id",
+      "from_frame",
+      "to_frame",
+      "state",
+      "method",
+      "checks",
+      "scope",
+      "source"
+    ],
+    "inputs": [
+      "path",
+      "bytes",
+      "sha256"
+    ]
+  },
+  "face_record": {
+    "fine_or_coarse": "null or [[nx,ny,nz],[x,y,z,signed_axis]]. Counts by axis and one example face.",
+    "index": "XYZ zero-based from label a. Step ±1 along abs(signed_axis) where X=1, Y=2, Z=3 to reach b.",
+    "skipped_fine_code": "For a coarse-only edge, the intermediate fine-grid label. Zero represents background."
+  },
+  "examples": {
+    "L0": {
+      "Homo sapiens": {
+        "row": "hs.brain",
+        "state": "MODELED",
+        "scope": "0.5 and 1 mm, RAS. Includes separately sampled display intensities and categorical labels.",
+        "source": "cell",
+        "modality": "Brain template grids",
+        "node": "grid:labels",
+        "query": [
+          "nodes",
+          "--id",
+          "grid:labels"
+        ],
+        "record": {
+          "id": "grid:labels",
+          "kind": "grid",
+          "label": "labels",
+          "scale": "L0",
+          "species": "Homo sapiens",
+          "state": "MODELED",
+          "source": "cell",
+          "frame": "MNI152NLin2009bSym",
+          "pointer": "digital/data/atlas.json#/files/labels",
+          "attributes": {
+            "bytes": 1744993,
+            "decodedSha256": "47d07e0c4dba6a73c9e97ef1ec322713727f2af6daad3a4423ae8caa0147adc5",
+            "flag": "MODELED",
+            "method": "Cell Locator uint32 human masks recoded losslessly to uint8.",
+            "origin": [
+              -98,
+              -134,
+              -72
+            ],
+            "pitch": 0.5,
+            "sha256": "7b66aa2b24a85a7657250e7a16dfd98f4103f65c224fe07d1f35001eae8958bb",
+            "size": [
+              394,
+              466,
+              378
+            ],
+            "source": "cell",
+            "type": "|u1"
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.brain",
+        "state": "MODELED",
+        "scope": "25 and 50 µm, local XYZ. Includes separately sampled display intensities and categorical labels.",
+        "source": "cell",
+        "modality": "Brain template grids",
+        "node": "grid:ccf_native",
+        "query": [
+          "nodes",
+          "--id",
+          "grid:ccf_native"
+        ],
+        "record": {
+          "id": "grid:ccf_native",
+          "kind": "grid",
+          "label": "ccf_native",
+          "scale": "L0",
+          "species": "Mus musculus",
+          "state": "MODELED",
+          "source": "cell",
+          "frame": "Cell Locator CCFv3",
+          "pointer": "digital/data/atlas.json#/files/ccf_native",
+          "attributes": {
+            "bytes": 4290179,
+            "decodedSha256": "5b16ded2a8d2c65f27e6734d3f0973036fa23db8b0b490f9c191c4fb8bb9d753",
+            "flag": "MODELED",
+            "method": "Original unsigned display codes, local source index order. No cross-species transform.",
+            "origin": [
+              0,
+              0,
+              0
+            ],
+            "pitch": 25,
+            "sha256": "d40f60d32ced19df2c55e1a1bd6dc015db6ec434887fb90325fd4fe8a67e991f",
+            "size": [
+              528,
+              320,
+              456
+            ],
+            "source": "cell",
+            "type": "<u2"
+          }
+        }
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.L0",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Whole brain and body context",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.L0"
+        ]
+      }
+    },
+    "L1": {
+      "Homo sapiens": {
+        "row": "hs.labels",
+        "state": "MODELED",
+        "scope": "Representative anchor and atlas name. Every regional function remains UNKNOWN.",
+        "source": "cell",
+        "modality": "Coded anatomical labels",
+        "node": "DHBA:10434",
+        "query": [
+          "nodes",
+          "--id",
+          "DHBA:10434"
+        ],
+        "record": {
+          "id": "DHBA:10434",
+          "kind": "region",
+          "label": "medial geniculate nuclei",
+          "scale": "L1",
+          "species": "Homo sapiens",
+          "state": "MODELED",
+          "source": "cell",
+          "frame": "MNI152NLin2009bSym",
+          "pointer": "digital/data/atlas.json#/human/regions/38",
+          "attributes": {
+            "abbreviation": "MG",
+            "anchor": [
+              -13,
+              -28,
+              -6
+            ],
+            "coarse_sites": 214,
+            "code": 39,
+            "coordinate_units": "RAS mm",
+            "fine_sites": 1676,
+            "function": "UNKNOWN"
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.labels",
+        "state": "MODELED",
+        "scope": "Representative anchor and atlas name. Every regional function remains UNKNOWN.",
+        "source": "cell",
+        "modality": "Coded anatomical labels",
+        "node": "MBA:1",
+        "query": [
+          "nodes",
+          "--id",
+          "MBA:1"
+        ],
+        "record": {
+          "id": "MBA:1",
+          "kind": "region",
+          "label": "Tuberomammillary nucleus, ventral part",
+          "scale": "L1",
+          "species": "Mus musculus",
+          "state": "MODELED",
+          "source": "cell",
+          "frame": "Cell Locator CCFv3",
+          "pointer": "digital/data/atlas.json#/mouse/regions/0",
+          "attributes": {
+            "abbreviation": "TMv",
+            "anchor": [
+              300,
+              274,
+              202
+            ],
+            "coarse_sites": 893,
+            "code": 1,
+            "coordinate_units": "local 25 µm XYZ indices",
+            "fine_sites": 6931,
+            "function": "UNKNOWN"
+          }
+        }
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.L1",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Regions, nuclei and layers",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.L1"
+        ]
+      }
+    },
+    "L2": {
+      "Homo sapiens": {
+        "row": "hs.tracts",
+        "state": "GAP",
+        "scope": "A named tract region or shared label face does not supply tract trajectories or connectivity.",
+        "source": null,
+        "modality": "Tracts and connectome",
+        "query": [
+          "coverage",
+          "--id",
+          "hs.tracts"
+        ]
+      },
+      "Mus musculus": {
+        "row": "mm.tracts",
+        "state": "GAP",
+        "scope": "A named tract region or shared label face does not supply tract trajectories or connectivity.",
+        "source": null,
+        "modality": "Tracts and connectome",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.tracts"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.L2",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Tracts and connectome",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.L2"
+        ]
+      }
+    },
+    "L3": {
+      "Homo sapiens": {
+        "row": "hs.circuits",
+        "state": "GAP",
+        "scope": "No validated circuit graph for this species in the current holdings.",
+        "source": null,
+        "modality": "Cell-type networks",
+        "query": [
+          "coverage",
+          "--id",
+          "hs.circuits"
+        ]
+      },
+      "Mus musculus": {
+        "row": "mm.circuits",
+        "state": "GAP",
+        "scope": "No validated circuit graph for this species in the current holdings.",
+        "source": null,
+        "modality": "Cell-type networks",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.circuits"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.routes",
+        "state": "MODELED",
+        "scope": "Computed triples from fly L1 to Mi1 or Tm3 to T4. Direction follows annotations only.",
+        "source": "fly.synapses",
+        "modality": "Two-step body paths",
+        "node": "fly:path:10319:30465:568121",
+        "query": [
+          "nodes",
+          "--id",
+          "fly:path:10319:30465:568121"
+        ],
+        "record": {
+          "id": "fly:path:10319:30465:568121",
+          "kind": "fly_path",
+          "label": "10319 → 30465 → 568121",
+          "scale": "L3",
+          "species": "Drosophila melanogaster",
+          "state": "MODELED",
+          "source": "fly.synapses",
+          "frame": "Janelia seven-column medulla · right-handed XYZ voxels · 10 nm",
+          "pointer": "circuits/manifest.json#/selection",
+          "attributes": {
+            "bodies": [
+              10319,
+              30465,
+              568121
+            ],
+            "partner_rows": [
+              150,
+              41
+            ],
+            "via": "Mi1"
+          }
+        }
+      }
+    },
+    "L4": {
+      "Homo sapiens": {
+        "row": "hs.c3.20210601.target",
+        "state": "MODELED",
+        "scope": "One segment, a mean-shift soma estimate and supplied tags. The two releases describe the same target.",
+        "source": "c3.20210601",
+        "modality": "C3 target segment 20210601",
+        "node": "c3.20210601:target:6644185383",
+        "query": [
+          "nodes",
+          "--id",
+          "c3.20210601:target:6644185383"
+        ],
+        "record": {
+          "id": "c3.20210601:target:6644185383",
+          "kind": "segment",
+          "label": "6644185383",
+          "scale": "L4",
+          "species": "Homo sapiens",
+          "state": "MODELED",
+          "source": "c3.20210601",
+          "frame": "H01 C3 20210601 · absolute XYZ nm",
+          "pointer": "micro/inputs/h01-inputs-6644185383.0601.json#/summary",
+          "attributes": {
+            "estimated_soma_nm": [
+              1941583,
+              1912884,
+              28397
+            ],
+            "segmentation": "gs://h01-release/data/20210601/c3",
+            "tags": [
+              "L5",
+              "pyramidal",
+              "neuron",
+              "bipolar"
+            ],
+            "tags_pointer": "micro/sources.json#/c3/tagSource"
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.L4",
+        "state": "GAP",
+        "scope": "No mouse evidence at this scale in the recovered holdings.",
+        "source": null,
+        "modality": "Single cells and segments",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.L4"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.bodies",
+        "state": "MODELED",
+        "scope": "Annotated reconstruction IDs, including partial bodies. L1 here can denote a fly cell type.",
+        "source": "fly.bodies",
+        "modality": "FlyEM body identifiers",
+        "node": "fly:10319",
+        "query": [
+          "nodes",
+          "--id",
+          "fly:10319"
+        ],
+        "record": {
+          "id": "fly:10319",
+          "kind": "fly_body",
+          "label": "L1 home",
+          "scale": "L4",
+          "species": "Drosophila melanogaster",
+          "state": "MODELED",
+          "source": "fly.bodies",
+          "frame": "Janelia seven-column medulla · right-handed XYZ voxels · 10 nm",
+          "pointer": "circuits/graph.json#/bodies/12",
+          "attributes": {
+            "body_id": 10319,
+            "cell_type": "L1",
+            "column": "home"
+          }
+        }
+      }
+    },
+    "L5": {
+      "Homo sapiens": {
+        "row": "hs.c3.20210601",
+        "state": "PREDICTED",
+        "scope": "Release-specific annotations for one segment. Do not sum snapshots or infer functional transmission.",
+        "source": "c3.20210601",
+        "modality": "C3 post endpoints 20210601",
+        "node": "c3.20210601:94207819",
+        "query": [
+          "nodes",
+          "--id",
+          "c3.20210601:94207819"
+        ],
+        "record": {
+          "id": "c3.20210601:94207819",
+          "kind": "post_endpoint",
+          "label": "94207819",
+          "scale": "L5",
+          "species": "Homo sapiens",
+          "state": "PREDICTED",
+          "source": "c3.20210601",
+          "frame": "H01 C3 20210601 · absolute XYZ nm",
+          "pointer": "micro/inputs/h01-inputs-6644185383.0601.json#/synapses/0",
+          "attributes": {
+            "pre_segments": [
+              "60115326349"
+            ],
+            "predicted_class": "exc",
+            "xyz_nm": [
+              2519360,
+              1948344,
+              146157
+            ]
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.L5",
+        "state": "GAP",
+        "scope": "No mouse evidence at this scale in the recovered holdings.",
+        "source": null,
+        "modality": "Synapses and ultrastructure",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.L5"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.partners",
+        "state": "MEASURED",
+        "scope": "Partner rows can share one T-bar. Source confidence flags vary. No synaptic effect or delay measured.",
+        "source": "fly.synapses",
+        "modality": "EM partner annotations",
+        "node": "fly:partner:85:2",
+        "query": [
+          "nodes",
+          "--id",
+          "fly:partner:85:2"
+        ],
+        "record": {
+          "id": "fly:partner:85:2",
+          "kind": "fly_partner",
+          "label": "T-bar 85, partner 2",
+          "scale": "L5",
+          "species": "Drosophila melanogaster",
+          "state": "MEASURED",
+          "source": "fly.synapses",
+          "frame": "Janelia seven-column medulla · right-handed XYZ voxels · 10 nm",
+          "pointer": "circuits/Janelia-FlyEM.zip!synapses.json#/data/85/partners/2",
+          "attributes": {
+            "confidence_post": 1.0,
+            "confidence_pre": 1.0,
+            "final": true,
+            "post_id": 30465,
+            "post_xyz": [
+              3654,
+              3638,
+              1519
+            ],
+            "pre_id": 10319,
+            "pre_xyz": [
+              3655,
+              3621,
+              1514
+            ],
+            "strict": true
+          }
+        }
+      }
+    },
+    "L6": {
+      "Homo sapiens": {
+        "row": "hs.structure",
+        "state": "MODELED",
+        "scope": "Five human-reference protein chains. Missing segments stay unresolved. No receptor occupancy inferred in tissue.",
+        "source": "pdb",
+        "modality": "6HUP engineered GABA-A receptor",
+        "node": "6HUP",
+        "query": [
+          "nodes",
+          "--id",
+          "6HUP"
+        ],
+        "record": {
+          "id": "6HUP",
+          "kind": "structure",
+          "label": "GABA-A receptor α1β3γ2L",
+          "scale": "L6",
+          "species": "Homo sapiens",
+          "state": "MODELED",
+          "source": "pdb",
+          "frame": "PDB 6HUP Cartesian · Å",
+          "pointer": "molecular/manifest.json",
+          "attributes": {
+            "doi": "10.2210/pdb6hup/pdb",
+            "map_id": "EMD-0283",
+            "omitted": "Chain G, all HETATM records, and unmodeled positions.",
+            "resolution_angstrom": 3.58,
+            "revision": "7, 2024-11-13"
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.L6",
+        "state": "GAP",
+        "scope": "No mouse evidence at this scale in the recovered holdings.",
+        "source": null,
+        "modality": "Molecular structures and gene references",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.L6"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.L6",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Molecular structures and gene references",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.L6"
+        ]
+      }
+    },
+    "L7": {
+      "Homo sapiens": {
+        "row": "hs.atom",
+        "state": "MODELED",
+        "scope": "Coordinates from protein ATOM records in this structure only. No chain G, HETATM or added sites.",
+        "source": "pdb",
+        "modality": "6HUP ATOM coordinates",
+        "node": "6HUP:atom:1",
+        "query": [
+          "nodes",
+          "--id",
+          "6HUP:atom:1"
+        ],
+        "record": {
+          "id": "6HUP:atom:1",
+          "kind": "atom",
+          "label": "N",
+          "scale": "L7",
+          "species": "Homo sapiens",
+          "state": "MODELED",
+          "source": "pdb",
+          "frame": "PDB 6HUP Cartesian · Å",
+          "pointer": "molecular/coordinates.json#/A/0/0/atoms/0",
+          "attributes": {
+            "b_iso": 88.71,
+            "element": "N",
+            "occupancy": 1.0,
+            "serial": 1,
+            "xyz_angstrom": [
+              157.758,
+              135.812,
+              81.255
+            ]
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.L7",
+        "state": "GAP",
+        "scope": "No mouse evidence at this scale in the recovered holdings.",
+        "source": null,
+        "modality": "Atomic coordinates from structure files",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.L7"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.L7",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Atomic coordinates from structure files",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.L7"
+        ]
+      }
+    },
+    "T": {
+      "Homo sapiens": {
+        "row": "hs.session",
+        "state": "MEASURED",
+        "scope": "Dimensionless 70–150 Hz high-frequency activity envelopes sampled at 100 Hz. Raw ECoG and audio excluded.",
+        "source": "p01",
+        "modality": "Processed ECoG envelopes",
+        "node": "p01:session",
+        "query": [
+          "nodes",
+          "--id",
+          "p01:session"
+        ],
+        "record": {
+          "id": "p01:session",
+          "kind": "session",
+          "label": "Passive music listening",
+          "scale": "T",
+          "species": "Homo sapiens",
+          "state": "MEASURED",
+          "source": "p01",
+          "frame": "P01 · seconds since onset · 100 Hz",
+          "pointer": "listening/manifest.json",
+          "attributes": {
+            "channels": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              13,
+              14,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              57,
+              58,
+              59,
+              60,
+              62,
+              63,
+              64
+            ],
+            "duration_s": 190.72,
+            "excluded": 9,
+            "included": 55,
+            "processed_sha256": "6146ce72ed8d16e22ea115b0ded867758bc455f01a6b8842c705dcd0a3d5a399",
+            "rate_hz": 100,
+            "samples": 19072,
+            "units": "dimensionless"
+          }
+        }
+      },
+      "Mus musculus": {
+        "row": "mm.T",
+        "state": "GAP",
+        "scope": "No mouse evidence at this scale in the recovered holdings.",
+        "source": null,
+        "modality": "Recordings, development and aging",
+        "query": [
+          "coverage",
+          "--id",
+          "mm.T"
+        ]
+      },
+      "Drosophila melanogaster": {
+        "row": "dm.T",
+        "state": "GAP",
+        "scope": "The fly subset covers four source types in a small EM volume. No whole-brain, tract, molecular or activity atlas.",
+        "source": null,
+        "modality": "Recordings, development and aging",
+        "query": [
+          "coverage",
+          "--id",
+          "dm.T"
+        ]
+      }
+    }
+  }
+}

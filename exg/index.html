@@ -8,7 +8,7 @@
       name="description"
       content="Inspect four 200 Hz channels, compare signal quality, mark events and test a small cue decoder."
     />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-mVVVSoDOkXds4JPELq4ik/fAKnG6E7xdCasz2LL2Pgs=' 'sha256-fJjt5CZYRftSDNQJiilvf/VFnVY+8pBsIruRymkXMcw='; base-uri 'none'; form-action 'none'"><script>if(location.protocol==="http:"&&location.hostname==="brainwave.davidtphung.com")location.replace("https://brainwave.davidtphung.com"+location.pathname+location.search+location.hash)</script>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-ajGgXg3+frxRAdfs7kNF1aRlTr6z1mR8/slmUp/iIV4=' 'sha256-fJjt5CZYRftSDNQJiilvf/VFnVY+8pBsIruRymkXMcw='; base-uri 'none'; form-action 'none'"><script>if(location.protocol==="http:"&&location.hostname==="brainwave.davidtphung.com")location.replace("https://brainwave.davidtphung.com"+location.pathname+location.search+location.hash)</script>
     <style>
       * {
   box-sizing: border-box;
@@ -414,6 +414,201 @@ dialog p {
   }
 }
 
+.pulse {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(104px, 1fr)) 1.6fr auto;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 18px;
+  padding: 12px 20px;
+  border-block: 1px solid var(--edge);
+}
+.pulse small,
+.pulse b {
+  display: block;
+}
+.pulse small,
+.switch,
+#priorFields small,
+.pulsePlot {
+  font-size: 12px;
+  color: var(--muted);
+}
+.pulse b {
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  font-size: 23px;
+}
+.pulsePlot {
+  min-width: 0;
+}
+#timing {
+  display: block;
+  width: 100%;
+  height: 46px;
+}
+.lane .tag {
+  min-height: 16px;
+  margin-top: 1px;
+}
+.tag[data-flag='true'],
+td[data-flag='true'] {
+  color: #e6c496;
+}
+.switch {
+  margin-top: 9px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+input {
+  margin: 0;
+  accent-color: var(--detail);
+}
+textarea,
+pre {
+  display: block;
+  color: var(--fg);
+  background: #08080c;
+  border: 1px solid var(--edge);
+  padding: 10px;
+  border-radius: 9px;
+  font:
+    12px/1.55 ui-monospace,
+    monospace;
+  width: 100%;
+  margin-block: 8px;
+  resize: vertical;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+#setup select {
+  margin-top: 12px;
+}
+#setup p + p,
+#benchmark p {
+  margin-top: 8px;
+}
+#setup a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#benchmark {
+  width: min(94vw, 575px);
+}
+#benchmark p {
+  font-size: 12px;
+}
+#benchmark h3 .mini {
+  margin-left: 8px;
+}
+#benchmark .controls {
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+#benchmark .line {
+  color: var(--fg);
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: right;
+  font-size: 13px;
+  line-height: 1.25;
+}
+td,
+th {
+  padding: 7px 2px;
+  border-bottom: 1px solid var(--edge);
+  font-weight: 400;
+}
+th {
+  color: var(--muted);
+  font-size: 12px;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+#benchContext {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 730px) {
+  .pulse {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 10px 4px;
+  }
+  .pulse small {
+    font-size: 11px;
+  }
+  .pulse b {
+    font-size: 20px;
+  }
+  .pulsePlot {
+    grid-column: 1/3;
+  }
+  #inspectBench {
+    justify-self: end;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .pulsePlot canvas#timing {
+    height: 34px;
+  }
+}
+@media (max-width: 480px) {
+  dialog {
+    padding: 16px;
+  }
+  #benchmark table,
+  #benchmark th {
+    font-size: 11px;
+  }
+  #how {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+  #benchmark .controls button {
+    padding: 8px;
+  }
+}
+
+.baseline {
+  border-top: 1px solid var(--edge);
+  margin-top: 14px;
+  padding-top: 12px;
+}
+#elapsed {
+  margin: 10px 0;
+}
+#benchmark button {
+  white-space: nowrap;
+}
+@media (max-width: 400px) {
+  #benchmark {
+    padding: 12px;
+  }
+  #benchmark button {
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+  #benchmark h3 {
+    margin-top: 16px;
+  }
+  #benchmark p {
+    font-size: 11.5px;
+  }
+  #benchmark th,
+  #benchmark td {
+    font-size: 10.5px;
+  }
+  .baseline strong {
+    font-size: 12px;
+  }
+}
+
     </style>
   </head>
   <body data-source="SIMULATED">
@@ -436,7 +631,7 @@ dialog p {
       <div class="links">
         <a id="kit" href="https://brainwave.davidtphung.com/exg/Ganglion.zip"
           >Get kit code ↓</a
-        ><button id="how">Guide</button>
+        ><button id="how">Connect kit</button>
       </div>
     </header>
     <main>
@@ -453,6 +648,20 @@ dialog p {
         </div>
       </section>
       <p id="status" role="status"></p>
+      <section class="pulse" aria-label="Live benchmarks">
+        <div><small>Rate · Hz</small><b id="rate">—</b></div>
+        <div><small>Frame p95 · ms</small><b id="p95">—</b></div>
+        <div>
+          <small id="missingLabel">Missing · est.</small><b id="loss">—</b>
+        </div>
+        <div class="pulsePlot">
+          <canvas
+            id="timing"
+            aria-label="Last 80 browser delays in milliseconds"
+          ></canvas>
+        </div>
+        <button id="inspectBench">Benchmarks</button>
+      </section>
       <div class="columns">
         <div class="board">
           <div class="row bar">
@@ -506,9 +715,30 @@ dialog p {
           <section class="experiment">
             <div class="row">
               <h2>Muscle switch</h2>
-              <span class="mini">16 CUES</span>
+              <span class="mini" id="cueCount">16 CUES</span>
             </div>
             <p id="taskInfo"></p>
+            <div id="priorPanel">
+              <label class="switch"
+                ><input id="retest" type="checkbox" /> Retest a saved
+                threshold</label
+              >
+              <div id="priorFields" hidden>
+                <textarea
+                  id="prior"
+                  autocomplete="off"
+                  maxlength="4096"
+                  spellcheck="false"
+                  rows="2"
+                  aria-label="First scorecard or threshold in microvolts"
+                  placeholder="Paste scorecard JSON or threshold in µV"
+                ></textarea>
+                <small
+                  >Use the same setup. A number alone cannot verify the source
+                  or compare scores.</small
+                >
+              </div>
+            </div>
             <strong id="cue" role="status">Ready</strong>
             <progress
               id="progress"
@@ -533,12 +763,80 @@ dialog p {
         · Research and education only · No diagnosis or stimulation
       </footer>
     </main>
-    <dialog aria-labelledby="guide">
+    <dialog id="benchmark" aria-labelledby="benchTitle">
       <div class="row">
-        <h2 id="guide">Getting a useful signal</h2>
+        <h2 id="benchTitle">Stream benchmarks</h2>
+        <button id="dismiss">Close</button>
+      </div>
+      <p id="benchContext"></p>
+      <h3>Signal quality <span class="mini" id="bufferLen"></span></h3>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Input</th>
+            <th scope="col">RMS · µV</th>
+            <th scope="col">50 / 60 Hz</th>
+            <th scope="col">Now</th>
+            <th scope="col">Flagged</th>
+          </tr>
+        </thead>
+        <tbody id="comparison"></tbody>
+      </table>
+      <p>
+        Flagged counts use separate one-second windows. Line shares above 20%
+        and spans above 12× RMS are flagged for review. These checks cannot
+        establish electrode contact.
+      </p>
+      <h3>Timing <span class="mini">MS · LAST 600 BATCHES</span></h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Interval</th>
+            <th>p50</th>
+            <th>p95</th>
+            <th>Max</th>
+          </tr>
+        </thead>
+        <tbody id="times"></tbody>
+      </table>
+      <p id="timingNote"></p>
+      <h3>Continuity</h3>
+      <div class="line row">
+        <span id="lossResult"></span><span id="gapResult"></span>
+      </div>
+      <p id="deviceStats"></p>
+      <p id="lossNote"></p>
+      <div class="row controls">
+        <button id="drop" disabled>Drop 6 samples</button>
+        <button id="saveBench" disabled>Save report ↓</button>
+      </div>
+      <p id="injected" role="status"></p>
+      <div class="baseline">
+        <div class="row">
+          <strong>30-second run</strong
+          ><button id="freezeReport" disabled>Save first 30 s ↓</button>
+        </div>
+        <progress
+          id="elapsed"
+          aria-label="First 30 seconds received"
+          value="0"
+          max="30000"
+        ></progress>
+        <p id="benchHelp">
+          Start a session and keep this tab visible for 30 seconds.
+        </p>
+      </div>
+      <p>
+        Reports contain aggregate metrics. Keep them private. Nothing is
+        uploaded.
+      </p>
+    </dialog>
+    <dialog aria-labelledby="guide" id="setup">
+      <div class="row">
+        <h2 id="guide">Connect your Ganglion</h2>
         <button id="close">Close</button>
       </div>
-      <h3>01 · Establish the source</h3>
+      <h3>01 · Verify in OpenBCI GUI</h3>
       <p>
         The public demo generates four example traces. For your Ganglion,
         download the kit code and open its local viewer. Check the setup in
@@ -546,7 +844,48 @@ dialog p {
         manufacturer guidance. Use battery power only while connected to a
         person. Never charge the connected board.
       </p>
-      <h3>02 · Check quality before filtering</h3>
+      <p>
+        <a
+          href="https://docs.openbci.com/Ganglion/GanglionGS/"
+          target="_blank"
+          rel="noopener"
+          >OpenBCI setup and safety</a
+        >
+        ·
+        <a
+          href="https://brainwave.davidtphung.com/exg/Ganglion.zip"
+          target="_blank"
+          rel="noopener"
+          >Download kit ↓</a
+        >
+      </p>
+      <h3>02 · Run the local reader</h3>
+      <p>
+        Plug in the BLED112 dongle. Extract the ZIP. Open a terminal in its
+        folder with Python 3.11 or 3.12 installed.
+      </p>
+      <select id="platform" aria-label="Operating system">
+        <option value="posix">macOS or Linux</option>
+        <option value="windows">Windows PowerShell</option>
+      </select>
+      <pre id="commands"></pre>
+      <p>
+        Replace PORT with the BLED112 port from the list. Close the GUI first.
+      </p>
+      <pre id="connectLine"></pre>
+      <p>
+        Open <strong>http://127.0.0.1:8769/</strong> on that computer. Confirm
+        <strong>DEVICE</strong>, press Connect, and label inputs from your
+        actual wiring. The public page stays simulated.
+      </p>
+      <h3>03 · Inspect a quiet baseline</h3>
+      <p>
+        Record 30 seconds in a foreground tab. Open Benchmarks, inspect rate,
+        counter coverage and timing, then save the report before restarting.
+        Repeat after a reconnect. The dashboard measures timing through a
+        browser frame callback. Radio and screen delays require an independent
+        clock.
+      </p>
       <p>
         Compare quiet windows with the same scale and channel reference. Mark a
         blink or motion to see how much it changes the trace. Check loose leads
@@ -554,7 +893,7 @@ dialog p {
         indicate interference. They do not establish its cause. Keep raw
         recordings intact.
       </p>
-      <h3>03 · Read the plots</h3>
+      <h3>04 · Read the plots</h3>
       <p>
         Each trace is centered on its own mean for display. Auto scales each
         independently. Use one fixed scale to compare amplitudes. The inspector
@@ -563,13 +902,15 @@ dialog p {
         one second. The displayed peak is approximate. Voltage alone cannot
         identify its tissue source.
       </p>
-      <h3>04 · Test a switch</h3>
+      <h3>05 · Test a switch</h3>
       <p>
         Use a channel you know is muscle EMG. For a simulation hold Space or the
         Hold button on Activate. Release on Rest. The first eight cues calibrate
         a threshold, then the next eight test it. Each two-second trial ignores
-        the first half second. Predictions measure agreement with cues. Only the
-        display is controlled. No output goes to a device.
+        the first half second. Predictions measure agreement with cues. To test
+        drift, save a scorecard, then paste it in Retest on a later run. The
+        threshold stays fixed for eight new cues. Only the display is
+        controlled. No output goes to a device.
       </p>
       <h3>Limits and privacy</h3>
       <p>
@@ -585,10 +926,11 @@ dialog p {
         >.
       </p>
     </dialog>
-    <script>(()=>{function te(e,t){let s=e.length;for(let r=1,n=0;r<s;r++){let i=s>>>1;for(;n&i;)n^=i,i>>>=1;if(n^=i,r<n){let c=e[r];e[r]=e[n],e[n]=c}}for(let r=2;r<=s;r*=2){let n=r/2,i=-2*Math.PI/r,c=Math.cos(i),h=Math.sin(i);for(let d=0;d<s;d+=r){let a=1,u=0;for(let m=d;m<d+n;m++){let g=m+n,E=a*e[g]-u*t[g],G=a*t[g]+u*e[g];e[g]=e[m]-E,t[g]=t[m]-G,e[m]+=E,t[m]+=G;let l=a*c-u*h;u=u*c+a*h,a=l}}}}function $(e,t=200){if(!Array.isArray(e)&&!(ArrayBuffer.isView(e)&&Number.isInteger(e.length)))throw new TypeError("Expected an array or numeric typed array");if(!Number.isFinite(t)||t<=0)throw new RangeError("Expected a positive sample rate");let s=e.length,r=Array(101).fill(0),n={mean:0,rms:0,pp:0,line50:0,line60:0,peakHz:null,spectrum:r,flat:!0};if(!s)return n;let i=1/0,c=-1/0;for(let l=0;l<s;l++){let w=e[l];if(!Number.isFinite(w))throw new TypeError("Expected finite numeric samples");i=Math.min(i,w),c=Math.max(c,w)}if(n.mean=i,i===c)return n;let h=c-i;if(!Number.isFinite(h))throw new RangeError("Sample span exceeds numeric range");n.pp=h,n.flat=!1;let d=0;for(let l=0;l<s;l++)d+=(e[l]-i)/h;d/=s,n.mean=i+d*h;let a=0;if(s>=t)for(a=2;a<2*s;)a*=2;let u=new Float64Array(a),m=0;for(let l=0;l<s;l++){let w=(e[l]-i)/h-d;m+=w*w,a&&(u[l]=w*(.5-.5*Math.cos(2*Math.PI*(l+.5)/s)))}if(n.rms=h*Math.sqrt(m/s),!a)return n;let g=new Float64Array(a);te(u,g);let E=0,G=0;for(let l=1;l<=a/2;l++){let w=l*t/a,C=(u[l]**2+g[l]**2)*(l===a/2?1:2);E+=C,Math.abs(w-50)<=1&&(n.line50+=C),Math.abs(w-60)<=1&&(n.line60+=C);let F=Math.round(w);F<=100&&(r[F]+=C),C>G&&(G=C,n.peakHz=F||w)}if(E>0){n.line50/=E,n.line60/=E;for(let l=0;l<r.length;l++)r[l]/=E}return n}function J(e){let t=Array.from({length:8},(s,r)=>r%2?"activate":"rest");for(let s=t.length-1;s>0;s--){e=48271*e%2147483647;let r=Math.floor(e/2147483647*(s+1)),n=t[s];t[s]=t[r],t[r]=n}return t}var D=[...J(202),...J(203)],O=class{#e=0;#t=0;#n=0;#i=0;#r=0;#s=1/0;#l=null;#a=!1;#c="";#o={correct:0,total:0,fp:0,fn:0};get state(){return{phase:this.#a?"complete":this.#e<8?"calibration":"test",cue:D[this.#e],trial:this.#e+1,progress:this.#t/400,score:this.#a&&!this.#c?{...this.#o}:null,threshold:this.#l,valid:!this.#c,reason:this.#c}}#h(t){this.#c=t,this.#a=!0,this.#l=null,this.#n=this.#i=0}feed(t){if(this.#a)return;if(!Number.isFinite(t)||Math.abs(t)>2e4)return this.#h("Invalid sample. Check the input and restart.");if(this.#t++,this.#t<=100)return;let s=t-this.#n;if(this.#n+=s/(this.#t-100),this.#i+=s*(t-this.#n),this.#t<400)return;let r=Math.sqrt(this.#i/300);if(this.#n=this.#i=0,!(r>0))return this.#h("Flat signal. Check the selected channel and restart.");let n=D[this.#e]==="activate";if(this.#e<8){if(n?this.#s=Math.min(this.#s,r):this.#r=Math.max(this.#r,r),this.#e===7){if(this.#s<1.5*this.#r||this.#s-this.#r<3)return this.#h("Rest and activation were too similar. Check the channel and retry.");this.#l=(this.#r+this.#s)/2}}else{let i=r>=this.#l;this.#o.total++,i===n?this.#o.correct++:i?this.#o.fp++:this.#o.fn++}this.#e===D.length-1?this.#a=!0:(this.#e++,this.#t=0)}};var o=e=>document.getElementById(e),N=document.body.dataset.source,k=N==="SIMULATED",q=N==="FILE REPLAY",v=200,Y=!1,X=o("start"),p=[],x=[],W=[],_=k?["EEG","EEG","ECG","EMG"]:["ExG","ExG","ExG","ExG"],j=0,M=800,y=0,K=0,b=null,V=!1,I=null,H,B=0,f=(e,t)=>{o(e).textContent=t},U=e=>f("status",e),L=()=>I&&I.state.phase!=="complete",P=e=>Number(e.toFixed(1)).toLocaleString("en-US");f("source",N);U(k?"Generated examples only. Start to see four channels. No board is connected.":q?"OpenBCI GUI file replay. Check the channel labels before interpreting.":"OpenBCI Ganglion \xB7 Close the GUI and check your battery-powered setup before starting.");X.textContent=k?"Start demo":q?"Replay":"Connect";Y&&(o("kit").hidden=!0);f("taskInfo",q?"Use a live or simulated session for this timed exercise.":k?"Practice on CH 4. Hold Space during Activate, release on Rest. This is a simulated switch.":"Label one known muscle channel EMG and select it. Alternate between comfortable activation and rest. No external control.");for(let e=0;e<4;e++){let t=document.createElement("div");t.className="lane",t.innerHTML=`<div><button>CH ${e+1}</button><select aria-label="Channel ${e+1} label">${["ExG","EEG","EMG","ECG","EOG"].map(n=>"<option>"+n+"</option>").join("")}</select><small>Waiting</small></div>
- <canvas class="trace" aria-label="Channel ${e+1} centered voltage"></canvas>`;let s=t.querySelector("select"),r=t.querySelector("canvas");s.value=_[e],s.disabled=k,s.onchange=()=>{_[e]=s.value,A("Channel label changed. Restart calibration."),p.length=0,x.length=0,z(e)},t.querySelector("button").onclick=r.onclick=()=>z(e),o("lanes").append(t),W.push(t)}function z(e){L()&&H!==e&&A("Channel changed. Restart the task."),j=e,W.forEach((t,s)=>{t.classList.toggle("current",e===s),t.querySelector("button").setAttribute("aria-pressed",e===s)}),f("selected","CH "+(e+1)),S()}function Q(e){let t=Math.min(devicePixelRatio,2),s=e.clientWidth,r=e.clientHeight;(e.width!==Math.round(s*t)||e.height!==Math.round(r*t))&&(e.width=Math.round(s*t),e.height=Math.round(r*t));let n=e.getContext("2d");return n.setTransform(t,0,0,t,0,0),n.clearRect(0,0,s,r),{g:n,w:s,h:r}}function ne(e,t,s,r){let{g:n,w:i,h:c}=Q(e.querySelector("canvas"));for(let a=0;a<M/v+1;a++)n.fillStyle="#ffffff0c",n.fillRect(i*a*v/M,0,1,c);if(n.fillStyle="#ffffff21",n.fillRect(0,c/2,i,1),!t.length){e.querySelector("small").textContent="Waiting";return}let h=+o("gain").value||Math.max(5,...t.map(a=>Math.abs(a-s.mean)))*1.09,d=!1;n.strokeStyle=r===j?"#98abff":"#d9dbe8",n.lineWidth=1.35,n.beginPath(),t.forEach((a,u)=>{let m=(a-s.mean)/h;Math.abs(m)>1&&(d=!0),n.lineTo(i*(M-t.length+u)/(M-1),c/2-m*c*.48)}),n.stroke();for(let a of x)a>=y-t.length&&(n.fillStyle="#e6c496",n.fillRect(i*(M-y+a)/(M-1),0,1.5,c));e.querySelector("small").textContent=d?"Off scale":s.flat?"No variation":"\xB1"+P(h)+" \xB5V"}function S(){let e;W.forEach((c,h)=>{let d=p.slice(-M).map(u=>u.a[h]),a=$(d,v);ne(c,d,a,h),h===j&&(e=a)});let{g:t,w:s,h:r}=Q(o("power")),n=Math.max(...e.spectrum,1e-8);e.spectrum.forEach((c,h)=>{let d=r*.94*Math.sqrt(c/n);t.fillStyle=Math.abs(h-50)<=1||Math.abs(h-60)<=1?"#cacbd5":"#8c9ffd",t.fillRect(h*s/101,r-d,Math.max(1,s/101-1),d)});let i=p.length>=v&&e.peakHz!==null;f("rms",p.length?P(e.rms):"\u2014"),f("range",p.length?P(e.pp):"\u2014"),f("peak",i?P(e.peakHz):"\u2014");for(let c of[50,60])f("p"+c,i?(e["line"+c]*100).toFixed(1)+"%":"\u2014");f("interpret",p.length?p.length<v?"Collecting the first second\u2026":e.flat?"Flat window. Check the channel and reference.":Math.max(e.line50,e.line60)>.2?"Strong line-band component. Compare a quiet window and check the reference.":"Shares show relative power within \xB11 Hz. Bars use a square-root scale.":"Select a trace to inspect its spectrum."),f("count",y.toLocaleString("en-US")+" samples"),f("markers",x.filter(c=>c>=y-Math.min(p.length,M)).length+" markers"),f("gaps",K+" interruptions"),f("span",M/v),o("mark").disabled=!b||!p.length,o("csv").disabled=!p.length,o("task").disabled=!b||q||p.length<v||!k&&_[j]!=="EMG",o("hold").disabled=!L()||!k,o("hold").hidden=!k}function A(e=""){I=null,T(!1),o("progress").value=0,o("report").hidden=!0,f("score",e),f("cue","Ready"),f("task","Begin task")}function Z(){if(!I)return;let e=I.state;f("task",e.phase==="complete"?"Try again":"Cancel"),e.phase==="complete"?(T(!1),f("cue",e.valid?e.score.correct+" / 8 correct":"No score"),f("score",e.valid?"False alarms "+e.score.fp+" \xB7 Misses "+e.score.fn+" \xB7 "+P(e.threshold)+" \xB5V threshold. Agreement with prompts only.":e.reason),o("progress").value=1,o("report").hidden=!e.valid):(f("cue",e.cue==="activate"?"Activate":"Rest"),f("score",(e.phase==="test"?"Test":"Calibration")+" \xB7 "+e.trial+" / 16 \xB7 CH "+(H+1)),o("progress").value=e.progress)}o("task").onclick=()=>{L()?A("Canceled. No score."):(k&&z(3),H=j,A(),I=new O,Z()),S()};function T(e){V=!!(e&&k&&L()),o("hold").classList.toggle("down",V)}o("hold").onpointerdown=e=>{e.target.setPointerCapture(e.pointerId),T(!0)};for(let e of["pointerup","pointercancel","lostpointercapture"])o("hold").addEventListener(e,()=>T(!1));window.addEventListener("blur",()=>T(!1));window.addEventListener("keydown",e=>{o("how").disabled||o("guide").closest("dialog").open||(e.code==="Space"&&L()&&k&&(e.preventDefault(),T(!0)),e.code==="KeyM"&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&o("mark").click())});window.addEventListener("keyup",e=>{e.code==="Space"&&T(!1)});o("mark").onclick=()=>{p.length&&x.at(-1)!==y-1&&(x.push(y-1),S())};function ee(e,t,s){let r=document.createElement("a");r.href=URL.createObjectURL(new Blob([s],{type:t})),r.download="Brainwave-"+N.replace(" ","-")+"-"+e,r.click(),setTimeout(()=>URL.revokeObjectURL(r.href),1200)}o("report").onclick=()=>{let{score:e,threshold:t}=I.state;ee("cue.json","application/json",JSON.stringify({mode:N,task:"Fixed schedule cue agreement",channel:H+1,hz:v,training:8,test:8,thresholdUv:t,score:e,limits:"Same-session cue agreement only. No intent inference."},null,2))};o("csv").onclick=()=>{let e=["mode,index,nominal_s,source_unix_s,marker,"+_.map((t,s)=>"CH"+(s+1)+"_"+t+"_uV").join(",")];for(let t of p.slice(-M))e.push([N,t.n,t.n/v,t.stamp??"",+x.includes(t.n),...t.a].join(","));ee("window.csv","text/csv",e.join(`
-`))};function re(e){let t=performance.now();if(e.first!==y||!Array.isArray(e.rows)||e.rows.length>400)throw Error("Sequence mismatch");if(e.rows.length){(e.gap||t-B>500&&y>0||e.rows.length>50)&&(K++,p.length=0,x.length=0,A("Timing interruption. Start a new task.")),B=t;for(let[s,r]of e.rows.entries()){if(!Array.isArray(r)||r.length!==4||!r.every(Number.isFinite))throw Error("Invalid row");V&&(r[3]+=48*Math.sin(2*Math.PI*34*y/v)),L()&&I.feed(r[H]),p.push({n:y++,a:r,stamp:e.clock?.[s]})}for(p.length>1600&&p.splice(0,p.length-1600);x.length&&x[0]<y-1600;)x.shift();Z(),S()}}function R(e){b&&(b.abort(),b=null,L()&&A("Interrupted. No score."),document.body.dataset.active="false",f("start",q?"Replay":k?"Start demo":"Connect"),U(e),S())}async function se(){if(b){R("Stopped. The last window remains in memory until you restart or close this tab.");return}let e=b=new AbortController;f("start","Stop"),U("Waiting for the first samples\u2026"),y=K=p.length=x.length=0,A(),S();let t=!1;B=performance.now();let s=setInterval(()=>{e===b&&performance.now()-B>(t?5500:2e4)&&R("No recent data. Check the source and reconnect.")},500),r=n=>{e===b&&(re(n),!t&&y&&(t=!0,document.body.dataset.active="true",U(k?"SIMULATED \xB7 No device data. Change the scale, add a marker or run the muscle switch.":q?"FILE REPLAY \xB7 Values from your file. Source and channel labels require your verification.":"DEVICE \xB7 Ganglion readings. Label channels using your setup. No origin is inferred.")))};try{if(!Y){let d=performance.now(),a=247,u=()=>(a=Math.imul(a,1664525)+1013904223>>>0)/4294967296-.5;for(;e===b;){if(await new Promise(E=>setTimeout(E,50)),e!==b)return;let m=Math.min(30,Math.floor((performance.now()-d)*.2)-y);if(m<1)continue;let g=Array.from({length:m},(E,G)=>{let l=(y+G)/v,w=F=>Math.sin(Math.PI*2*l*F),C=l%.82-.27;return[17*w(10)+4*w(4)+u()*9,12*w(9)+6*w(60)+u()*9,540*Math.exp(-.5*(C/.013)**2)-138*Math.exp(-.5*((C-.027)/.017)**2)+89*Math.exp(-.5*((C-.25)/.061)**2)+u()*21,3*w(31)+u()*6]});r({first:y,rows:g})}return}let n=await fetch("/stream",{method:"POST",headers:{"X-Brainwave":"local-1"},signal:e.signal,cache:"no-store"});if(n.status===409){R("Already in use. Stop the stream in the other tab.");return}if(!n.ok)throw Error("Connection error");let i=n.body.pipeThrough(new TextDecoderStream).getReader(),c="",h=!1;for(;e===b;){let{value:d,done:a}=await i.read();if(e!==b)return;if(a)throw Error("Unexpected end");c+=d;let u=c.split(`
-`);c=u.pop();for(let m of u){let g=JSON.parse(m);if(h)if(g.error){R(g.error);return}else if(g.end===y){R("End of replay.");return}else r(g);else{if(g.mode!==N||g.hz!==v)throw Error("Wrong source");h=!0}}}}catch{e===b&&R("Stream stopped. Check the local companion, driver, adapter and battery. No simulated fallback.")}finally{clearInterval(s)}}X.onclick=se;o("how").onclick=()=>{L()&&A("Guide opened. Restart the task."),o("guide").closest("dialog").showModal()};o("close").onclick=()=>o("guide").closest("dialog").close();o("window").onchange=()=>{M=parseInt(o("window").value,10)*v,S()};o("gain").onchange=S;new ResizeObserver(S).observe(o("lanes"));window.addEventListener("pagehide",()=>R("Disconnected."));document.addEventListener("visibilitychange",()=>{document.hidden&&R("Paused when this tab went out of view. Restart to reconnect.")});z(0);})();
+    <script>(()=>{function Ie(e,t){let n=e.length;for(let i=1,s=0;i<n;i++){let a=n>>>1;for(;s&a;)s^=a,a>>>=1;if(s^=a,i<s){let c=e[i];e[i]=e[s],e[s]=c}}for(let i=2;i<=n;i*=2){let s=i/2,a=-2*Math.PI/i,c=Math.cos(a),r=Math.sin(a);for(let h=0;h<n;h+=i){let l=1,f=0;for(let m=h;m<h+s;m++){let u=m+s,g=l*e[u]-f*t[u],E=l*t[u]+f*e[u];e[u]=e[m]-g,t[u]=t[m]-E,e[m]+=g,t[m]+=E;let d=l*c-f*r;f=f*c+l*r,l=d}}}}function ee(e,t=200){if(!Array.isArray(e)&&!(ArrayBuffer.isView(e)&&Number.isInteger(e.length)))throw new TypeError("Expected an array or numeric typed array");if(!Number.isFinite(t)||t<=0)throw new RangeError("Expected a positive sample rate");let n=e.length,i=Array(101).fill(0),s={mean:0,rms:0,pp:0,line50:0,line60:0,peakHz:null,spectrum:i,flat:!0};if(!n)return s;let a=1/0,c=-1/0;for(let d=0;d<n;d++){let b=e[d];if(!Number.isFinite(b))throw new TypeError("Expected finite numeric samples");a=Math.min(a,b),c=Math.max(c,b)}if(s.mean=a,a===c)return s;let r=c-a;if(!Number.isFinite(r))throw new RangeError("Sample span exceeds numeric range");s.pp=r,s.flat=!1;let h=0;for(let d=0;d<n;d++)h+=(e[d]-a)/r;h/=n,s.mean=a+h*r;let l=0;if(n>=t)for(l=2;l<2*n;)l*=2;let f=new Float64Array(l),m=0;for(let d=0;d<n;d++){let b=(e[d]-a)/r-h;m+=b*b,l&&(f[d]=b*(.5-.5*Math.cos(2*Math.PI*(d+.5)/n)))}if(s.rms=r*Math.sqrt(m/n),!l)return s;let u=new Float64Array(l);Ie(f,u);let g=0,E=0;for(let d=1;d<=l/2;d++){let b=d*t/l,x=(f[d]**2+u[d]**2)*(d===l/2?1:2);g+=x,Math.abs(b-50)<=1&&(s.line50+=x),Math.abs(b-60)<=1&&(s.line60+=x);let G=Math.round(b);G<=100&&(i[G]+=x),x>E&&(E=x,s.peakHz=G||b)}if(g>0){s.line50/=g,s.line60/=g;for(let d=0;d<i.length;d++)i[d]/=g}return s}var Te=600;function te(e,t){e.push(t),e.length>Te&&e.shift()}function ne(e){let t=[...e].sort((n,i)=>n-i);return{n:e.length,p50:t[Math.ceil(e.length/2)-1]??null,p95:e.length>=20?t[Math.ceil(e.length*.95)-1]:null,max:t.at(-1)??null}}function he(e,t,n){let i=t>=200&&e.peakHz!==null,s=[];if(t<200)s.push("Collecting");else if(e.flat)s.push("Flat");else if(!i)s.push("No spectrum");else{for(let a of[50,60])e["line"+a]>.2&&s.push(a+" Hz");e.pp>12*e.rms&&s.push("Transient")}return n>0&&e.pp>2*n&&s.push("Off scale"),{rmsUv:t?e.rms:null,spanUv:t?e.pp:null,peakHz:i?e.peakHz:null,line50:i?e.line50:null,line60:i?e.line60:null,flags:s}}var $=class{#e;#t=null;#n=null;#i=0;#a=0;#s=0;#l=0;#c=0;#r=null;#h=[];#o=[];#f=[];#d=[];#u=0;#m=0;constructor(t){if(!["SIMULATED","DEVICE","FILE REPLAY"].includes(t))throw Error("Bad source");this.#e=t}batch({at:t,rows:n,injected:i=0,interrupted:s=!1,stats:a}){if(!Number.isFinite(t)||this.#n!==null&&t<this.#n||!Number.isInteger(n)||n<0||!Number.isInteger(i)||i<0||i>0&&this.#e!=="SIMULATED")throw Error("Bad batch");if(this.#e==="DEVICE"){if(a&&a.samples!==this.#s+n)throw Error("Backend count mismatch");this.#r=a?Object.fromEntries(["samples","firmware","packets","checkedTransitions","missingPackets","missingSamples","ambiguous","pending","confidence","elapsedMs","hostHz","maxPollMs","sameTimestamp","clockGaps","maxClockGapMs"].map(c=>{let r=a[c];return[c,Number.isFinite(r)||typeof r=="boolean"||c==="confidence"&&["warming","inferred","uncertain"].includes(r)?r:null]})):null}n+i!==0&&(this.#s+=n,this.#l+=i,this.#m++,s&&this.#c++,this.#t===null&&(this.#t=t,this.#i=n,this.#a=i),this.#n!==null&&te(this.#h,t-this.#n),this.#n=t)}frame(t,n,i,s=i){if(!Number.isFinite(n-t)||n<t)throw Error("Bad frame time");te(this.#o,n-t),this.#e==="DEVICE"&&(Number.isFinite(i)&&Number.isFinite(s)&&i>=0&&i<=s&&s<=1e4?(te(this.#f,i),te(this.#d,s)):this.#u++)}get elapsedMs(){return this.#t===null?0:this.#n-this.#t}get recent(){return this.#o.slice(-80)}snapshot(){let t=this.#t===null?0:this.#n-this.#t,n=this.#e==="SIMULATED",i=this.#r?.confidence==="inferred",s=n?this.#l:i?this.#r.missingSamples:null,a=this.#r?.confidence;return{schema:"brainwave.exg.benchmark/1",source:this.#e,targetHz:200,samplesPerChannel:this.#s,batches:this.#m,elapsedMs:t,receivedHz:t>=1e3?(this.#s-this.#i)*1e3/t:null,generatedHz:n&&t>=1e3?(this.#s+this.#l-this.#i-this.#a)*1e3/t:null,missingSamplesPerChannel:s,missingFraction:s!==null&&this.#s+s>0?s/(this.#s+s):null,lossBasis:n?"injected":this.#e==="FILE REPLAY"?"unavailable":a??"unavailable",interruptions:this.#c,batchIntervalMs:ne(this.#h),arrivalToFrameMs:ne(this.#o),latestDriverToFrameMs:this.#u?null:ne(this.#f),oldestDriverToFrameMs:this.#u?null:ne(this.#d),invalidAgeCount:this.#u,device:this.#r,limits:"Nearest-rank p95 after 20 observations, last 600 batches. Times to browser animation callback exclude display scanout. Device ages use host timestamps. No electrode latency measurement. Missing counts on device are estimates."}}},Y=class{#e=[];#t=Array.from({length:4},()=>({windows:0,flat:0,line50:0,line60:0,transient:0,flagged:0}));#n=0;split(t=0){this.#n+=this.#e.length+t,this.#e=[]}feed(t){this.#e.push(t),this.#e.length===200&&(this.#t.forEach((n,i)=>{let s=he(ee(this.#e.map(a=>a[i])),200,0);n.windows++,s.flags.includes("Flat")&&n.flat++,s.flags.includes("50 Hz")&&n.line50++,s.flags.includes("60 Hz")&&n.line60++,s.flags.includes("Transient")&&n.transient++,s.flags.length&&n.flagged++}),this.#e=[])}snapshot(){return{size:200,unscored:this.#n+this.#e.length,channels:this.#t.map((t,n)=>({...t,channel:n+1}))}}};var R=e=>document.getElementById(e),k=(e,t)=>{let n=R(e);n.textContent!==String(t)&&(n.textContent=t)},U=e=>Number.isFinite(e)?e.toFixed(1):"\u2014",ge=e=>e===null?"\u2014":Math.round(100*e)+"%";function we(e,t){let n=R(e);t.forEach((i,s)=>{let a=n.rows[s]||n.insertRow();i.forEach((c,r)=>{let h=a.cells[r]||a.insertCell();h.textContent!==c&&(h.textContent=c),h.dataset.flag=e==="comparison"&&r===3&&c!=="\u2014"&&c!=="Collecting"})})}function be(e,t,n,i,s,a,c){let r=e.snapshot(),h=r.source==="SIMULATED",l=r.source==="DEVICE";k("rate",U(r.receivedHz)),k("p95",U(r.arrivalToFrameMs.p95)),k("missingLabel",h?"Drop test \xB7 samples":l?"Missing \xB7 est.":"Missing \xB7 unknown"),k("loss",r.samplesPerChannel?r.missingSamplesPerChannel??"\u2014":"\u2014");let f=R("timing"),m=f.clientWidth,u=f.clientHeight,g=Math.min(devicePixelRatio,2);(f.width!==Math.round(m*g)||f.height!==Math.round(u*g))&&(f.width=Math.round(m*g),f.height=Math.round(u*g));let E=f.getContext("2d");E.setTransform(g,0,0,g,0,0),E.clearRect(0,0,m,u);let d=e.recent,b=Math.max(25,...d);for(let T=0;T<80;T++){let I=d[d.length-80+T],pe=I===void 0?2:Math.max(2,(u-3)*I/b);E.fillStyle=I===void 0?"#ffffff24":I>50?"#e6c496":"#8190fc",E.fillRect(m*T/80,u-pe-1,Math.max(1,m/80*.62),pe)}if(R("drop").hidden=!h,R("drop").disabled=!i||s||!r.samplesPerChannel,R("saveBench").disabled=!r.samplesPerChannel,!R("benchmark").open)return;R("elapsed").value=r.elapsedMs,R("freezeReport").disabled=!c,k("benchHelp",c?"First "+(c.elapsedMs/1e3).toFixed(2)+" seconds held in memory. Save before restarting.":i?"Keep this tab visible. The first 30 seconds will be held until restart.":"Start a new session to capture a 30-second report."),k("benchContext",r.source+" \xB7 "+(r.elapsedMs/1e3).toFixed(1)+" s \xB7 "+r.samplesPerChannel.toLocaleString("en-US")+" samples per channel \xB7 "+r.batches+" batches"),k("bufferLen",(n/200).toFixed(1)+" S WINDOW"),we("comparison",t.map((T,I)=>["CH "+(I+1),U(T.rmsUv),ge(T.line50)+" / "+ge(T.line60),T.flags.join(" \xB7 ")||"\u2014",a.channels[I].flagged+"/"+a.channels[I].windows]));let x=[["Batch spacing",r.batchIntervalMs],["Browser to frame",r.arrivalToFrameMs]];l&&x.push(["Newest stamp to frame",r.latestDriverToFrameMs],["Oldest stamp to frame",r.oldestDriverToFrameMs]),we("times",x.map(([T,I])=>[T,U(I?.p50),U(I?.p95),U(I?.max)])),k("timingNote","p95 appears after 20 batches. Timing ends at the next browser animation callback, before display scanout."+(l?r.invalidAgeCount?" Host clocks disagree. Age withheld.":" The driver stamps data on the host. Electrode and radio delay are unknown.":" No live device latency is measured."));let G=r.missingSamplesPerChannel;k("lossResult",G===null?"Loss unavailable":(h?"Injected ":"Estimated ")+G+" missing"+(r.missingFraction===null?"":" \xB7 "+(100*r.missingFraction).toFixed(2)+"%")),k("gapResult",r.interruptions+(r.interruptions===1?" break":" breaks"));let H=r.device;k("deviceStats",H?"Firmware "+(H.firmware??"unknown")+" \xB7 "+U(H.hostHz)+" Hz host rate \xB7 "+U(H.maxPollMs)+" ms longest poll \xB7 "+H.checkedTransitions+" transitions \xB7 "+H.sameTimestamp+" timestamp repeats \xB7 "+H.clockGaps+" clock breaks \xB7 "+H.ambiguous+" ambiguities.":""),k("lossNote",h?"Drop six generated samples to test how the desk detects a break and starts a fresh window. No radio is involved.":l?{inferred:"Estimates use short forward skips in paired Ganglion counters. An intact sequence cannot exclude all losses.",warming:"Collecting complete packet groups. Pairs can span driver reads.",uncertain:"Firmware or counter sequence is uncertain. Reconnect for a fresh run."}[r.lossBasis]||"Waiting for Ganglion counter data.":"Replay uses nominal timing. Missing sample counts are unknown.")}function fe(){let e=R("platform").value==="windows",t=e?String.raw`.venv\Scripts\python.exe`:"python";k("commands",[(e?"py -3.12":"python3")+" -m venv .venv",...e?[]:["source .venv/bin/activate"],t+" -m pip install -r requirements.txt",t+" ganglion.py --list"].join(`
+`)),k("connectLine",t+" ganglion.py --port PORT")}function de(e){let t=Array.from({length:8},(n,i)=>i%2?"activate":"rest");for(let n=t.length-1;n>0;n--){e=48271*e%2147483647;let i=Math.floor(e/2147483647*(n+1)),s=t[n];t[n]=t[i],t[i]=s}return t}var Fe=[...de(202),...de(203)],Ne=de(211);function ve(e){if(!Number.isFinite(e)||e<3/2||e>16666.666666666668+1e-9)throw new Error("Use the original full-precision threshold in \xB5V.");return e}function ye({mode:e,channel:t}){if(!Number.isInteger(t)||t<1||t>4||!(e==="DEVICE"||e==="SIMULATED"&&t===4))throw new Error("Expected a device channel or simulated channel 4.")}function Re(e,t){if(t!==void 0&&ye(t),typeof e=="string"){if(e.length>4096)throw new Error("Cue scorecard too large.");let c=e.trim();if(/^\+?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(c))e=Number(c);else try{e=JSON.parse(c)}catch{throw new Error("Paste a threshold in \xB5V or the first cue scorecard.")}}if(typeof e=="number")return{threshold:ve(e),baseline:null};if(!e||typeof e!="object"||Array.isArray(e)||e.hz!==200||e.training!==8||e.test!==8||e.frozen||e.invalid||e.valid===!1)throw new Error("Expected a valid 200 Hz scorecard with 8 training and 8 test cues.");if(ye(e),t&&(e.mode!==t.mode||e.channel!==t.channel))throw new Error("Use the same source mode and channel as the first run.");let{correct:n,total:i,fp:s,fn:a}=e.score??{};if(i!==8||![n,s,a].every(c=>Number.isInteger(c)&&c>=0)||s>8/2||a>8/2||n+s+a!==i)throw new Error("Expected a complete first score with four cues per class.");return{threshold:ve(e.thresholdUv),baseline:{correct:n,total:i,fp:s,fn:a}}}var X=class{#e=Fe;#t=8;#n=null;#i=0;#a=0;#s=0;#l=0;#c=0;#r=1/0;#h=null;#o=!1;#f="";#d={correct:0,total:0,fp:0,fn:0};constructor(t,n){if(t===void 0)return;let{threshold:i,baseline:s}=Re(t,n);this.#e=Ne,this.#t=0,this.#h=i,this.#n=s}get state(){let t=this.#o&&!this.#f?{...this.#d}:null,n=this.#n&&{...this.#n},i=t&&n?{correct:t.correct-n.correct,fp:t.fp-n.fp,fn:t.fn-n.fn,accuracyPoints:100*(t.correct-n.correct)/8}:null;return{phase:this.#o?"complete":this.#i<this.#t?"calibration":"test",cue:this.#e[this.#i],trial:this.#i+1,totalTrials:this.#e.length,frozen:this.#t===0,progress:this.#a/400,score:t,baseline:n,delta:i,threshold:this.#h,valid:!this.#f,invalid:this.#f?1:0,reason:this.#f}}#u(t){this.#f=t,this.#o=!0,this.#h=null,this.#s=this.#l=0}feed(t){if(this.#o)return;if(!Number.isFinite(t)||Math.abs(t)>2e4)return this.#u("Invalid sample. Check the input and restart.");if(this.#a++,this.#a<=100)return;let n=t-this.#s;if(this.#s+=n/(this.#a-100),this.#l+=n*(t-this.#s),this.#a<400)return;let i=Math.sqrt(this.#l/300);if(this.#s=this.#l=0,!(i>0))return this.#u("Flat signal. Check the selected channel and restart.");let s=this.#e[this.#i]==="activate";if(this.#i<this.#t){if(s?this.#r=Math.min(this.#r,i):this.#c=Math.max(this.#c,i),this.#i===this.#t-1){if(this.#r<1.5*this.#c||this.#r-this.#c<3)return this.#u("Rest and activation were too similar. Check the channel and retry.");this.#h=(this.#c+this.#r)/2}}else{let a=i>=this.#h;this.#d.total++,a===s?this.#d.correct++:a?this.#d.fp++:this.#d.fn++}this.#i===this.#e.length-1?this.#o=!0:(this.#i++,this.#a=0)}};var o=e=>document.getElementById(e),A=document.body.dataset.source,y=A==="SIMULATED",O=A==="FILE REPLAY",M=200,Ee=!1,ke=o("start"),w=[],F=[],me=[],Q=y?["EEG","EEG","ECG","EMG"]:["ExG","ExG","ExG","ExG"],z=new $(A),se=[],_=!1,j=0,q=new Y,J=null,Me=-1/0,K=0,C=800,S=0,ie=0,v=null,ue=!1,D=null,Z,re=0,p=(e,t)=>{let n=o(e);n.textContent!==String(t)&&(n.textContent=t)},ae=e=>p("status",e),N=()=>D&&D.state.phase!=="complete",W=e=>Number(e.toFixed(1)).toLocaleString("en-US");p("source",A);ae(y?"Generated examples only. Start to see four channels. No board is connected.":O?"OpenBCI GUI file replay. Check the channel labels before interpreting.":"OpenBCI Ganglion \xB7 Close the GUI and check your battery-powered setup before starting.");ke.textContent=y?"Start demo":O?"Replay":"Connect";Ee&&(o("kit").hidden=!0);o("priorPanel").hidden=O;o("retest").onchange=()=>{L(),o("priorFields").hidden=!o("retest").checked,p("cueCount",o("retest").checked?"8 CUES":"16 CUES"),P()};o("platform").onchange=fe;fe();p("taskInfo",O?"Use a live or simulated session for this timed exercise.":y?"Practice on CH 4. Hold Space during Activate, release on Rest. This is a simulated switch.":"Label one known muscle channel EMG and select it. Alternate between comfortable activation and rest. No external control.");for(let e=0;e<4;e++){let t=document.createElement("div");t.className="lane",t.innerHTML=`<div><button>CH ${e+1}</button><select aria-label="Channel ${e+1} label">${["ExG","EEG","EMG","ECG","EOG"].map(s=>"<option>"+s+"</option>").join("")}</select><small>Waiting</small><small class="tag"></small></div>
+ <canvas class="trace" aria-label="Channel ${e+1} centered voltage"></canvas>`;let n=t.querySelector("select"),i=t.querySelector("canvas");n.value=Q[e],n.disabled=y,n.onchange=()=>{Q[e]=n.value,L("Channel label changed. Restart calibration."),q.split(),w.length=0,F.length=0,oe(e)},t.querySelector("button").onclick=i.onclick=()=>oe(e),o("lanes").append(t),me.push(t)}function oe(e){N()&&Z!==e&&L("Channel changed. Restart the task."),K=e,me.forEach((t,n)=>{t.classList.toggle("current",e===n),t.querySelector("button").setAttribute("aria-pressed",e===n)}),p("selected","CH "+(e+1)),P()}function xe(e){let t=Math.min(devicePixelRatio,2),n=e.clientWidth,i=e.clientHeight;(e.width!==Math.round(n*t)||e.height!==Math.round(i*t))&&(e.width=Math.round(n*t),e.height=Math.round(i*t));let s=e.getContext("2d");return s.setTransform(t,0,0,t,0,0),s.clearRect(0,0,n,i),{g:s,w:n,h:i}}function Ae(e,t,n,i){let{g:s,w:a,h:c}=xe(e.querySelector("canvas"));for(let l=0;l<C/M+1;l++)s.fillStyle="#ffffff0c",s.fillRect(a*l*M/C,0,1,c);if(s.fillStyle="#ffffff21",s.fillRect(0,c/2,a,1),!t.length){e.querySelector("small").textContent="Waiting";return}let r=+o("gain").value||Math.max(5,...t.map(l=>Math.abs(l-n.mean)))*1.09,h=!1;s.strokeStyle=i===K?"#98abff":"#d9dbe8",s.lineWidth=1.35,s.beginPath(),t.forEach((l,f)=>{let m=(l-n.mean)/r;Math.abs(m)>1&&(h=!0),s.lineTo(a*(C-t.length+f)/(C-1),c/2-m*c*.48)}),s.stroke();for(let l of F)l>=S-t.length&&(s.fillStyle="#e6c496",s.fillRect(a*(C-S+l)/(C-1),0,1.5,c));e.querySelector("small").textContent=h?"Off scale":n.flat?"No variation":"\xB1"+W(r)+" \xB5V"}function le(){Me=performance.now(),be(z,se,Math.min(w.length,C),!!v,_,q.snapshot(),J)}function P(e=!0){se=[];let t;me.forEach((h,l)=>{let f=w.slice(-C).map(E=>E.a[l]),m=ee(f,M);Ae(h,f,m,l);let u=he(m,f.length,+o("gain").value);h.querySelector("small").textContent==="Off scale"&&!u.flags.includes("Off scale")&&u.flags.push("Off scale");let g=h.querySelector(".tag");g.textContent=f.length?u.flags[0]||W(u.rmsUv)+" \xB5V RMS":"",g.dataset.flag=f.length>=M&&!!u.flags.length,se.push(u),l===K&&(t=m)});let{g:n,w:i,h:s}=xe(o("power")),a=Math.max(...t.spectrum,1e-8);t.spectrum.forEach((h,l)=>{let f=s*.94*Math.sqrt(h/a);n.fillStyle=Math.abs(l-50)<=1||Math.abs(l-60)<=1?"#cacbd5":"#8c9ffd",n.fillRect(l*i/101,s-f,Math.max(1,i/101-1),f)});let c=w.length>=M&&t.peakHz!==null;p("rms",w.length?W(t.rms):"\u2014"),p("range",w.length?W(t.pp):"\u2014"),p("peak",c?W(t.peakHz):"\u2014");for(let h of[50,60])p("p"+h,c?(t["line"+h]*100).toFixed(1)+"%":"\u2014");p("interpret",w.length?w.length<M?"Collecting the first second\u2026":t.flat?"Flat window. Check the channel and reference.":Math.max(t.line50,t.line60)>.2?"Strong line-band component. Compare a quiet window and check the reference.":"Shares show relative power within \xB11 Hz. Bars use a square-root scale.":"Select a trace to inspect its spectrum."),p("count",S.toLocaleString("en-US")+" samples");let r=F.filter(h=>h>=S-Math.min(w.length,C)).length;p("markers",r+(r===1?" marker":" markers")),p("gaps",ie+(ie===1?" interruption":" interruptions")),o("retest").disabled=!!N(),o("prior").disabled=!!N(),(e||performance.now()-Me>=180)&&le(),p("span",C/M),o("mark").disabled=!v||!w.length,o("csv").disabled=!w.length,o("task").disabled=!v||O||w.length<M||!y&&Q[K]!=="EMG",o("hold").disabled=!N()||!y,o("hold").hidden=!y}function L(e=""){D=null,V(!1),o("progress").value=0,o("report").hidden=!0,p("score",e),p("cue","Ready"),p("task","Begin task")}function Ce(){if(!D)return;let e=D.state;p("task",e.phase==="complete"?"Try again":"Cancel"),e.phase==="complete"?(V(!1),p("cue",e.valid?e.score.correct+" / 8 correct":"No score"),p("score",e.valid?"False alarms "+e.score.fp+" \xB7 Misses "+e.score.fn+" \xB7 "+W(e.threshold)+" \xB5V threshold. "+(e.delta?"Change from prior run "+(e.delta.correct>0?"+":"")+e.delta.correct+" correct. ":e.frozen?"Unpaired threshold. ":"")+"Agreement with prompts only.":e.reason),o("progress").value=1,o("report").hidden=!e.valid):(p("cue",e.cue==="activate"?"Activate":"Rest"),p("score",(e.phase==="test"?"Test":"Calibration")+" \xB7 "+e.trial+" / "+e.totalTrials+" \xB7 CH "+(Z+1)),o("progress").value=e.progress)}o("task").onclick=()=>{if(N())L("Canceled. No score.");else{y&&oe(3),Z=K,L();try{D=o("retest").checked?new X(o("prior").value,{mode:A,channel:K+1}):new X}catch(e){p("score",e.message);return}Ce()}P()};function V(e){ue=!!(e&&y&&N()),o("hold").classList.toggle("down",ue)}o("hold").onpointerdown=e=>{e.target.setPointerCapture(e.pointerId),V(!0)};for(let e of["pointerup","pointercancel","lostpointercapture"])o("hold").addEventListener(e,()=>V(!1));window.addEventListener("blur",()=>V(!1));window.addEventListener("keydown",e=>{document.querySelector("dialog[open]")||e.target.closest("textarea,input,select")||(e.code==="Space"&&N()&&y&&(e.preventDefault(),V(!0)),e.code==="KeyM"&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&o("mark").click())});window.addEventListener("keyup",e=>{e.code==="Space"&&V(!1)});o("mark").onclick=()=>{w.length&&F.at(-1)!==S-1&&(F.push(S-1),P())};function ce(e,t,n){let i=document.createElement("a");i.href=URL.createObjectURL(new Blob([n],{type:t})),i.download="Brainwave-"+A.replace(" ","-")+"-"+e,i.click(),setTimeout(()=>URL.revokeObjectURL(i.href),1200)}o("report").onclick=()=>{let{score:e,threshold:t,frozen:n,baseline:i,delta:s}=D.state;ce("cue.json","application/json",JSON.stringify({mode:A,task:"Fixed schedule cue agreement",channel:Z+1,hz:M,training:n?0:8,frozen:n,baseline:i,delta:s,test:8,thresholdUv:t,score:e,limits:"Cue agreement only. No identity, day or intent inference."},null,2))};o("csv").onclick=()=>{let e=["mode,index,nominal_s,source_unix_s,marker,"+Q.map((t,n)=>"CH"+(n+1)+"_"+t+"_uV").join(",")];for(let t of w.slice(-C))e.push([A,t.n,t.n/M,t.stamp??"",+F.includes(t.n),...t.a].join(","));ce("window.csv","text/csv",e.join(`
+`))};o("drop").onclick=()=>{!v||!y||(_=!0,p("injected","Waiting for the next simulated batch\u2026"),le())};function Se(){return{...z.snapshot(),windowSamples:Math.min(C,w.length),scaleUv:+o("gain").value||null,secondsAudit:q.snapshot(),quality:se.map((e,t)=>({...e,channel:t+1,label:Q[t]}))}}o("saveBench").onclick=()=>ce("benchmarks.json","application/json",JSON.stringify(Se(),null,2));o("freezeReport").onclick=()=>{J&&ce("first-30s.json","application/json",JSON.stringify(J,null,2))};function Le(e){let t=performance.now();if(e.first!==j||!Array.isArray(e.rows)||e.rows.length>400)throw Error("Sequence mismatch");for(let h of e.rows)if(!Array.isArray(h)||h.length!==4||!h.every(Number.isFinite))throw Error("Invalid row");if(!e.rows.length){z.batch({at:t,rows:0,stats:e.stats});return}j+=e.rows.length;let n=y&&_&&e.rows.length>=6?6:0;n&&(_=!1,p("injected","6 simulated samples removed. The previous window was cleared."));let i=!!(e.gap||n||t-re>500&&S>0||e.rows.length>50),s=e.rows.slice(n);if(z.batch({at:t,rows:s.length,injected:n,interrupted:i,stats:e.stats}),i&&(q.split(e.gap?s.length:0),ie++,w.length=0,F.length=0,L("Timing interruption. Start a new task.")),re=t,e.gap)S+=s.length;else for(let[h,l]of s.entries())ue&&(l[3]+=48*Math.sin(2*Math.PI*34*S/M)),q.feed(l),N()&&D.feed(l[Z]),w.push({n:S++,a:l,stamp:e.clock?.[h]});for(w.length>1600&&w.splice(0,w.length-1600);F.length&&F[0]<S-1600;)F.shift();Ce(),P(i||e.first===0);let a=z,c=e.clock?.at(-1),r=e.clock?.[0];requestAnimationFrame(()=>{if(z!==a||!v)return;let h=Date.now();z.frame(t,performance.now(),c==null?null:h-c*1e3,r==null?null:h-r*1e3),!J&&z.elapsedMs>=3e4&&(J={...Se(),capture:"first-batch-at-or-after-30s"},le())})}function B(e){v&&(v.abort(),v=null,_=!1,N()&&L("Interrupted. No score."),document.body.dataset.active="false",p("start",O?"Replay":y?"Start demo":"Connect"),ae(e),P())}async function Pe(){if(v){B("Stopped. The last window remains in memory until you restart or close this tab.");return}let e=v=new AbortController;p("start","Stop"),ae("Waiting for the first samples\u2026"),p("injected",""),z=new $(A),q=new Y,J=null,_=!1,j=S=ie=w.length=F.length=0,L(),P();let t=!1;re=performance.now();let n=setInterval(()=>{e===v&&performance.now()-re>(t?5500:2e4)&&B("No recent data. Check the source and reconnect.")},500),i=s=>{e===v&&(Le(s),!t&&S&&(t=!0,document.body.dataset.active="true",ae(y?"SIMULATED \xB7 No device data. Change the scale, add a marker or run the muscle switch.":O?"FILE REPLAY \xB7 Values from your file. Source and channel labels require your verification.":"DEVICE \xB7 Ganglion readings. Label channels using your setup. No origin is inferred.")))};try{if(!Ee){let h=performance.now(),l=247,f=()=>(l=Math.imul(l,1664525)+1013904223>>>0)/4294967296-.5;for(;e===v;){if(await new Promise(g=>setTimeout(g,50)),e!==v)return;let m=Math.min(30,Math.floor((performance.now()-h)*.2)-j);if(m<1)continue;let u=Array.from({length:m},(g,E)=>{let d=(j+E)/M,b=G=>Math.sin(Math.PI*2*d*G),x=d%.82-.27;return[17*b(10)+4*b(4)+f()*9,12*b(9)+9*b(60)+f()*9,540*Math.exp(-.5*(x/.013)**2)-138*Math.exp(-.5*((x-.027)/.017)**2)+89*Math.exp(-.5*((x-.25)/.061)**2)+f()*21,3*b(31)+f()*6]});i({first:j,rows:u})}return}let s=await fetch("/stream",{method:"POST",headers:{"X-Brainwave":"local-1"},signal:e.signal,cache:"no-store"});if(s.status===409){B("Already in use. Stop the stream in the other tab.");return}if(!s.ok)throw Error("Connection error");let a=s.body.pipeThrough(new TextDecoderStream).getReader(),c="",r=!1;for(;e===v;){let{value:h,done:l}=await a.read();if(e!==v)return;if(l)throw Error("Unexpected end");c+=h;let f=c.split(`
+`);c=f.pop();for(let m of f){let u=JSON.parse(m);if(r)if(u.error){B(u.error);return}else if(u.end===j){B("End of replay.");return}else i(u);else{if(u.mode!==A||u.hz!==M)throw Error("Wrong source");r=!0}}}}catch{e===v&&B("Stream stopped. Check the local companion, driver, adapter and battery. No simulated fallback.")}finally{clearInterval(n)}}ke.onclick=Pe;o("inspectBench").onclick=()=>{N()&&L("Benchmarks opened. Restart the task."),o("benchmark").showModal(),le()};o("dismiss").onclick=()=>o("benchmark").close();o("how").onclick=()=>{N()&&L("Guide opened. Restart the task."),o("guide").closest("dialog").showModal()};o("close").onclick=()=>o("guide").closest("dialog").close();o("window").onchange=()=>{C=parseInt(o("window").value,10)*M,P()};o("gain").onchange=P;new ResizeObserver(P).observe(o("lanes"));window.addEventListener("pagehide",()=>B("Disconnected."));document.addEventListener("visibilitychange",()=>{document.hidden&&B("Paused when this tab went out of view. Restart to reconnect.")});oe(0);location.hash==="#connect"&&o("how").click();})();
 </script>
   </body>
 </html>

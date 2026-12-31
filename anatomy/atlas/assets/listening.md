@@ -6,7 +6,7 @@
 
 **Question.** Where do the deposited contact tables sample the MNI152Lin reference, and how much of the apparent coverage comes from more than one person? A high count can reflect intensive sampling in a few people. Report both coordinate rows and distinct contributing tables. Do not interpret frequency or location as evidence of language responses.
 
-**Fixed source.** [Jie et al., NEMAR nm000448](https://doi.org/10.82901/nemar.nm000448), release 1.0.2 at [Git revision 3e9a979](https://github.com/nemarDatasets/nm000448/tree/3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f), ScienceDB V1. Check the license, consent statement and metadata against the pinned project record before the tables. One MNI table, coordinate definition, task recording sidecar, channel table and event table per participant. No demographics, native coordinates, recordings, medical images, speech features, response estimates or other releases.
+**Fixed source.** [Jie et al., NEMAR nm000448](https://doi.org/10.82901/nemar.nm000448), release 1.0.2 at [Git revision 3e9a979](https://github.com/nemarDatasets/nm000448/tree/3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f), ScienceDB V1. Check the license, consent statement and metadata against the pinned project record before the tables. One MNI table, coordinate definition, task recording sidecar, channel table and event table per participant. The original audit excluded demographics, native coordinates, recordings, medical images, speech features, response estimates and other releases. The follow-up below uses two count fields, their dictionary and a provider timing report at the same revision.
 
 **Spatial checks.** Keep all MNI rows. Use the redistribution's coarse AAL3 lookup, separating missing labels from named regions. Report left, right and other by the sign of x in reference millimeters. Keep the deposit's own hemisphere column distinct and report discrepancies without assigning a correction. Report named regions with at least three contributing participants. Combine smaller groups. For each named region and side with at least three contributing people and ten finite coordinate rows, average positions within each participant and then average those means equally. Round the resulting map location to a 5 mm grid. No per-person arrays, coordinates, contact names or participant keys enter the result. The threshold is a display and minimization choice. It establishes no formal privacy guarantee.
 
@@ -16,7 +16,11 @@
 
 ## Results
 
-**The map summarizes sampling locations from one public study of 19 people.** All 2,934 coordinate rows match a unique SEEG channel name within the same participant's table. This verifies a label match only. The authors report 2,882 implanted contacts. The reason for the 52 additional coordinate rows is unresolved. Seven rows repeat a position already present in the same table. They retain distinct channel names. We kept all rows.
+**The map summarizes sampling locations from one public study of 19 people.** All 2,934 coordinate rows match a unique SEEG channel name within the same participant's table. This verifies a label match only. Seven rows repeat a position already present in the same table. They retain distinct channel names. We kept all rows.
+
+**Follow-up count check.** The [provider’s dictionary](https://github.com/nemarDatasets/nm000448/blob/3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f/participants.json) distinguishes `n_implanted_contacts` from `n_contacts_in_coords_table`. Summing those two columns across the 19 participant records gives **2,882 reported implanted contacts** and **2,934 coordinate entries**. The second count exceeded the first in 18 records and equaled it in one. The distribution of table sizes also agrees with the independently counted MNI tables. The difference of 52 remains unexplained. Seven repeated positions cannot account for it.
+
+Among the 2,934 matched SEEG rows, the provider marked 2,695 good and 239 bad. All 1,828 SEEG rows without an MNI match were marked bad. These flags describe channels. They cannot establish the number of physical implants or explain why a table lists more locations than reported implants.
 
 | Summary | Result |
 | --- | ---: |
@@ -34,18 +38,26 @@ The provider added the coarse AAL3 codes during redistribution. Display names ar
 
 ## Acquisition timing and evidence gaps
 
-The 19 sidecars declare **29.74 hours**, including intervals outside the story. The 5,244 channel rows consist of 4,762 SEEG, 465 miscellaneous and 17 ECG inputs. All reported channel rates agree with their own recording sidecar. These totals include unused and auxiliary inputs. No EDF signal samples or headers were checked.
+The 19 sidecars declare **29.74 hours**, including intervals outside the story. The 5,244 channel rows consist of 4,762 SEEG, 465 miscellaneous and 17 ECG inputs. All reported channel rates agree with their own recording sidecar. These totals include unused and auxiliary inputs. We did not read any EDF headers or signal samples directly.
 
 | Source | 2,048 Hz | Higher rate |
 | --- | ---: | --- |
 | Paper as summarized by the NEMAR README | 17 people | 2 at 16,384 Hz |
 | Deposited recording sidecars | 18 files | 1 at 16,385.048643 Hz |
 
-The README discusses 64 samples per 0.003906-second EDF record as a possible explanation for the higher file's fractional rate. That calculation does not explain the difference in file counts. Raw reference was unspecified. No signal was rescaled.
+**Follow-up timing check.** The [provider’s timing report](https://github.com/nemarDatasets/nm000448/blob/3e9a9794d78eeacc87bdcd0e9d34c500ad592b1f/README.md#task-and-recording) describes an earlier inspection of V1 EDF headers and checksums. We used the report included in version 1.0.2. We compared the distribution of pairs of rates and lengths across files, preserving duplicates and using no participant identifiers. For each header, the sample count per channel is records × samples per record. In all 19 cases that distribution matches the sidecar rate paired with `RecordingDuration × SamplingFrequency + 1` to within 0.00001 sample. This is consistent with a duration measured between first and last sample centers. It does not verify the acquisition clock.
 
-The 146 story block rows cover 14, 19, 19, 19, 19, 19, 18 and 19 files respectively for blocks 1 through 8. One endpoint, computed as onset plus duration, exceeds the sidecar duration by less than one sample. None exceed it by more than one sample. The README separately reports **two partial final blocks** with stimulus annotations extending beyond the data. We did not inspect those annotations or establish how much audio was actually presented. A present event row cannot establish a complete recording.
+The high-rate header lists 64 samples per 0.003906 seconds. Their ratio is approximately 16,385.05 Hz. Truncating 1/256 second to six decimal places could explain the fractional rate. It cannot explain why only one high-rate file appears. We kept the deposited rates and left the acquisition reference unspecified.
 
-**GAP.** The provider reports that 18 people also appear in its processed release. We did not retrieve or link that release. Treat these releases as overlapping. A split between releases cannot establish out-of-person validation. A future test needs a separately documented independent cohort and verified timing. The present audit cannot establish language responses, neural activity, clinical effects or individual connectivity.
+The 146 story block rows cover 14, 19, 19, 19, 19, 19, 18 and 19 files respectively for blocks 1 through 8. The rows are ordered without overlap within each file. Decimal arithmetic places **one endpoint exactly one nominal sample** past the declared duration. None extend farther. The release JSON counts that endpoint under `endsAfterDuration`.
+
+Two final blocks end within one second of the recording boundary. Even allowing one extra sample, both recordings have less than 379.71 seconds available after the start of that block, the last phoneme offset in the provider’s report. The report counts **192 character offsets beyond the recordings** across the two cases. We summed its counts without opening annotations. The other 17 final blocks have a median duration of 380.02 seconds. An event row alone cannot establish complete stimulus exposure.
+
+## Decision on independent human evaluation
+
+**GAP · Hold evaluation.** The provider reports 18 people overlap with the 128 Hz processed release nm000605 and that identifiers differ. Treat the two releases as overlapping. We did not retrieve or link the processed data. This map cannot establish language responses, neural activity, clinical effects or individual connectivity.
+
+Before selecting a test cohort, obtain the acquisition log or a provider correction for the high-rate file count and clock, a contact inventory accounting for the 52-row difference, and the original reference and synchronization method. Verify usable block boundaries against the recording and stimulus clocks. Exclude incomplete spans until verified. Require a documented independent cohort or a provider-confirmed grouping that keeps each person and every derivative in one split. Freeze that split and the exclusion rules before fitting or scoring.
 
 ## Attribution and reuse
 
@@ -62,8 +74,11 @@ cache=$(mktemp -d)
 python3 -B source.py "$cache"
 python3 -B summarize.py "$cache"
 python3 -B test_listening.py "$cache"
+python3 -B test_reconcile.py "$cache"
 ```
 
-To generate a new file, pass `--output` with an unused path to the second command. Running the tests without a cache runs six release and synthetic checks and skips the two source-dependent checks. Cached reruns of the last two commands need no network access.
+The follow-up test accesses three additional pinned public GitHub objects. It reads the participant table in memory, selects only the two numerical counts and retains no participant rows or identifiers. It also verifies the count dictionary and the timing report. Run `python3 -B reconcile.py "$cache"` to print just the aggregate results. Running `test_reconcile.py` without a cache uses fabricated cases only.
+
+To generate a new file, pass `--output` with an unused path to the second command. Running `test_listening.py` without a cache runs six release and synthetic checks and skips the two source-dependent checks. Cached reruns of `summarize.py` and `test_listening.py` need no network access.
 
 The four release documents are checked against `operations/institutes/nemar-nm000448.json`. This earlier discovery note describes the original documentation-only pass. The new audit checks 95 file instances across the five families, including 19 identical frame declarations. Each Git object is checked for length and Git blob digest. The downloader pins a combined digest of the five file descriptors per participant, ordered by source folder, with the folder names omitted. Each public receipt uses the SHA-256 of the sorted, concatenated 32-byte file digests for that family, retaining repetitions. All five families and all 33 displayed points were recalculated from independently reacquired metadata. A separate in-memory SQLite aggregation checked the group positions, name matches, rates, region counts and event boundaries.

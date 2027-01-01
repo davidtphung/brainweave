@@ -2,7 +2,7 @@
   "known": {
     "OpenNeuroDatasets/ds002680": {
       "bids": "1.7.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds002680",
       "key": "OpenNeuroDatasets/ds002680",
@@ -16,7 +16,7 @@
     },
     "OpenNeuroDatasets/ds004589": {
       "bids": "1.1.1",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds004589",
       "key": "OpenNeuroDatasets/ds004589",
@@ -32,7 +32,7 @@
     },
     "OpenNeuroDatasets/ds004639": {
       "bids": "1.2.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds004639",
       "key": "OpenNeuroDatasets/ds004639",
@@ -46,7 +46,7 @@
     },
     "OpenNeuroDatasets/ds004910": {
       "bids": "1.4.1",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds004910",
       "key": "OpenNeuroDatasets/ds004910",
@@ -63,7 +63,7 @@
     },
     "OpenNeuroDatasets/ds005917": {
       "bids": "1.11.2",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds005917",
       "key": "OpenNeuroDatasets/ds005917",
@@ -77,7 +77,7 @@
     },
     "OpenNeuroDatasets/ds007176": {
       "bids": "1.8.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds007176",
       "key": "OpenNeuroDatasets/ds007176",
@@ -93,7 +93,7 @@
     },
     "OpenNeuroDatasets/ds007216": {
       "bids": "1.7.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds007216",
       "key": "OpenNeuroDatasets/ds007216",
@@ -110,7 +110,7 @@
     },
     "OpenNeuroDatasets/ds007474": {
       "bids": "1.7.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds007474",
       "key": "OpenNeuroDatasets/ds007474",
@@ -126,7 +126,7 @@
     },
     "OpenNeuroDatasets/ds007609": {
       "bids": "1.9.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds007609",
       "key": "OpenNeuroDatasets/ds007609",
@@ -142,7 +142,7 @@
     },
     "OpenNeuroDatasets/ds008302": {
       "bids": "1.10.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds008302",
       "key": "OpenNeuroDatasets/ds008302",
@@ -158,7 +158,7 @@
     },
     "OpenNeuroDatasets/ds008826": {
       "bids": "1.8.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds008826",
       "key": "OpenNeuroDatasets/ds008826",
@@ -172,7 +172,7 @@
     },
     "OpenNeuroDatasets/ds008851": {
       "bids": "1.9.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds008851",
       "key": "OpenNeuroDatasets/ds008851",
@@ -188,7 +188,7 @@
     },
     "OpenNeuroDatasets/ds009090": {
       "bids": "1.10.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds009090",
       "key": "OpenNeuroDatasets/ds009090",
@@ -205,7 +205,7 @@
     },
     "OpenNeuroDatasets/ds009096": {
       "bids": "1.9.0",
-      "checked": "2026-12-31T20:10:14+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T08:01:23+00:00",
       "id": "ds009096",
       "key": "OpenNeuroDatasets/ds009096",
@@ -277,21 +277,91 @@
       "title": "Dareplane proof of concept: STN LFP, ECoG and EOG during the CopyDraw task with open- and closed-loop DBS (1 Parkinson's disease patient)",
       "url": "https://github.com/nemarDatasets/nm000433/blob/HEAD/dataset_description.json"
     },
+    "nemarDatasets/nm000446": {
+      "bids": "1.10.0",
+      "checked": "2027-01-01T07:33:58+00:00",
+      "firstSeen": "2027-01-01T07:33:58+00:00",
+      "id": "nm000446",
+      "key": "nemarDatasets/nm000446",
+      "license": "CC-BY-SA-4.0",
+      "sha256": "7d11d71edbbacc3c74987a1d446520b228b1895d675f5daebedfa8e02dd5f9fe",
+      "source": "nemarDatasets",
+      "status": "first seen",
+      "tags": [],
+      "title": "STN local field potentials from awake Parkinson's disease patients ON and OFF medication, with and without DBS (Wiest et al. 2023)",
+      "url": "https://github.com/nemarDatasets/nm000446/blob/HEAD/dataset_description.json"
+    },
     "nemarDatasets/nm000448": {
       "bids": "1.8.0",
-      "checked": "2026-12-31T18:48:50+00:00",
+      "checked": "2027-01-01T07:33:58+00:00",
       "firstSeen": "2026-12-31T18:48:50+00:00",
       "id": "nm000448",
       "key": "nemarDatasets/nm000448",
       "license": "CC-BY-4.0",
       "sha256": "38474cbfcaa63b3b01215c3b5372a8c34a70d3db06fa1f44c36d478741a28494",
       "source": "nemarDatasets",
-      "status": "first seen",
+      "status": "unchanged",
       "tags": [
         "iEEG"
       ],
       "title": "An sEEG dataset of natural Mandarin narrative comprehension",
       "url": "https://github.com/nemarDatasets/nm000448/blob/HEAD/dataset_description.json"
+    },
+    "nemarDatasets/nm000451": {
+      "bids": "1.10.0",
+      "checked": "2027-01-01T07:33:58+00:00",
+      "firstSeen": "2027-01-01T07:33:58+00:00",
+      "id": "nm000451",
+      "key": "nemarDatasets/nm000451",
+      "license": "CC-BY-4.0",
+      "sha256": "7cb1df47401db3a6ed152de449919e18425006044ed7789413f8869d792d2607",
+      "source": "nemarDatasets",
+      "status": "first seen",
+      "tags": [],
+      "title": "Intracerebral Epileptic Discharges Without and During Concurrent tDCS in an Epileptic Patient",
+      "url": "https://github.com/nemarDatasets/nm000451/blob/HEAD/dataset_description.json"
+    },
+    "nemarDatasets/nm000460": {
+      "bids": "1.10.0",
+      "checked": "2027-01-01T07:33:58+00:00",
+      "firstSeen": "2027-01-01T07:33:58+00:00",
+      "id": "nm000460",
+      "key": "nemarDatasets/nm000460",
+      "license": "CC-BY-4.0",
+      "sha256": "9ed225fbbb4a31772bd7fa6056ccba72327e1c42d5fc6eaaa3e4a20bc27c182f",
+      "source": "nemarDatasets",
+      "status": "first seen",
+      "tags": [],
+      "title": "Spiking activity (MUA) and LFP from two microwires in human V2/V3, one patient, stimulus-locked epochs of 7 visual experiments (Self et al. 2016; derivative)",
+      "url": "https://github.com/nemarDatasets/nm000460/blob/HEAD/dataset_description.json"
+    },
+    "nemarDatasets/nm000465": {
+      "bids": "1.10.0",
+      "checked": "2027-01-01T07:33:58+00:00",
+      "firstSeen": "2027-01-01T07:33:58+00:00",
+      "id": "nm000465",
+      "key": "nemarDatasets/nm000465",
+      "license": "CC0-1.0",
+      "sha256": "b30b27b37fff41fc83e28fb7fcf72560f8dde6333f365bc06f0484fd86570b05",
+      "source": "nemarDatasets",
+      "status": "first seen",
+      "tags": [],
+      "title": "Intraoperative STN/thalamic DBS-lead LFP with subgaleal sensorimotor strips during a stop-signal task (Diesburg, Greenlee & Wessel, 2021)",
+      "url": "https://github.com/nemarDatasets/nm000465/blob/HEAD/dataset_description.json"
+    },
+    "nemarDatasets/nm000472": {
+      "bids": "1.10.0",
+      "checked": "2027-01-01T07:33:58+00:00",
+      "firstSeen": "2027-01-01T07:33:58+00:00",
+      "id": "nm000472",
+      "key": "nemarDatasets/nm000472",
+      "license": "CC-BY-4.0",
+      "sha256": "ec45d7b157b3f77cdd1fb7d972a45873013c45076bda13e616cb73221dd8500e",
+      "source": "nemarDatasets",
+      "status": "first seen",
+      "tags": [],
+      "title": "AIIsOutThere-2026-example",
+      "url": "https://github.com/nemarDatasets/nm000472/blob/HEAD/dataset_description.json"
     },
     "nemarDatasets/nm000477": {
       "bids": "1.10.0",
@@ -474,6 +544,132 @@
     }
   },
   "runs": [
+    {
+      "results": [
+        {
+          "key": "OpenNeuroDatasets/ds007176",
+          "sha256": "1f35db43b7eb748e28c8112f22e181880a3b50edcf9b1affc8f92a38b845b96a",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds009096",
+          "sha256": "6de6abe3367e546b95ce5a29c1b405443588fcc01883f280016402ad7f0acf5a",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds007474",
+          "sha256": "1c826b2b85543750a18dfdad7551d9cae08c34b51c1df323d4375e38e1688f5d",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds007609",
+          "sha256": "a3dd28c3973983fec34062d152d5460343b1ff6e3d38aa316642adcd18963bc2",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds007216",
+          "sha256": "2a80c6358fcd938066102a6c56975552a5efb1e77e2aa14f602397e528bdfde5",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds002680",
+          "sha256": "3c14989b384067f197eedd4ebf2f781a3be34ef64d8335982a2c6037bc54d3f8",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds008302",
+          "sha256": "42c573e06a9943bf45492a8842fed491e82a043a62263b8984d1531856082985",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds004639",
+          "sha256": "c6d32161e05c78cd2bb00be577294d7b384ec213e2b6553bb92d9db323a3f539",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds004910",
+          "sha256": "6cbbea2f73d70987488c5357f56aedf6c416efab18b2f813ed3c7670d611cb3c",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds005917",
+          "sha256": "074e7fd799c98c2aaedd3aa6fd1dcc97945d2a9b1248594cf3e5d1e3338ce4fa",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds008851",
+          "sha256": "a7bd3bc02e0f56f909ad147d845847886cc355675b5ab6069b58a2f17ced7b07",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds008826",
+          "sha256": "f1142ae727e5975d511cf0f7c7c07c3f63fdb6a45907b6a77fe5e0c218adf8c7",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds009090",
+          "sha256": "3d382b3107ca36932fef112f58148000bc1044d3730b1e16bd9eacb33dbe8e16",
+          "status": "unchanged"
+        },
+        {
+          "key": "OpenNeuroDatasets/ds004589",
+          "sha256": "7d43f36f8c5e9ee05bf457d64c6d35e83a512a400829eab197206b77bb536041",
+          "status": "unchanged"
+        },
+        {
+          "key": "nemarDatasets/nm000472",
+          "sha256": "ec45d7b157b3f77cdd1fb7d972a45873013c45076bda13e616cb73221dd8500e",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000465",
+          "sha256": "b30b27b37fff41fc83e28fb7fcf72560f8dde6333f365bc06f0484fd86570b05",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000460",
+          "sha256": "9ed225fbbb4a31772bd7fa6056ccba72327e1c42d5fc6eaaa3e4a20bc27c182f",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000451",
+          "sha256": "7cb1df47401db3a6ed152de449919e18425006044ed7789413f8869d792d2607",
+          "status": "first seen"
+        },
+        {
+          "key": "nemarDatasets/nm000448",
+          "sha256": "38474cbfcaa63b3b01215c3b5372a8c34a70d3db06fa1f44c36d478741a28494",
+          "status": "unchanged"
+        },
+        {
+          "key": "nemarDatasets/nm000446",
+          "sha256": "7d11d71edbbacc3c74987a1d446520b228b1895d675f5daebedfa8e02dd5f9fe",
+          "status": "first seen"
+        }
+      ],
+      "revision": "6c2b82c37f5e6d1b3cc6cf226796855c8f15c9a8",
+      "run": "53107546313",
+      "sources": [
+        {
+          "checked": 14,
+          "errors": [],
+          "listed": 70,
+          "query": "https://api.github.com/orgs/OpenNeuroDatasets/repos?sort=pushed&direction=desc&per_page=70",
+          "requests": 15,
+          "source": "OpenNeuroDatasets"
+        },
+        {
+          "checked": 6,
+          "errors": [],
+          "listed": 70,
+          "query": "https://api.github.com/orgs/nemarDatasets/repos?sort=pushed&direction=desc&per_page=70",
+          "requests": 7,
+          "source": "nemarDatasets"
+        }
+      ],
+      "trigger": "schedule",
+      "utc": "2027-01-01T07:33:58+00:00"
+    },
     {
       "results": [
         {
